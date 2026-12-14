@@ -40,14 +40,10 @@ const pageSchema = {
   url: `https://asreseo.com/portfolio/${project.slug}/`,
   inLanguage: 'en-US',
   author: {
-    '@type': 'Organization',
-    name: 'AsreSEO',
-    url: 'https://asreseo.com',
+    '@id': 'https://asreseo.com/#organization',
   },
   publisher: {
-    '@type': 'Organization',
-    name: 'AsreSEO',
-    url: 'https://asreseo.com',
+    '@id': 'https://asreseo.com/#organization',
   },
   about: {
     '@type': 'SoftwareApplication',
@@ -59,7 +55,7 @@ const pageSchema = {
 ---
 <BaseLayout
   lang="en"
-  title={`${project.title} | Enterprise Case Study | AsreSEO`}
+  title={`${project.title} | AsreSEO`}
   description={project.subtitle}
   keywords={`${project.title}, ${project.category}, enterprise SEO case study, AI search optimization, Cloudflare Workers, AsreSEO`}
   canonical={`/portfolio/${project.slug}/`}
@@ -76,7 +72,7 @@ const pageSchema = {
   twitterCard="summary_large_image"
 >
   <BreadcrumbStructuredData items={breadcrumbs} />
-  <script is:inline type="application/ld+json" set:html={JSON.stringify(pageSchema)} />
+  <script is:inline type="application/ld+json" set:html={JSON.stringify(pageSchema).replace(/</g, '\\u003c')} />
 
   <div class="min-h-dvh bg-[#000000] text-slate-100 wireframe-grid">
     <Header lang="en" />
