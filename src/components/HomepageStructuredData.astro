@@ -8,48 +8,75 @@ interface Props {
 const { lang = 'en' } = Astro.props as Props;
 void lang;
 
-const data = {
+const offerCatalogData = withServiceMeta(
+  {
+    '@context': 'https://schema.org',
+    '@type': 'OfferCatalog',
+    name: 'SEO, AI Search Optimization & Digital Marketing Services',
+    provider: {
+      '@id': 'https://asreseo.com/#organization',
+    },
+    itemListElement: [
+      {
+        '@type': 'Offer',
+        itemOffered: {
+          '@type': 'Service',
+          name: 'Professional SEO Services',
+          description: 'Search engine optimization, technical SEO, and content authority growth',
+          provider: {
+            '@id': 'https://asreseo.com/#organization',
+          },
+        },
+      },
+      {
+        '@type': 'Offer',
+        itemOffered: {
+          '@type': 'Service',
+          name: 'Generative Engine Optimization (GEO & AEO)',
+          description: 'AI search optimization for Google AI Overviews, Google AI Mode, ChatGPT, and Perplexity citations',
+          provider: {
+            '@id': 'https://asreseo.com/#organization',
+          },
+        },
+      },
+      {
+        '@type': 'Offer',
+        itemOffered: {
+          '@type': 'Service',
+          name: 'Google Ads Management',
+          description: 'Ad campaign management and conversion optimization',
+          provider: {
+            '@id': 'https://asreseo.com/#organization',
+          },
+        },
+      },
+    ],
+  },
+  { url: 'https://asreseo.com/', image: '/og-default.png', idNamespace: 'home-service' },
+);
+
+const webPageData = {
   '@context': 'https://schema.org',
-  '@type': 'OfferCatalog',
-  name: 'Digital Marketing Services',
-  provider: {
+  '@type': 'WebPage',
+  url: 'https://asreseo.com/',
+  name: 'Digital Marketing Agency, SEO & AI Services | AsreSEO',
+  description:
+    'AsreSEO is a specialized agency for professional SEO, AI search optimization (AEO/GEO), Google Ads and data-driven content production to grow traffic and online sales.',
+  inLanguage: 'en-US',
+  dateModified: '2026-12-14',
+  isPartOf: {
+    '@id': 'https://asreseo.com/#website',
+  },
+  about: {
     '@id': 'https://asreseo.com/#organization',
   },
-  itemListElement: [
-    {
-      '@type': 'Offer',
-      itemOffered: {
-        '@type': 'Service',
-        name: 'Professional SEO Services',
-        description: 'Search engine optimization and ranking growth',
-        provider: {
-          '@id': 'https://asreseo.com/#organization',
-        },
-      },
-    },
-    {
-      '@type': 'Offer',
-      itemOffered: {
-        '@type': 'Service',
-        name: 'Google Ads Management',
-        description: 'Ad campaign management and optimization',
-        provider: {
-          '@id': 'https://asreseo.com/#organization',
-        },
-      },
-    },
-    {
-      '@type': 'Offer',
-      itemOffered: {
-        '@type': 'Service',
-        name: 'AI Services',
-        description: 'Modern AI solutions for business growth and automation',
-        provider: {
-          '@id': 'https://asreseo.com/#organization',
-        },
-      },
-    },
-  ],
+  speakable: {
+    '@type': 'SpeakableSpecification',
+    cssSelector: ['h1', '[data-geo-answer]', '[data-geo-comparison]'],
+  },
 };
+
+const safeJson = (obj: unknown) => JSON.stringify(obj).replace(/</g, '\\u003c');
 ---
-<script type="application/ld+json" is:inline set:html={JSON.stringify(withServiceMeta(data, { url: 'https://asreseo.com/', image: '/og-default.png', idNamespace: 'home-service' }))}></script>
+<script type="application/ld+json" is:inline set:html={safeJson(offerCatalogData)}></script>
+<script type="application/ld+json" is:inline set:html={safeJson(webPageData)}></script>

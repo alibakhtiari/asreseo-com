@@ -27,11 +27,10 @@ const structuredData = {
   'name': 'Content Calendar Design & Publishing Planning',
   'description': 'Expert editorial calendar services for websites and social feeds with strategic planning and automated, regular content publishing.',
   'serviceType': 'Content Calendar & Editorial Planning',
+  'dateModified': '2026-12-14',
   'inLanguage': 'en-US',
   'provider': {
-    '@type': 'Organization',
-    'name': 'AsreSEO',
-    'url': 'https://asreseo.com'
+    '@id': 'https://asreseo.com/#organization'
   },
   'hasOfferCatalog': {
     '@type': 'OfferCatalog',
@@ -365,29 +364,26 @@ const breadcrumbs = [
   { position: 3, name: 'Content Calendar', item: 'https://asreseo.com/services/content/content-calendar/' }
 ];
 
-// HowTo is generated from the SAME `workflowSteps` array that renders the
-// visible numbered section below, so the markup and the schema can never drift.
-// Step URLs point at real on-page anchors (#step-1 … #step-6).
-const howToSchema = {
+// ItemList generated from the SAME `workflowSteps` array (replaces retired HowTo).
+const workflowListSchema = {
   '@context': 'https://schema.org',
-  '@type': 'HowTo',
-  name: 'How to design and run a content calendar',
+  '@type': 'ItemList',
+  name: 'Content Calendar Design and Execution Process',
   description:
     'AsreSEO’s 6-step approach to building, executing and optimizing website and social content calendars',
-  inLanguage: 'en-US',
-  totalTime: 'P30D',
-  step: workflowSteps.map((s, i) => ({
-    '@type': 'HowToStep',
+  numberOfItems: workflowSteps.length,
+  itemListElement: workflowSteps.map((s, i) => ({
+    '@type': 'ListItem',
     position: i + 1,
     name: s.step,
-    text: s.desc,
+    description: s.desc,
     url: `https://asreseo.com/services/content/content-calendar/#step-${i + 1}`,
   })),
 };
 ---
 <BaseLayout
   lang="en"
-  title='Content Calendar, Site Planning & Publishing Automation | AsreSEO'
+  title='SEO Content Calendar & Editorial Planning | AsreSEO'
   description='Content calendar design and site editorial planning with publishing automation; blog and social scheduling, a ready sample calendar and monthly AsreSEO performance reports.'
   keywords='content calendar, site content calendar, publishing automation, content planning, content calendar'
   canonical='/services/content/content-calendar/'
@@ -397,9 +393,9 @@ const howToSchema = {
   twitterCard='summary_large_image'
 >
 <div class="min-h-screen bg-[#000000] text-slate-100 wireframe-grid">
-      <script id="structured-data" type="application/ld+json" is:inline set:html={JSON.stringify(withServiceMeta(structuredData, { url: 'https://asreseo.com/services/content/content-calendar/', image: '/og/content-calendar-hero.jpg' }))} />
+      <script id="structured-data" type="application/ld+json" is:inline set:html={JSON.stringify(withServiceMeta(structuredData, { url: 'https://asreseo.com/services/content/content-calendar/', image: '/og/content-calendar-hero.jpg' })).replace(/</g, '\\u003c')} />
       <BreadcrumbStructuredData items={breadcrumbs} />
-      <script id="howto-structured-data" type="application/ld+json" is:inline set:html={JSON.stringify(howToSchema)} />
+      <script id="workflow-structured-data" type="application/ld+json" is:inline set:html={JSON.stringify(workflowListSchema).replace(/</g, '\\u003c')} />
 
       <Header lang="en" />
 
@@ -418,28 +414,14 @@ const howToSchema = {
           theme="blue"
         />
 
-        <!-- Answer-first block for the head query. A standalone, quotable
-             definition sitting directly under the H1 — no heading, so the
-             answer itself is the first thing Google reads. -->
-        <section class="py-8 md:py-10 bg-white border-b border-blue-100">
+        <section class="py-10 border-b border-white/10">
           <div class="container-custom max-w-4xl text-left">
-            <span class="inline-block bg-blue-100 text-blue-700 text-xs md:text-sm font-medium px-3 py-1 rounded-full mb-4">
-              What is a content calendar?
-            </span>
-            <p class="text-base md:text-lg text-gray-700 leading-loose bg-blue-50/50 p-6 rounded-2xl border border-blue-100">
-              <strong>A content calendar</strong> is a scheduled document specifying what content publishes when, on which channel and toward which goal. It unites website, blog, email newsletter and social feeds in a single plan, logging each row’s title, target keyword, format (article, video, carousel), owner, edit status and publish date. A content calendar removes day-to-day, last-minute publishing decisions, lets the team foresee seasonal content and campaigns, and keeps important topic clusters from slipping. It is usually written four weeks ahead and refreshed weekly against real page and post performance. Its practical output is a plan everyone works from — nothing ships without a date and an owner.
+            <h2 class="text-2xl md:text-3xl font-bold text-white mb-3">What goes into an SEO content calendar?</h2>
+            <p class="text-base md:text-lg text-slate-300 leading-relaxed">
+              An SEO content calendar maps each topic to a search intent, a page to create or update, an owner, and a publish date. AsreSEO uses Search Console data and editorial capacity to prioritize work, then reviews performance to decide what to update next.
             </p>
-          </div>
-        </section>
-
-        <!-- AEO Direct Answer Section -->
-        <section class="py-10 bg-blue-50/60 border-y border-blue-100">
-          <div class="container-custom max-w-4xl text-left">
-            <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-3">
-              What is a site content calendar, and how does it keep publishing consistent?
-            </h2>
-            <p class="text-base md:text-lg text-gray-700 leading-relaxed bg-white p-6 rounded-2xl shadow-xs border border-blue-100">
-              <strong>A site content calendar</strong> is a scheduled roadmap stating which topics publish when, by which writer and toward which SEO or promotional goal across website and social feeds. Building it with publishing discipline and automation tooling cuts human error and wasted time, and guarantees every keyword in your Google Search Console topic clusters gets covered systematically.
+            <p class="mt-4 text-slate-300">
+              Build your own plan with our <a href="/blog/content-calendar-guide/" class="text-[#CCFF00] underline">content calendar guide and sample schedule</a>.
             </p>
           </div>
         </section>

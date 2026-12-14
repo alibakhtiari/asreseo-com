@@ -97,6 +97,7 @@ const validOgImages: OgImage[] = (() => {
 const primaryTwitterImage = new URL(validOgImages[0].url, SITE).href;
 
 import FloatingActions from '../components/FloatingActions.astro';
+import OrganizationStructuredData from '../components/OrganizationStructuredData.astro';
 import '../styles/globals.css';
 ---
 <!doctype html>
@@ -138,6 +139,7 @@ import '../styles/globals.css';
     <meta name="twitter:creator" content="@asreseo" />
     <!-- Preload Self-Hosted Critical Variable Font for Zero-CLS Initial Paint -->
     <link rel="preload" href="/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <OrganizationStructuredData lang={lang} />
     <slot name="head" />
   </head>
   <body class="font-sans antialiased bg-[#000000] text-slate-100 selection:bg-[#CCFF00] selection:text-black">
