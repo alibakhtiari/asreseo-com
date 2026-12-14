@@ -3,13 +3,10 @@ import { withServiceMeta } from '../../../../lib/service-schema';
 import BaseLayout from '../../../../layouts/BaseLayout.astro';
 import Header from '../../../../components/Layout/Header.astro';
 import Footer from '../../../../components/Layout/Footer.astro';
-import Button from '../../../../components/ui/button/Button.astro';
 import Card from '../../../../components/ui/card/Card.astro';
 import CardContent from '../../../../components/ui/card/CardContent.astro';
 import CardHeader from '../../../../components/ui/card/CardHeader.astro';
 import CardTitle from '../../../../components/ui/card/CardTitle.astro';
-import Badge from '../../../../components/ui/badge/Badge.astro';
-import Picture from '../../../../components/ui/Picture.astro';
 import Icon from '../../../../components/ui/Icon.astro';
 import ServiceHero from '../../../../components/Services/ServiceHero.astro';
 import ServiceFAQ from '../../../../components/Services/ServiceFAQ.astro';
@@ -249,7 +246,7 @@ const breadcrumbs = [
             </div>
 
             <div class="grid md:grid-cols-2 gap-8">
-              {campaignTypes.map((campaign, index) => (
+              {campaignTypes.map((campaign) => (
                 <Card class="bg-[#0a0e17] border-2 border-white/15 brutalist-card hover:border-[#CCFF00] transition-colors rounded-none">
                   <CardHeader class="pb-4">
                     <div class="flex items-center gap-3 mb-3">
@@ -262,7 +259,7 @@ const breadcrumbs = [
                   </CardHeader>
                   <CardContent>
                     <div class="space-y-2 border-t border-white/10 pt-4">
-                      {campaign.benefits.map((benefit, benefitIndex) => (
+                      {campaign.benefits.map((benefit) => (
                         <div class="flex items-center gap-2 text-sm text-slate-300">
                           <Icon name="check-circle" class="h-4 w-4 text-[#CCFF00] shrink-0" />
                           <span>{benefit}</span>
@@ -290,7 +287,7 @@ const breadcrumbs = [
             </div>
 
             <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
-              {features.map((feature, index) => (
+              {features.map((feature) => (
                 <Card class="bg-[#0a0e17] border-2 border-white/15 brutalist-card hover:border-[#CCFF00] transition-colors rounded-none">
                   <CardHeader class="pb-4">
                     <div class="flex items-center gap-3 mb-3">
@@ -305,7 +302,7 @@ const breadcrumbs = [
                       {feature.description}
                     </p>
                     <div class="space-y-2 border-t border-white/10 pt-4">
-                      {feature.benefits.map((benefit, benefitIndex) => (
+                      {feature.benefits.map((benefit) => (
                         <div class="flex items-center gap-2 text-sm text-slate-300">
                           <Icon name="check-circle" class="h-4 w-4 text-[#CCFF00] shrink-0" />
                           <span>{benefit}</span>

@@ -301,7 +301,7 @@ const breadcrumbs = [
             </div>
 
             <div class="grid md:grid-cols-2 gap-8">
-              {designPrinciples.map((principle, index) => (
+              {designPrinciples.map((principle) => (
                 <Card class="hover:shadow-xl transition-[color,background-color,border-color,transform] duration-300 group border-0 shadow-lg">
                   <CardHeader class="pb-4">
                     <div class="flex items-center gap-3 mb-3">
@@ -314,7 +314,7 @@ const breadcrumbs = [
                   </CardHeader>
                   <CardContent>
                     <div class="space-y-1">
-                      {principle.benefits.map((benefit, benefitIndex) => (
+                      {principle.benefits.map((benefit) => (
                         <div class="flex items-center gap-2 text-sm text-slate-400">
                           <Icon name="check-circle2" class="h-4 w-4 text-green-500 shrink-0" />
                           {benefit}
@@ -341,14 +341,14 @@ const breadcrumbs = [
             </div>
 
             <div class="space-y-8">
-              {seoFeatures.map((category, index) => (
+              {seoFeatures.map((category) => (
                 <Card class="p-6 border-0 shadow-lg">
                   <CardHeader class="pb-4">
                     <CardTitle class="text-2xl text-center">{category.category}</CardTitle>
                   </CardHeader>
                   <CardContent>
                     <div class={`grid ${category.category === 'UX/UI Excellence' ? 'md:grid-cols-3' : 'md:grid-cols-5'} gap-4`}>
-                      {category.features.map((feature, featureIndex) => (
+                      {category.features.map((feature) => (
                         <div class="text-center p-4 bg-white rounded-lg border">
                           <Icon name="check-circle2" class="h-6 w-6 text-green-500 mx-auto mb-2" />
                           <p class="text-sm font-medium text-gray-900">{feature}</p>
@@ -375,7 +375,7 @@ const breadcrumbs = [
             </div>
 
             <div class="grid md:grid-cols-3 gap-8">
-              {conversionElements.map((element, index) => (
+              {conversionElements.map((element) => (
                 <Card class="hover:shadow-lg transition-[color,background-color,border-color,transform] duration-300">
                   <CardHeader>
                     <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mb-4">
@@ -406,13 +406,13 @@ const breadcrumbs = [
             </div>
 
             <div class="grid md:grid-cols-2 gap-8">
-              {technologyStack.map((tech, index) => (
+              {technologyStack.map((tech) => (
                 <Card class="hover:shadow-md transition-shadow">
                   <CardContent class="p-6">
                     <h3 class="text-xl font-semibold mb-2">{tech.name}</h3>
                     <p class="text-slate-400 mb-4">{tech.description}</p>
                     <div class="flex flex-wrap gap-2">
-                      {tech.benefits.map((benefit, benefitIndex) => (
+                      {tech.benefits.map((benefit) => (
                         <Badge variant="outline" class="text-sm">
                           {benefit}
                         </Badge>
@@ -448,7 +448,7 @@ const breadcrumbs = [
                   </tr>
                 </thead>
                 <tbody class="divide-y divide-white/10">
-                  {comparisonFeatures.map((comp, index) => (
+                  {comparisonFeatures.map((comp) => (
                     <tr class="hover:bg-white/5 transition-colors">
                       <td class="px-6 py-4 font-medium text-white">{comp.feature}</td>
                       <td class="px-6 py-4 text-center text-[#CCFF00] font-mono font-bold bg-black/40">

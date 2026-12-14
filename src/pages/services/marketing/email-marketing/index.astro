@@ -7,7 +7,6 @@ import Card from '../../../../components/ui/card/Card.astro';
 import CardContent from '../../../../components/ui/card/CardContent.astro';
 import CardHeader from '../../../../components/ui/card/CardHeader.astro';
 import CardTitle from '../../../../components/ui/card/CardTitle.astro';
-import Badge from '../../../../components/ui/badge/Badge.astro';
 import Icon from '../../../../components/ui/Icon.astro';
 import ServiceHero from '../../../../components/Services/ServiceHero.astro';
 import ServiceStats from '../../../../components/Services/ServiceStats.astro';
@@ -241,7 +240,7 @@ const structuredData = {
             </div>
 
             <div class="grid md:grid-cols-2 gap-8">
-              {campaignTypes.map((campaign, index) => (
+              {campaignTypes.map((campaign) => (
                 <Card class="hover:shadow-xl transition-[color,background-color,border-color,transform] duration-300 group border-0 shadow-lg">
                   <CardHeader class="pb-4">
                     <div class="flex items-center gap-3 mb-3">
@@ -279,7 +278,7 @@ const structuredData = {
             </div>
 
             <div class="grid md:grid-cols-2 gap-8">
-              {features.map((feature, index) => (
+              {features.map((feature) => (
                 <Card class="hover:shadow-xl transition-[color,background-color,border-color,transform] duration-300 group border-0 shadow-lg bg-white">
                   <CardHeader class="pb-4">
                     <div class="flex items-center gap-3 mb-3">
@@ -294,7 +293,7 @@ const structuredData = {
                       {feature.description}
                     </p>
                     <div class="space-y-2">
-                      {feature.benefits.map((benefit, benefitIndex) => (
+                      {feature.benefits.map((benefit) => (
                         <div class="flex items-center gap-2 text-sm text-slate-400">
                           <Icon name="check-circle" class="h-4 w-4 text-green-500 shrink-0" />
                           {benefit}

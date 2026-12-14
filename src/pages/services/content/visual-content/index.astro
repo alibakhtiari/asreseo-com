@@ -356,7 +356,7 @@ const structuredData = {
             </div>
 
             <div class="grid md:grid-cols-2 gap-8">
-              {contentTypes.map((content, index) => (
+              {contentTypes.map((content) => (
                 <Card class="hover:shadow-xl transition-[color,background-color,border-color,transform] duration-300 group border-0 shadow-lg">
                   <CardHeader class="pb-4">
                     <div class="flex items-center gap-3 mb-3">
@@ -398,7 +398,7 @@ const structuredData = {
             </div>
 
             <div class="space-y-12">
-              {serviceCategories.map((category, index) => (
+              {serviceCategories.map((category) => (
                 <div class="bg-white rounded-xl shadow-lg p-8">
                   <div class="flex items-center gap-4 mb-6">
                     <div class="w-16 h-16 bg-pink-100 rounded-full flex items-center justify-center">
@@ -407,7 +407,7 @@ const structuredData = {
                     <h3 class="text-2xl font-bold text-gray-900">{category.category}</h3>
                   </div>
                   <div class="grid md:grid-cols-3 gap-6">
-                    {category.services.map((service, serviceIndex) => (
+                    {category.services.map((service) => (
                       <Card class="hover:shadow-md transition-shadow">
                         <CardHeader>
                           <CardTitle class="text-lg">{service.name}</CardTitle>
@@ -415,7 +415,7 @@ const structuredData = {
                         <CardContent>
                           <p class="text-slate-400 mb-3 text-sm">{service.description}</p>
                           <div class="flex flex-wrap gap-1">
-                            {service.formats.map((format, formatIndex) => (
+                            {service.formats.map((format) => (
                               <Badge variant="outline" class="text-xs">
                                 {format}
                               </Badge>
@@ -444,7 +444,7 @@ const structuredData = {
             </div>
 
             <div class="grid md:grid-cols-2 gap-8">
-              {techniques.map((technique, index) => (
+              {techniques.map((technique) => (
                 <Card class="hover:shadow-lg transition-[color,background-color,border-color,transform] duration-300">
                   <CardContent class="p-6">
                     <div class="flex items-start gap-4">
@@ -483,7 +483,7 @@ const structuredData = {
             </div>
 
             <div class="grid md:grid-cols-2 gap-8">
-              {features.map((feature, index) => (
+              {features.map((feature) => (
                 <Card class="hover:shadow-xl transition-[color,background-color,border-color,transform] duration-300 group border-0 shadow-lg bg-white">
                   <CardHeader class="pb-4">
                     <div class="flex items-center gap-3 mb-3">
@@ -498,7 +498,7 @@ const structuredData = {
                       {feature.description}
                     </p>
                     <div class="space-y-2">
-                      {feature.benefits.map((benefit, benefitIndex) => (
+                      {feature.benefits.map((benefit) => (
                         <div class="flex items-center gap-2 text-sm text-slate-400">
                           <Icon name="check-circle2" class="h-4 w-4 text-green-500 shrink-0" />
                           {benefit}

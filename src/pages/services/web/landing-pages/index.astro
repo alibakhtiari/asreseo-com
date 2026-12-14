@@ -305,7 +305,7 @@ const structuredData = {
             </div>
 
             <div class="grid md:grid-cols-2 gap-8">
-              {landingFeatures.map((feature, index) => (
+              {landingFeatures.map((feature) => (
                 <Card class="hover:shadow-xl transition-[color,background-color,border-color,transform] duration-300 group border-0 shadow-lg">
                   <CardHeader class="pb-4">
                     <div class="flex items-center gap-3 mb-3">
@@ -320,7 +320,7 @@ const structuredData = {
                       {feature.description}
                     </p>
                     <div class="space-y-2">
-                      {feature.benefits.map((benefit, benefitIndex) => (
+                      {feature.benefits.map((benefit) => (
                         <div class="flex items-center gap-2 text-sm text-slate-400">
                           <Icon name="check-circle2" class="h-4 w-4 text-green-500 shrink-0" />
                           {benefit}
@@ -347,7 +347,7 @@ const structuredData = {
             </div>
 
             <div class="grid md:grid-cols-2 gap-8">
-              {conversionElements.map((element, index) => (
+              {conversionElements.map((element) => (
                 <Card class="hover:shadow-lg transition-[color,background-color,border-color,transform] duration-300">
                   <CardContent class="p-6">
                     <div class="flex items-start gap-4">
@@ -386,7 +386,7 @@ const structuredData = {
             </div>
 
             <div class="grid md:grid-cols-2 gap-8">
-              {caseStudies.map((study, index) => (
+              {caseStudies.map((study) => (
                 <Card class="hover:shadow-lg transition-shadow border-0 shadow-md">
                   <CardContent class="p-8">
                     <div class="text-center mb-6">
@@ -434,7 +434,7 @@ const structuredData = {
             </div>
 
             <div class="grid md:grid-cols-2 gap-8">
-              {toolsIntegration.map((tool, index) => (
+              {toolsIntegration.map((tool) => (
                 <Card class="hover:shadow-md transition-shadow">
                   <CardContent class="p-6">
                     <div class="flex items-start gap-4">

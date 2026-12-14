@@ -3,13 +3,10 @@ import { withServiceMeta } from '../../../../lib/service-schema';
 import BaseLayout from '../../../../layouts/BaseLayout.astro';
 import Header from '../../../../components/Layout/Header.astro';
 import Footer from '../../../../components/Layout/Footer.astro';
-import Button from '../../../../components/ui/button/Button.astro';
 import Card from '../../../../components/ui/card/Card.astro';
 import CardContent from '../../../../components/ui/card/CardContent.astro';
 import CardHeader from '../../../../components/ui/card/CardHeader.astro';
 import CardTitle from '../../../../components/ui/card/CardTitle.astro';
-import Badge from '../../../../components/ui/badge/Badge.astro';
-import Picture from '../../../../components/ui/Picture.astro';
 import Icon from '../../../../components/ui/Icon.astro';
 import ServiceHero from '../../../../components/Services/ServiceHero.astro';
 import ServiceStats from '../../../../components/Services/ServiceStats.astro';
@@ -18,13 +15,6 @@ import ServiceBenefits from '../../../../components/Services/ServiceBenefits.ast
 
 // Tailwind only sees class names that literally appear in source, so a runtime
 // `bg-${color}-100` is invisible to it. Map them explicitly instead.
-const channelTile: Record<string, string> = {
-  blue: 'bg-blue-100', green: 'bg-green-100', purple: 'bg-purple-100', cyan: 'bg-cyan-100',
-};
-const channelTileHover: Record<string, string> = {
-  blue: 'group-hover:bg-blue-200', green: 'group-hover:bg-green-200',
-  purple: 'group-hover:bg-purple-200', cyan: 'group-hover:bg-cyan-200',
-};
 import ServiceFAQ from '../../../../components/Services/ServiceFAQ.astro';
 import ServiceCTA from '../../../../components/Services/ServiceCTA.astro';
 import BreadcrumbStructuredData from '../../../../components/BreadcrumbStructuredData.astro';
@@ -280,7 +270,7 @@ const breadcrumbs = [
             </div>
 
             <div class="grid md:grid-cols-2 gap-8">
-              {marketingChannels.map((channel, index) => (
+              {marketingChannels.map((channel) => (
                 <Card class="bg-[#0a0e17] border-2 border-white/15 brutalist-card hover:border-[#CCFF00] transition-colors rounded-none">
                   <CardHeader class="pb-4">
                     <div class="flex items-center gap-3 mb-3">
@@ -293,7 +283,7 @@ const breadcrumbs = [
                   </CardHeader>
                   <CardContent>
                     <div class="flex flex-wrap gap-2 border-t border-white/10 pt-4">
-                      {channel.platforms.map((platform, platformIndex) => (
+                      {channel.platforms.map((platform) => (
                         <span class="text-xs font-mono uppercase bg-black px-2.5 py-1 border border-white/20 text-slate-300">
                           {platform}
                         </span>
@@ -320,7 +310,7 @@ const breadcrumbs = [
             </div>
 
             <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
-              {features.map((feature, index) => (
+              {features.map((feature) => (
                 <Card class="bg-[#0a0e17] border-2 border-white/15 brutalist-card hover:border-[#CCFF00] transition-colors rounded-none">
                   <CardHeader class="pb-4">
                     <div class="flex items-center gap-3 mb-3">
@@ -335,7 +325,7 @@ const breadcrumbs = [
                       {feature.description}
                     </p>
                     <div class="space-y-2 border-t border-white/10 pt-4">
-                      {feature.benefits.map((benefit, benefitIndex) => (
+                      {feature.benefits.map((benefit) => (
                         <div class="flex items-center gap-2 text-sm text-slate-300">
                           <Icon name="check-circle" class="h-4 w-4 text-[#CCFF00] shrink-0" />
                           <span>{benefit}</span>
@@ -396,7 +386,7 @@ const breadcrumbs = [
             </div>
 
             <div class="grid md:grid-cols-2 gap-6">
-              {campaignTypes.map((campaign, index) => (
+              {campaignTypes.map((campaign) => (
                 <Card class="bg-[#0a0e17] border-2 border-white/15 brutalist-card hover:border-[#CCFF00] transition-colors rounded-none">
                   <CardHeader>
                     <CardTitle class="text-xl font-bold uppercase text-white">{campaign.title}</CardTitle>
@@ -405,7 +395,7 @@ const breadcrumbs = [
                   <CardContent>
                     <div class="space-y-2 border-t border-white/10 pt-4">
                       <h4 class="font-mono text-xs uppercase tracking-wider text-[#CCFF00] mb-2">Example campaigns:</h4>
-                      {campaign.examples.map((example, exampleIndex) => (
+                      {campaign.examples.map((example) => (
                         <div class="flex items-center gap-2 text-sm text-slate-300">
                           <Icon name="check-circle" class="h-3 w-3 text-[#CCFF00] shrink-0" />
                           <span>{example}</span>

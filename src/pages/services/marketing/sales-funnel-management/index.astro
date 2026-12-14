@@ -321,7 +321,7 @@ const structuredData = {
                         </div>
                         <p class="text-slate-400 mb-3">{stage.description}</p>
                         <div class="flex flex-wrap gap-2">
-                          {stage.activities.map((activity, actIndex) => (
+                          {stage.activities.map((activity) => (
                             <Badge variant="outline" class="text-sm">
                               {activity}
                             </Badge>
@@ -349,7 +349,7 @@ const structuredData = {
             </div>
 
             <div class="grid md:grid-cols-2 gap-8">
-              {services.map((service, index) => (
+              {services.map((service) => (
                 <Card class="hover:shadow-xl transition-[color,background-color,border-color,transform] duration-300 group border-0 shadow-lg bg-white">
                   <CardHeader class="pb-4">
                     <div class="flex items-center gap-3 mb-3">
@@ -364,7 +364,7 @@ const structuredData = {
                       {service.description}
                     </p>
                     <div class="space-y-2">
-                      {service.benefits.map((benefit, benefitIndex) => (
+                      {service.benefits.map((benefit) => (
                         <div class="flex items-center gap-2 text-sm text-slate-400">
                           <Icon name="check-circle2" class="h-4 w-4 text-green-500 shrink-0" />
                           {benefit}
@@ -391,7 +391,7 @@ const structuredData = {
             </div>
 
             <div class="grid md:grid-cols-3 gap-8">
-              {optimizationStrategies.map((strategy, index) => (
+              {optimizationStrategies.map((strategy) => (
                 <Card class="hover:shadow-xl transition-[color,background-color,border-color,transform] duration-300 group border-0 shadow-lg">
                   <CardHeader class="pb-4">
                     <div class="flex items-center gap-3 mb-3">
@@ -404,7 +404,7 @@ const structuredData = {
                   </CardHeader>
                   <CardContent>
                     <div class="space-y-1">
-                      {strategy.techniques.map((technique, techniqueIndex) => (
+                      {strategy.techniques.map((technique) => (
                         <div class="flex items-center gap-2 text-sm text-slate-400">
                           <Icon name="check-circle2" class="h-4 w-4 text-green-500 shrink-0" />
                           {technique}

@@ -442,7 +442,7 @@ const workflowListSchema = {
             </div>
 
             <div class="grid md:grid-cols-2 gap-8">
-              {pillars.map((pillar, index) => (
+              {pillars.map((pillar) => (
                 <Card class="hover:shadow-xl transition-[color,background-color,border-color,transform] duration-300 group border-0 shadow-lg">
                   <CardHeader class="pb-4">
                     <div class="flex items-center gap-3 mb-3">
@@ -455,7 +455,7 @@ const workflowListSchema = {
                   </CardHeader>
                   <CardContent>
                     <div class="space-y-1">
-                      {pillar.benefits.map((benefit, benefitIndex) => (
+                      {pillar.benefits.map((benefit) => (
                         <div class="flex items-center gap-2 text-sm text-slate-400">
                           <Icon name="check-circle2" class="h-4 w-4 text-green-500 shrink-0" />
                           {benefit}
@@ -482,7 +482,7 @@ const workflowListSchema = {
             </div>
 
             <div class="grid md:grid-cols-3 gap-8">
-              {strategies.map((strategy, index) => (
+              {strategies.map((strategy) => (
                 <Card class="hover:shadow-xl transition-[color,background-color,border-color,transform] duration-300 group border-0 shadow-lg bg-white">
                   <CardHeader class="pb-4">
                     <div class="flex items-center gap-3 mb-3">
@@ -496,7 +496,7 @@ const workflowListSchema = {
                   </CardHeader>
                   <CardContent>
                     <div class="space-y-1">
-                      {strategy.examples.map((example, exampleIndex) => (
+                      {strategy.examples.map((example) => (
                         <div class="flex items-center gap-2 text-sm text-slate-400">
                           <Icon name="badge-check" class="h-4 w-4 text-green-500 shrink-0" />
                           {example}
@@ -523,7 +523,7 @@ const workflowListSchema = {
             </div>
 
             <div class="grid md:grid-cols-2 gap-8">
-              {features.map((feature, index) => (
+              {features.map((feature) => (
                 <Card class="hover:shadow-xl transition-[color,background-color,border-color,transform] duration-300 group border-0 shadow-lg">
                   <CardHeader class="pb-4">
                     <div class="flex items-center gap-3 mb-3">
@@ -538,7 +538,7 @@ const workflowListSchema = {
                       {feature.description}
                     </p>
                     <div class="space-y-2">
-                      {feature.benefits.map((benefit, benefitIndex) => (
+                      {feature.benefits.map((benefit) => (
                         <div class="flex items-center gap-2 text-sm text-slate-400">
                           <Icon name="check-circle2" class="h-4 w-4 text-green-500 shrink-0" />
                           {benefit}
@@ -565,7 +565,7 @@ const workflowListSchema = {
             </div>
 
             <div class="max-w-4xl mx-auto space-y-6">
-              {tools.map((tool, index) => (
+              {tools.map((tool) => (
                 <Card class="hover:shadow-md transition-shadow">
                   <CardContent class="p-6">
                     <div class="flex items-start gap-4">
@@ -578,7 +578,7 @@ const workflowListSchema = {
                         </h3>
                         <p class="text-slate-400 mb-3">{tool.description}</p>
                         <div class="flex flex-wrap gap-2">
-                          {tool.features.map((feature, featureIndex) => (
+                          {tool.features.map((feature) => (
                             <Badge variant="outline" class="text-sm">
                               {feature}
                             </Badge>

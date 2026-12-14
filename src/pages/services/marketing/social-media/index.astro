@@ -7,7 +7,6 @@ import Card from '../../../../components/ui/card/Card.astro';
 import CardContent from '../../../../components/ui/card/CardContent.astro';
 import CardHeader from '../../../../components/ui/card/CardHeader.astro';
 import CardTitle from '../../../../components/ui/card/CardTitle.astro';
-import Badge from '../../../../components/ui/badge/Badge.astro';
 import Icon from '../../../../components/ui/Icon.astro';
 import ServiceHero from '../../../../components/Services/ServiceHero.astro';
 import ServiceStats from '../../../../components/Services/ServiceStats.astro';
@@ -15,25 +14,11 @@ import ServiceFAQ from '../../../../components/Services/ServiceFAQ.astro';
 import ServiceCTA from '../../../../components/Services/ServiceCTA.astro';
 import BreadcrumbStructuredData from '../../../../components/BreadcrumbStructuredData.astro';
 
-const lang = 'en' as const;
 const localize = (p: string) => p;
 
 // Tailwind only sees class names that literally appear in source, so a runtime
 // `bg-${color}-100` is invisible to it. Map them explicitly instead. Icons use
 // -700 rather than -600 so they clear the 3:1 WCAG 1.4.11 floor on a -100 tile.
-const platformTile: Record<string, string> = {
-  pink: 'bg-pink-100', blue: 'bg-blue-100', cyan: 'bg-cyan-100',
-  red: 'bg-red-100', purple: 'bg-purple-100',
-};
-const platformTileHover: Record<string, string> = {
-  pink: 'group-hover:bg-pink-200', blue: 'group-hover:bg-blue-200',
-  cyan: 'group-hover:bg-cyan-200', red: 'group-hover:bg-red-200',
-  purple: 'group-hover:bg-purple-200',
-};
-const platformIcon: Record<string, string> = {
-  pink: 'text-pink-700', blue: 'text-blue-700', cyan: 'text-cyan-700',
-  red: 'text-red-700', purple: 'text-purple-700',
-};
 
 
 
@@ -285,7 +270,7 @@ const structuredData = {
             </div>
 
             <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-              {socialPlatforms.map((platform, index) => (
+              {socialPlatforms.map((platform) => (
                 <Card class="bg-[#0a0e17] border-2 border-white/15 brutalist-card hover:border-[#CCFF00] transition-colors rounded-none">
                   <CardHeader class="pb-4">
                     <div class="flex items-center gap-3 mb-3">
@@ -298,7 +283,7 @@ const structuredData = {
                   </CardHeader>
                   <CardContent>
                     <div class="space-y-2 border-t border-white/10 pt-4">
-                      {platform.features.map((feature, featureIndex) => (
+                      {platform.features.map((feature) => (
                         <div class="flex items-center gap-2 text-sm text-slate-300">
                           <Icon name="check-circle" class="h-4 w-4 text-[#CCFF00] shrink-0" />
                           <span>{feature}</span>
@@ -326,7 +311,7 @@ const structuredData = {
             </div>
 
             <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
-              {features.map((feature, index) => (
+              {features.map((feature) => (
                 <Card class="bg-[#0a0e17] border-2 border-white/15 brutalist-card hover:border-[#CCFF00] transition-colors rounded-none">
                   <CardHeader class="pb-4">
                     <div class="flex items-center gap-3 mb-3">
@@ -341,7 +326,7 @@ const structuredData = {
                       {feature.description}
                     </p>
                     <div class="space-y-2 border-t border-white/10 pt-4">
-                      {feature.benefits.map((benefit, benefitIndex) => (
+                      {feature.benefits.map((benefit) => (
                         <div class="flex items-center gap-2 text-sm text-slate-300">
                           <Icon name="check-circle" class="h-4 w-4 text-[#CCFF00] shrink-0" />
                           <span>{benefit}</span>
@@ -442,7 +427,7 @@ const structuredData = {
             </div>
 
             <div class="space-y-6">
-              {workflowSteps.map((step, index) => (
+              {workflowSteps.map((step) => (
                 <div class="flex items-center gap-6 p-6 bg-white/80 rounded-xl shadow-xs">
                   <div class="w-14 h-14 bg-pink-100 rounded-full flex items-center justify-center text-2xl font-bold text-pink-700 shrink-0">
                     {step.step}

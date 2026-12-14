@@ -247,7 +247,7 @@ const breadcrumbs = [
                         </div>
 
                         <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-                            {technicalServices.map((service, index) => (
+                            {technicalServices.map((service) => (
                                 <Card class="bg-[#0a0e17] border-2 border-white/15 brutalist-card hover:border-[#CCFF00] transition-colors rounded-none">
                                     <CardHeader class="pb-4">
                                         <div class="flex items-center gap-3 mb-3">
@@ -262,7 +262,7 @@ const breadcrumbs = [
                                             {service.description}
                                         </p>
                                         <div class="space-y-2 border-t border-white/10 pt-4">
-                                            {service.benefits.map((benefit, benefitIndex) => (
+                                            {service.benefits.map((benefit) => (
                                                 <div class="flex items-center gap-2 text-sm text-slate-300">
                                                     <Icon name="check-circle" class="h-4 w-4 text-[#CCFF00] shrink-0" />
                                                     <span>{benefit}</span>
@@ -290,7 +290,7 @@ const breadcrumbs = [
                         </div>
 
                         <div class="grid md:grid-cols-2 gap-8">
-                            {onPageServices.map((service, index) => (
+                            {onPageServices.map((service) => (
                                 <Card class="bg-[#0a0e17] border-2 border-white/15 brutalist-card hover:border-[#CCFF00] transition-colors rounded-none">
                                     <CardHeader class="pb-4">
                                         <div class="flex items-center gap-3 mb-3">
@@ -305,7 +305,7 @@ const breadcrumbs = [
                                             {service.description}
                                         </p>
                                         <div class="space-y-2 border-t border-white/10 pt-4">
-                                            {service.benefits.map((benefit, benefitIndex) => (
+                                            {service.benefits.map((benefit) => (
                                                 <div class="flex items-center gap-2 text-sm text-slate-300">
                                                     <Icon name="check-circle" class="h-4 w-4 text-[#CCFF00] shrink-0" />
                                                     <span>{benefit}</span>
@@ -333,7 +333,7 @@ const breadcrumbs = [
                         </div>
 
                         <div class="grid md:grid-cols-3 gap-8">
-                            {coreWebVitals.map((vital, index) => (
+                            {coreWebVitals.map((vital) => (
                                 <Card class="bg-[#0a0e17] border-2 border-white/15 brutalist-card hover:border-[#CCFF00] transition-colors rounded-none">
                                     <CardHeader class="pb-4">
                                         <div class="flex items-center gap-3 mb-3">

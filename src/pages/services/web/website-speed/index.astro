@@ -290,7 +290,7 @@ const breadcrumbs = [
             </div>
 
             <div class="grid md:grid-cols-2 gap-8">
-              {speedFeatures.map((feature, index) => (
+              {speedFeatures.map((feature) => (
                 <Card class="hover:shadow-xl transition-[color,background-color,border-color,transform] duration-300 group border-0 shadow-lg">
                   <CardHeader class="pb-4">
                     <div class="flex items-center gap-3 mb-3">
@@ -305,7 +305,7 @@ const breadcrumbs = [
                       {feature.description}
                     </p>
                     <div class="space-y-2">
-                      {feature.benefits.map((benefit, benefitIndex) => (
+                      {feature.benefits.map((benefit) => (
                         <div class="flex items-center gap-2 text-sm text-slate-400">
                           <Icon name="check-circle2" class="h-4 w-4 text-green-500 shrink-0" />
                           {benefit}
@@ -332,7 +332,7 @@ const breadcrumbs = [
             </div>
 
             <div class="grid md:grid-cols-3 gap-8">
-              {coreWebVitals.map((vital, index) => (
+              {coreWebVitals.map((vital) => (
                 <Card class="hover:shadow-lg transition-[color,background-color,border-color,transform] duration-300">
                   <CardContent class="p-6">
                     <div class="flex items-start gap-4">
@@ -378,14 +378,14 @@ const breadcrumbs = [
             </div>
 
             <div class="space-y-8">
-              {speedOptimizations.map((category, index) => (
+              {speedOptimizations.map((category) => (
                 <Card class="p-6 border-0 shadow-lg">
                   <CardHeader class="pb-4">
                     <CardTitle class="text-2xl text-center">{category.category}</CardTitle>
                   </CardHeader>
                   <CardContent>
                     <div class="grid md:grid-cols-5 gap-4">
-                      {category.optimizations.map((optimization, optIndex) => (
+                      {category.optimizations.map((optimization) => (
                         <div class="text-center p-4 bg-white rounded-lg border">
                           <Icon name="check-circle2" class="h-6 w-6 text-green-500 mx-auto mb-2" />
                           <p class="text-sm font-medium text-gray-900">{optimization}</p>
@@ -412,7 +412,7 @@ const breadcrumbs = [
             </div>
 
             <div class="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto">
-              {impactMetrics.map((metric, index) => (
+              {impactMetrics.map((metric) => (
                 <Card class="hover:shadow-md transition-shadow">
                   <CardContent class="p-6">
                     <h3 class="text-lg font-semibold text-gray-900 mb-4 text-center">
@@ -451,7 +451,7 @@ const breadcrumbs = [
             </div>
 
             <div class="grid md:grid-cols-2 gap-6">
-              {toolsUsed.map((tool, index) => (
+              {toolsUsed.map((tool) => (
                 <Card class="hover:shadow-md transition-shadow">
                   <CardContent class="p-6">
                     <h3 class="text-xl font-semibold mb-2">{tool.tool}</h3>

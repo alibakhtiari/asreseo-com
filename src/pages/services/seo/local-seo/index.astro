@@ -3,13 +3,10 @@ import { withServiceMeta } from '../../../../lib/service-schema';
 import BaseLayout from '../../../../layouts/BaseLayout.astro';
 import Header from '../../../../components/Layout/Header.astro';
 import Footer from '../../../../components/Layout/Footer.astro';
-import Button from '../../../../components/ui/button/Button.astro';
 import Card from '../../../../components/ui/card/Card.astro';
 import CardContent from '../../../../components/ui/card/CardContent.astro';
 import CardHeader from '../../../../components/ui/card/CardHeader.astro';
 import CardTitle from '../../../../components/ui/card/CardTitle.astro';
-import Badge from '../../../../components/ui/badge/Badge.astro';
-import Picture from '../../../../components/ui/Picture.astro';
 import Icon from '../../../../components/ui/Icon.astro';
 import ServiceHero from '../../../../components/Services/ServiceHero.astro';
 import ServiceFAQ from '../../../../components/Services/ServiceFAQ.astro';
@@ -183,7 +180,7 @@ const breadcrumbs = [
                         </div>
 
                         <div class="grid md:grid-cols-2 gap-8">
-                            {localServices.map((service, index) => (
+                            {localServices.map((service) => (
                                 <Card class="hover:shadow-xl transition-[color,background-color,border-color,transform] duration-300 group animate-fade-in border-0 shadow-lg">
                                     <CardHeader class="pb-4">
                                         <div class="flex items-center gap-3 mb-3">
@@ -198,7 +195,7 @@ const breadcrumbs = [
                                             {service.description}
                                         </p>
                                         <div class="space-y-2">
-                                            {service.benefits.map((benefit, benefitIndex) => (
+                                            {service.benefits.map((benefit) => (
                                                 <div class="flex items-center gap-2 text-sm text-slate-400">
                                                     <Icon name="check-circle" class="h-4 w-4 text-green-500 shrink-0" />
                                                     {benefit}
@@ -225,7 +222,7 @@ const breadcrumbs = [
                         </div>
 
                         <div class="grid md:grid-cols-3 gap-8">
-                            {features.map((feature, index) => (
+                            {features.map((feature) => (
                                 <Card class="hover:shadow-lg transition-[color,background-color,border-color,transform] duration-300 group border-0 shadow-lg bg-white">
                                     <CardHeader class="pb-4">
                                         <div class="flex items-center gap-3 mb-3">

@@ -220,7 +220,7 @@ const breadcrumbs = [
                         </div>
 
                         <div class="grid md:grid-cols-3 gap-8">
-                            {automationFeatures.map((feature, index) => (
+                            {automationFeatures.map((feature) => (
                                 <Card class="hover:shadow-xl transition-[color,background-color,border-color,transform] duration-300 group border-0 shadow-lg bg-white">
                                     <CardHeader class="pb-4">
                                         <div class="flex items-center gap-3 mb-3">
@@ -235,7 +235,7 @@ const breadcrumbs = [
                                             {feature.description}
                                         </p>
                                         <div class="space-y-2">
-                                            {feature.benefits.map((benefit, benefitIndex) => (
+                                            {feature.benefits.map((benefit) => (
                                                 <div class="flex items-center gap-2 text-sm text-slate-400">
                                                     <Icon name="check-circle" class="h-4 w-4 text-green-500 shrink-0" />
                                                     {benefit}
@@ -343,7 +343,7 @@ const breadcrumbs = [
                         </div>
 
                         <div class="grid md:grid-cols-3 gap-8">
-                            {chatbotFeatures.map((feature, index) => (
+                            {chatbotFeatures.map((feature) => (
                                 <Card class="hover:shadow-xl transition-[color,background-color,border-color,transform] duration-300 group border-0 shadow-lg bg-white">
                                     <CardHeader class="pb-4">
                                         <div class="flex items-center gap-3 mb-3">
@@ -358,7 +358,7 @@ const breadcrumbs = [
                                             {feature.description}
                                         </p>
                                         <div class="space-y-2">
-                                            {feature.benefits.map((benefit, benefitIndex) => (
+                                            {feature.benefits.map((benefit) => (
                                                 <div class="flex items-center gap-2 text-sm text-slate-400">
                                                     <Icon name="check-circle" class="h-4 w-4 text-green-500 shrink-0" />
                                                     {benefit}
@@ -386,7 +386,7 @@ const breadcrumbs = [
                         </div>
 
                         <div class="grid md:grid-cols-3 gap-8">
-                            {personalizationFeatures.map((feature, index) => (
+                            {personalizationFeatures.map((feature) => (
                                 <Card class="hover:shadow-xl transition-[color,background-color,border-color,transform] duration-300 group border-0 shadow-lg bg-white">
                                     <CardHeader class="pb-4">
                                         <div class="flex items-center gap-3 mb-3">
@@ -401,7 +401,7 @@ const breadcrumbs = [
                                             {feature.description}
                                         </p>
                                         <div class="space-y-2">
-                                            {feature.benefits.map((benefit, benefitIndex) => (
+                                            {feature.benefits.map((benefit) => (
                                                 <div class="flex items-center gap-2 text-sm text-slate-400">
                                                     <Icon name="check-circle" class="h-4 w-4 text-green-500 shrink-0" />
                                                     {benefit}
