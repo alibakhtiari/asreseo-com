@@ -275,7 +275,7 @@ const structuredData = {
         ]}
       />
 
-      <main>
+      <main id="main-content">
         <!-- Hero Section -->
         <ServiceHero lang="en"
           badge="Professional sales funnel management"
@@ -299,7 +299,7 @@ const structuredData = {
               <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
                 The Standard <span class="gradient-text">Sales Funnel Stages</span>
               </h2>
-              <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+              <p class="text-xl text-slate-400 max-w-3xl mx-auto">
                 The scientific path guiding customers from awareness to final purchase
               </p>
             </div>
@@ -319,7 +319,7 @@ const structuredData = {
                           <h3 class="text-xl font-semibold text-gray-900">{stage.stage}</h3>
                           <Badge class={stageBadge[stage.color] ?? 'bg-gray-100 text-gray-800'}>{stage.percentage}</Badge>
                         </div>
-                        <p class="text-gray-600 mb-3">{stage.description}</p>
+                        <p class="text-slate-400 mb-3">{stage.description}</p>
                         <div class="flex flex-wrap gap-2">
                           {stage.activities.map((activity, actIndex) => (
                             <Badge variant="outline" class="text-sm">
@@ -343,7 +343,7 @@ const structuredData = {
               <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
                 AsreSEO <span class="gradient-text">Sales Funnel Management</span> Services
               </h2>
-              <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+              <p class="text-xl text-slate-400 max-w-3xl mx-auto">
                 A comprehensive approach to turning visitors into customers
               </p>
             </div>
@@ -360,12 +360,12 @@ const structuredData = {
                     </div>
                   </CardHeader>
                   <CardContent>
-                    <p class="text-gray-600 mb-4 leading-relaxed">
+                    <p class="text-slate-400 mb-4 leading-relaxed">
                       {service.description}
                     </p>
                     <div class="space-y-2">
                       {service.benefits.map((benefit, benefitIndex) => (
-                        <div class="flex items-center gap-2 text-sm text-gray-500">
+                        <div class="flex items-center gap-2 text-sm text-slate-400">
                           <Icon name="check-circle2" class="h-4 w-4 text-green-500 shrink-0" />
                           {benefit}
                         </div>
@@ -385,7 +385,7 @@ const structuredData = {
               <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
                 Effective <span class="gradient-text">Optimization Strategies</span>
               </h2>
-              <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+              <p class="text-xl text-slate-400 max-w-3xl mx-auto">
                 Practical techniques with measurable results for every funnel stage
               </p>
             </div>
@@ -405,7 +405,7 @@ const structuredData = {
                   <CardContent>
                     <div class="space-y-1">
                       {strategy.techniques.map((technique, techniqueIndex) => (
-                        <div class="flex items-center gap-2 text-sm text-gray-600">
+                        <div class="flex items-center gap-2 text-sm text-slate-400">
                           <Icon name="check-circle2" class="h-4 w-4 text-green-500 shrink-0" />
                           {technique}
                         </div>
@@ -427,7 +427,7 @@ const structuredData = {
               <h2 class="text-3xl font-bold text-gray-900 mb-6">
                 The AsreSEO <span class="gradient-text">Sales Funnel Management</span> Process
               </h2>
-              <p class="text-xl text-gray-600">
+              <p class="text-xl text-slate-400">
                 A proven 5-step approach to maximum conversion rates
               </p>
             </div>
@@ -442,7 +442,7 @@ const structuredData = {
                     <h3 class="text-xl font-semibold text-gray-900 mb-2">
                       {step.step}
                     </h3>
-                    <p class="text-gray-600 leading-relaxed">
+                    <p class="text-slate-400 leading-relaxed">
                       {step.desc}
                     </p>
                   </div>

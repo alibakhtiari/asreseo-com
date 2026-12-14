@@ -244,7 +244,7 @@ const breadcrumbs = [
       <Header lang="en" />
       <BreadcrumbStructuredData items={breadcrumbs} />
 
-      <main>
+      <main id="main-content">
         <ServiceHero
           lang="en"
           badge="Professional Social Media Content"
@@ -267,7 +267,7 @@ const breadcrumbs = [
               <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
                 Coverage Across <span class="gradient-text">5 Major Platforms</span>
               </h2>
-              <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+              <p class="text-xl text-slate-400 max-w-3xl mx-auto">
                 A dedicated strategy per platform for the best returns and ROI
               </p>
             </div>
@@ -290,7 +290,7 @@ const breadcrumbs = [
                     </div>
                   </CardHeader>
                   <CardContent>
-                    <p class="text-gray-600 leading-relaxed">
+                    <p class="text-slate-400 leading-relaxed">
                       {platform.description}
                     </p>
                   </CardContent>
@@ -307,7 +307,7 @@ const breadcrumbs = [
               <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
                 Effective <span class="gradient-text">Content Strategies</span>
               </h2>
-              <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+              <p class="text-xl text-slate-400 max-w-3xl mx-auto">
                 A mix of modern strategies for maximum engagement and page growth
               </p>
             </div>
@@ -322,12 +322,12 @@ const breadcrumbs = [
                       </div>
                       <CardTitle class="text-xl font-semibold">{strategy.type}</CardTitle>
                     </div>
-                    <p class="text-gray-600 mb-4">{strategy.description}</p>
+                    <p class="text-slate-400 mb-4">{strategy.description}</p>
                   </CardHeader>
                   <CardContent>
                     <div class="space-y-1">
                       {strategy.examples.map((example, exampleIndex) => (
-                        <div class="flex items-center gap-2 text-sm text-gray-500">
+                        <div class="flex items-center gap-2 text-sm text-slate-400">
                           <Icon name="badge-check" class="h-4 w-4 text-green-500 shrink-0" />
                           {example}
                         </div>
@@ -347,7 +347,7 @@ const breadcrumbs = [
               <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
                 Creative <span class="gradient-text">Social Media Services</span>
               </h2>
-              <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+              <p class="text-xl text-slate-400 max-w-3xl mx-auto">
                 From ideation to publishing — full coverage of social content
               </p>
             </div>
@@ -364,12 +364,12 @@ const breadcrumbs = [
                     </div>
                   </CardHeader>
                   <CardContent>
-                    <p class="text-gray-600 mb-4 leading-relaxed">
+                    <p class="text-slate-400 mb-4 leading-relaxed">
                       {feature.description}
                     </p>
                     <div class="space-y-2">
                       {feature.benefits.map((benefit, benefitIndex) => (
-                        <div class="flex items-center gap-2 text-sm text-gray-500">
+                        <div class="flex items-center gap-2 text-sm text-slate-400">
                           <Icon name="badge-check" class="h-4 w-4 text-green-500 shrink-0" />
                           {benefit}
                         </div>

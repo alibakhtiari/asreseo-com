@@ -211,7 +211,7 @@ const structuredData = {
         ]}
       />
 
-      <main>
+      <main id="main-content">
         <!-- Hero Section -->
         <ServiceHero lang="en"
           badge="Advanced email marketing"
@@ -235,7 +235,7 @@ const structuredData = {
               <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
                 Strategic <span class="gradient-text">Email Campaign Types</span>
               </h2>
-              <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+              <p class="text-xl text-slate-400 max-w-3xl mx-auto">
                 Different campaigns for different marketing goals, with measurable results
               </p>
             </div>
@@ -250,13 +250,13 @@ const structuredData = {
                       </div>
                       <CardTitle class="text-xl font-semibold">{campaign.type}</CardTitle>
                     </div>
-                    <p class="text-gray-600 mb-4">{campaign.description}</p>
+                    <p class="text-slate-400 mb-4">{campaign.description}</p>
                     <div class="flex justify-between items-center text-sm">
-                      <span class="text-gray-500">Audience:</span>
+                      <span class="text-slate-400">Audience:</span>
                       <span class="text-purple-600 font-medium">{campaign.target}</span>
                     </div>
                     <div class="flex justify-between items-center text-sm mt-1">
-                      <span class="text-gray-500">Outcome:</span>
+                      <span class="text-slate-400">Outcome:</span>
                       <span class="text-green-800 font-medium">{campaign.goal}</span>
                     </div>
                   </CardHeader>
@@ -273,7 +273,7 @@ const structuredData = {
               <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
                 Advanced <span class="gradient-text">Email Marketing</span> Technology
               </h2>
-              <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+              <p class="text-xl text-slate-400 max-w-3xl mx-auto">
                 From smart automation to advanced personalization — every modern tool in one place
               </p>
             </div>
@@ -290,12 +290,12 @@ const structuredData = {
                     </div>
                   </CardHeader>
                   <CardContent>
-                    <p class="text-gray-600 mb-4 leading-relaxed">
+                    <p class="text-slate-400 mb-4 leading-relaxed">
                       {feature.description}
                     </p>
                     <div class="space-y-2">
                       {feature.benefits.map((benefit, benefitIndex) => (
-                        <div class="flex items-center gap-2 text-sm text-gray-500">
+                        <div class="flex items-center gap-2 text-sm text-slate-400">
                           <Icon name="check-circle" class="h-4 w-4 text-green-500 shrink-0" />
                           {benefit}
                         </div>
@@ -317,7 +317,7 @@ const structuredData = {
               <h2 class="text-3xl font-bold text-gray-900 mb-6">
                 How AsreSEO Builds Your <span class="gradient-text">Email Campaign</span>
               </h2>
-              <p class="text-xl text-gray-600">
+              <p class="text-xl text-slate-400">
                 A proven 5-step approach to campaigns that actually sell
               </p>
             </div>
@@ -332,7 +332,7 @@ const structuredData = {
                     <h3 class="text-xl font-semibold text-gray-900 mb-2">
                       {step.step}
                     </h3>
-                    <p class="text-gray-600 leading-relaxed">
+                    <p class="text-slate-400 leading-relaxed">
                       {step.desc}
                     </p>
                   </div>

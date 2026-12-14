@@ -262,7 +262,7 @@ const breadcrumbs = [
       <Header lang="en" />
       <BreadcrumbStructuredData items={breadcrumbs} />
 
-      <main>
+      <main id="main-content">
         <ServiceHero lang="en"
           badge="Professional Speed Optimization"
           title="Website Speed Optimization"
@@ -284,7 +284,7 @@ const breadcrumbs = [
               <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
                 Advanced <span class="gradient-text">Speed Optimization</span> Technology
               </h2>
-              <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+              <p class="text-xl text-slate-400 max-w-3xl mx-auto">
                 A comprehensive approach to maximum load speed
               </p>
             </div>
@@ -301,12 +301,12 @@ const breadcrumbs = [
                     </div>
                   </CardHeader>
                   <CardContent>
-                    <p class="text-gray-600 mb-4 leading-relaxed">
+                    <p class="text-slate-400 mb-4 leading-relaxed">
                       {feature.description}
                     </p>
                     <div class="space-y-2">
                       {feature.benefits.map((benefit, benefitIndex) => (
-                        <div class="flex items-center gap-2 text-sm text-gray-500">
+                        <div class="flex items-center gap-2 text-sm text-slate-400">
                           <Icon name="check-circle2" class="h-4 w-4 text-green-500 shrink-0" />
                           {benefit}
                         </div>
@@ -326,7 +326,7 @@ const breadcrumbs = [
               <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
                 Improving Google\u2019s <span class="gradient-text">Core Web Vitals</span>
               </h2>
-              <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+              <p class="text-xl text-slate-400 max-w-3xl mx-auto">
                 The vital Google speed standards that must be optimized
               </p>
             </div>
@@ -343,16 +343,16 @@ const breadcrumbs = [
                         <h3 class="text-lg font-semibold text-gray-900 mb-2">
                           {vital.metric}
                         </h3>
-                        <p class="text-gray-600 mb-3 text-sm">
+                        <p class="text-slate-400 mb-3 text-sm">
                           {vital.description}
                         </p>
                         <div class="space-y-2">
                           <div class="flex justify-between items-center text-sm">
-                            <span class="text-gray-500">Why it matters:</span>
+                            <span class="text-slate-400">Why it matters:</span>
                             <span class="text-gray-700 font-medium">{vital.importance}</span>
                           </div>
                           <div class="flex justify-between items-center text-sm">
-                            <span class="text-gray-500">Target:</span>
+                            <span class="text-slate-400">Target:</span>
                             <Badge class="bg-green-100 text-green-800">{vital.target}</Badge>
                           </div>
                         </div>
@@ -372,7 +372,7 @@ const breadcrumbs = [
               <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
                 Comprehensive <span class="gradient-text">Optimization</span> Strategies
               </h2>
-              <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+              <p class="text-xl text-slate-400 max-w-3xl mx-auto">
                 Covering every layer of improvement for maximum speed
               </p>
             </div>
@@ -406,7 +406,7 @@ const breadcrumbs = [
               <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
                 <span class="gradient-text">Measurable</span> Optimization Results
               </h2>
-              <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+              <p class="text-xl text-slate-400 max-w-2xl mx-auto">
                 What we measure and report before and after the project; the Core Web Vitals \u201cgreen\u201d zone follows Google\u2019s official thresholds: https://web.dev/articles/vitals
               </p>
             </div>
@@ -445,7 +445,7 @@ const breadcrumbs = [
               <h2 class="text-3xl font-bold text-gray-900 mb-6">
                 Professional <span class="gradient-text">Speed Measurement</span> Tools
               </h2>
-              <p class="text-xl text-gray-600">
+              <p class="text-xl text-slate-400">
                 Using the best international tools for precise results
               </p>
             </div>
@@ -455,7 +455,7 @@ const breadcrumbs = [
                 <Card class="hover:shadow-md transition-shadow">
                   <CardContent class="p-6">
                     <h3 class="text-xl font-semibold mb-2">{tool.tool}</h3>
-                    <p class="text-gray-600 mb-2">{tool.purpose}</p>
+                    <p class="text-slate-400 mb-2">{tool.purpose}</p>
                     <Badge variant="outline" class="text-sm">
                       {tool.frequency}
                     </Badge>
@@ -473,7 +473,7 @@ const breadcrumbs = [
               <h2 class="text-3xl font-bold text-gray-900 mb-6">
                 AsreSEO\u2019s <span class="gradient-text">Speed Optimization</span> Process
               </h2>
-              <p class="text-xl text-gray-600">
+              <p class="text-xl text-slate-400">
                 A systematic 5-step approach to maximum speed
               </p>
             </div>
@@ -488,7 +488,7 @@ const breadcrumbs = [
                     <h3 class="text-xl font-semibold text-gray-900 mb-2">
                       {step.step}
                     </h3>
-                    <p class="text-gray-600 leading-relaxed mb-2">
+                    <p class="text-slate-400 leading-relaxed mb-2">
                       {step.desc}
                     </p>
                     <Badge variant="outline" class="text-sm">

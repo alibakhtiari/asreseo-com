@@ -325,7 +325,7 @@ const structuredData = {
         ]}
       />
 
-      <main>
+      <main id="main-content">
         <!-- Hero Section -->
         <ServiceHero
           lang="en"
@@ -350,7 +350,7 @@ const structuredData = {
               <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
                 Content Strategy <span class="gradient-text">by Goal</span>
               </h2>
-              <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+              <p class="text-xl text-slate-400 max-w-3xl mx-auto">
                 Specialized approaches for different marketing goals
               </p>
             </div>
@@ -369,11 +369,11 @@ const structuredData = {
                   <CardContent>
                     <div class="space-y-3">
                       <div class="flex justify-between items-center">
-                        <span class="text-gray-600">Target audience:</span>
+                        <span class="text-slate-400">Target audience:</span>
                         <span class="text-indigo-600 font-medium">{content.audience}</span>
                       </div>
                       <div class="flex justify-between items-center">
-                        <span class="text-gray-600">Main goal:</span>
+                        <span class="text-slate-400">Main goal:</span>
                         <span class="text-purple-600 font-medium">{content.goal}</span>
                       </div>
                       <Badge class="bg-green-100 text-green-800 w-fit">{content.impact}</Badge>
@@ -392,7 +392,7 @@ const structuredData = {
               <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
                 The Complete Range of <span class="gradient-text">AsreSEO Visual Services</span>
               </h2>
-              <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+              <p class="text-xl text-slate-400 max-w-3xl mx-auto">
                 Every visual content need your brand has, on one platform
               </p>
             </div>
@@ -413,7 +413,7 @@ const structuredData = {
                           <CardTitle class="text-lg">{service.name}</CardTitle>
                         </CardHeader>
                         <CardContent>
-                          <p class="text-gray-600 mb-3 text-sm">{service.description}</p>
+                          <p class="text-slate-400 mb-3 text-sm">{service.description}</p>
                           <div class="flex flex-wrap gap-1">
                             {service.formats.map((format, formatIndex) => (
                               <Badge variant="outline" class="text-xs">
@@ -438,7 +438,7 @@ const structuredData = {
               <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
                 Advanced <span class="gradient-text">Visual Psychology</span> Techniques
               </h2>
-              <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+              <p class="text-xl text-slate-400 max-w-3xl mx-auto">
                 Proven science for maximum audience impact
               </p>
             </div>
@@ -455,7 +455,7 @@ const structuredData = {
                         <h3 class="text-xl font-semibold text-gray-900 mb-2">
                           {technique.name}
                         </h3>
-                        <p class="text-gray-600 mb-3">
+                        <p class="text-slate-400 mb-3">
                           {technique.description}
                         </p>
                         <Badge class="bg-green-100 text-green-800">
@@ -477,7 +477,7 @@ const structuredData = {
               <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
                 Advanced Technologies for <span class="gradient-text">Visual Content Production</span>
               </h2>
-              <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+              <p class="text-xl text-slate-400 max-w-3xl mx-auto">
                 From color psychology to machine-learning algorithms
               </p>
             </div>
@@ -494,12 +494,12 @@ const structuredData = {
                     </div>
                   </CardHeader>
                   <CardContent>
-                    <p class="text-gray-600 mb-4 leading-relaxed">
+                    <p class="text-slate-400 mb-4 leading-relaxed">
                       {feature.description}
                     </p>
                     <div class="space-y-2">
                       {feature.benefits.map((benefit, benefitIndex) => (
-                        <div class="flex items-center gap-2 text-sm text-gray-500">
+                        <div class="flex items-center gap-2 text-sm text-slate-400">
                           <Icon name="check-circle2" class="h-4 w-4 text-green-500 shrink-0" />
                           {benefit}
                         </div>
@@ -521,7 +521,7 @@ const structuredData = {
               <h2 class="text-3xl font-bold text-gray-900 mb-6">
                 The AsreSEO <span class="gradient-text">Visual Content</span> Production Process
               </h2>
-              <p class="text-xl text-gray-600">
+              <p class="text-xl text-slate-400">
                 A systematic, scientific approach from ideation to results analysis
               </p>
             </div>
@@ -536,7 +536,7 @@ const structuredData = {
                     <h3 class="text-xl font-semibold text-gray-900 mb-2">
                       {step.step}
                     </h3>
-                    <p class="text-gray-600 leading-relaxed">
+                    <p class="text-slate-400 leading-relaxed">
                       {step.desc}
                     </p>
                   </div>

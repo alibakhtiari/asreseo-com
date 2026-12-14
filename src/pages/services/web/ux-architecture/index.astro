@@ -251,7 +251,7 @@ const breadcrumbs = [
       <Header lang="en" />
       <BreadcrumbStructuredData items={breadcrumbs} />
 
-      <main>
+      <main id="main-content">
         <ServiceHero lang="en"
           badge="Advanced User Experience Design"
           title="Information Architecture & UX Design"
@@ -273,7 +273,7 @@ const breadcrumbs = [
               <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
                 Three Pillars of <span class="gradient-text">Successful UX Design</span>
               </h2>
-              <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+              <p class="text-xl text-slate-400 max-w-3xl mx-auto">
                 AsreSEO\u2019s scientific approach to an unbeatable user experience
               </p>
             </div>
@@ -288,10 +288,10 @@ const breadcrumbs = [
                     <CardTitle class="text-xl font-semibold">{principle.principle}</CardTitle>
                   </CardHeader>
                   <CardContent>
-                    <p class="text-gray-600 mb-4">{principle.description}</p>
+                    <p class="text-slate-400 mb-4">{principle.description}</p>
                     <div class="space-y-2">
                       {principle.benefits.map((benefit, benefitIndex) => (
-                        <div class="flex items-center gap-2 text-sm text-gray-500">
+                        <div class="flex items-center gap-2 text-sm text-slate-400">
                           <Icon name="check-circle2" class="h-4 w-4 text-green-500 shrink-0" />
                           {benefit}
                         </div>
@@ -311,7 +311,7 @@ const breadcrumbs = [
               <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
                 AsreSEO\u2019s <span class="gradient-text">Advanced UX</span> Approaches
               </h2>
-              <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+              <p class="text-xl text-slate-400 max-w-3xl mx-auto">
                 Methods proven by global brands
               </p>
             </div>
@@ -331,7 +331,7 @@ const breadcrumbs = [
                         <h4 class="font-medium text-gray-900 mb-3">Delivery process:</h4>
                         <ul class="space-y-1">
                           {method.steps.map((step, stepIndex) => (
-                            <li class="flex items-center gap-2 text-sm text-gray-600">
+                            <li class="flex items-center gap-2 text-sm text-slate-400">
                               <Icon name="check-circle2" class="h-4 w-4 text-green-500 shrink-0" />
                               {step}
                             </li>
@@ -356,7 +356,7 @@ const breadcrumbs = [
               <h2 class="text-3xl font-bold text-gray-900 mb-6">
                 Proven <span class="gradient-text">UX</span> Techniques
               </h2>
-              <p class="text-xl text-gray-600">
+              <p class="text-xl text-slate-400">
                 Methods that dramatically improve conversion rates
               </p>
             </div>
@@ -373,7 +373,7 @@ const breadcrumbs = [
                         <h3 class="text-lg font-semibold text-gray-900 mb-2">
                           {technique.technique}
                         </h3>
-                        <p class="text-gray-600 mb-3">
+                        <p class="text-slate-400 mb-3">
                           {technique.description}
                         </p>
                         <Badge class="bg-green-100 text-green-800">
@@ -394,7 +394,7 @@ const breadcrumbs = [
               <h2 class="text-3xl font-bold text-gray-900 mb-6">
                 <span class="gradient-text">User-Centered</span> Research Methods
               </h2>
-              <p class="text-xl text-gray-600">
+              <p class="text-xl text-slate-400">
                 Discovering real user needs with a scientific approach
               </p>
             </div>
@@ -404,7 +404,7 @@ const breadcrumbs = [
                 <Card class="hover:shadow-md transition-shadow">
                   <CardContent class="p-6">
                     <h3 class="text-xl font-semibold mb-2">{method.method}</h3>
-                    <p class="text-gray-600 mb-3">{method.description}</p>
+                    <p class="text-slate-400 mb-3">{method.description}</p>
                     <Badge variant="outline" class="text-sm">
                       {method.benefit}
                     </Badge>
@@ -435,7 +435,7 @@ const breadcrumbs = [
                     <Icon name="eye" class="h-5 w-5 text-[#CCFF00]" />
                   </div>
                   <div class="flex-1">
-                    <div class="font-mono text-[10px] text-slate-500 uppercase tracking-widest mb-0.5">
+                    <div class="font-mono text-xs text-slate-400 uppercase tracking-widest mb-0.5">
                       ASSET_{String(index + 1).padStart(2, '0')}
                     </div>
                     <span class="text-white font-medium text-sm block">
@@ -457,7 +457,7 @@ const breadcrumbs = [
               <h2 class="text-3xl font-bold text-gray-900 mb-6">
                 AsreSEO\u2019s <span class="gradient-text">UX Design</span> Process
               </h2>
-              <p class="text-xl text-gray-600">
+              <p class="text-xl text-slate-400">
                 A 6-step approach to fully effective UX design
               </p>
             </div>
@@ -472,7 +472,7 @@ const breadcrumbs = [
                     <h3 class="text-xl font-semibold text-gray-900 mb-2">
                       {step.step}
                     </h3>
-                    <p class="text-gray-600 leading-relaxed mb-2">
+                    <p class="text-slate-400 leading-relaxed mb-2">
                       {step.desc}
                     </p>
                     <Badge variant="outline" class="text-sm">

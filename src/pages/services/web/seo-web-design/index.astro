@@ -273,7 +273,7 @@ const breadcrumbs = [
       <Header lang="en" />
       <BreadcrumbStructuredData items={breadcrumbs} />
 
-      <main>
+      <main id="main-content">
         <ServiceHero lang="en"
           badge="Professional Web Design"
           title="SEO-Driven Web Design"
@@ -295,7 +295,7 @@ const breadcrumbs = [
               <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
                 Four Pillars of <span class="gradient-text">SEO-Driven Design</span>
               </h2>
-              <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+              <p class="text-xl text-slate-400 max-w-3xl mx-auto">
                 The approach that turns your website into an online sales machine
               </p>
             </div>
@@ -310,12 +310,12 @@ const breadcrumbs = [
                       </div>
                       <CardTitle class="text-xl font-semibold">{principle.principle}</CardTitle>
                     </div>
-                    <p class="text-gray-600">{principle.description}</p>
+                    <p class="text-slate-400">{principle.description}</p>
                   </CardHeader>
                   <CardContent>
                     <div class="space-y-1">
                       {principle.benefits.map((benefit, benefitIndex) => (
-                        <div class="flex items-center gap-2 text-sm text-gray-500">
+                        <div class="flex items-center gap-2 text-sm text-slate-400">
                           <Icon name="check-circle2" class="h-4 w-4 text-green-500 shrink-0" />
                           {benefit}
                         </div>
@@ -335,7 +335,7 @@ const breadcrumbs = [
               <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
                 Complete <span class="gradient-text">SEO Element</span> Coverage
               </h2>
-              <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+              <p class="text-xl text-slate-400 max-w-3xl mx-auto">
                 No SEO element left behind
               </p>
             </div>
@@ -369,7 +369,7 @@ const breadcrumbs = [
               <h2 class="text-3xl font-bold text-gray-900 mb-6">
                 Strategic <span class="gradient-text">Conversion-Boosting</span> Elements
               </h2>
-              <p class="text-xl text-gray-600">
+              <p class="text-xl text-slate-400">
                 Proven techniques for turning visitors into customers
               </p>
             </div>
@@ -384,7 +384,7 @@ const breadcrumbs = [
                     <CardTitle class="text-lg">{element.element}</CardTitle>
                   </CardHeader>
                   <CardContent>
-                    <p class="text-gray-600 mb-3">{element.description}</p>
+                    <p class="text-slate-400 mb-3">{element.description}</p>
                     <Badge class="bg-green-100 text-green-800">{element.impact}</Badge>
                   </CardContent>
                 </Card>
@@ -400,7 +400,7 @@ const breadcrumbs = [
               <h2 class="text-3xl font-bold text-gray-900 mb-6">
                 Advanced <span class="gradient-text">Technologies</span> We Use
               </h2>
-              <p class="text-xl text-gray-600">
+              <p class="text-xl text-slate-400">
                 The latest web tooling for maximum performance and security
               </p>
             </div>
@@ -410,7 +410,7 @@ const breadcrumbs = [
                 <Card class="hover:shadow-md transition-shadow">
                   <CardContent class="p-6">
                     <h3 class="text-xl font-semibold mb-2">{tech.name}</h3>
-                    <p class="text-gray-600 mb-4">{tech.description}</p>
+                    <p class="text-slate-400 mb-4">{tech.description}</p>
                     <div class="flex flex-wrap gap-2">
                       {tech.benefits.map((benefit, benefitIndex) => (
                         <Badge variant="outline" class="text-sm">
@@ -432,7 +432,7 @@ const breadcrumbs = [
               <h2 class="text-3xl font-bold text-gray-900 mb-6">
                 <span class="gradient-text">Conventional</span> vs <span class="gradient-text">SEO-Driven</span> Design
               </h2>
-              <p class="text-xl text-gray-600">
+              <p class="text-xl text-slate-400">
                 Why does SEO-driven design return better ROI?
               </p>
             </div>
@@ -475,7 +475,7 @@ const breadcrumbs = [
               <h2 class="text-3xl font-bold text-gray-900 mb-6">
                 Our <span class="gradient-text">Design & Delivery</span> Process
               </h2>
-              <p class="text-xl text-gray-600">
+              <p class="text-xl text-slate-400">
                 A 7-step approach for guaranteed quality and satisfaction
               </p>
             </div>
@@ -490,7 +490,7 @@ const breadcrumbs = [
                     <h3 class="text-xl font-semibold text-gray-900 mb-2">
                       {phase.phase}
                     </h3>
-                    <p class="text-gray-600 leading-relaxed">
+                    <p class="text-slate-400 leading-relaxed">
                       {phase.description}
                     </p>
                   </div>

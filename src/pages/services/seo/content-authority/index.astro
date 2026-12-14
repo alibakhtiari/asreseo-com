@@ -281,7 +281,7 @@ const breadcrumbs = [
 
             <Header lang="en" />
 
-            <main>
+            <main id="main-content">
                 <!-- Hero Section -->
                 <ServiceHero lang="en"
                     badge="Content SEO Services"
@@ -313,7 +313,7 @@ const breadcrumbs = [
                         <div class="overflow-x-auto border-2 border-white/15 bg-[#0a0e17]" data-geo-comparison>
                             <div class="px-5 py-3 border-b border-white/15 flex items-center justify-between">
                                 <h3 class="text-sm sm:text-base font-black uppercase text-white">Comparing the Three Layers of Content &amp; Page Authority</h3>
-                                <span class="font-mono text-[11px] text-[#CCFF00] uppercase">Trade-Off Matrix</span>
+                                <span class="font-mono text-xs text-[#CCFF00] uppercase">Trade-Off Matrix</span>
                             </div>
                             <table class="w-full text-left border-collapse text-sm">
                                 <thead>
@@ -359,7 +359,7 @@ const breadcrumbs = [
                             <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
                                 <span class="gradient-text">Content SEO</span> Services
                             </h2>
-                            <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                            <p class="text-xl text-slate-400 max-w-3xl mx-auto">
                                 Content users find compelling and search engines find optimized
                             </p>
                         </div>
@@ -376,12 +376,12 @@ const breadcrumbs = [
                                         </div>
                                     </CardHeader>
                                     <CardContent>
-                                        <p class="text-gray-600 mb-4 leading-relaxed">
+                                        <p class="text-slate-400 mb-4 leading-relaxed">
                                             {service.description}
                                         </p>
                                         <div class="space-y-2">
                                             {service.benefits.map((benefit, benefitIndex) => (
-                                                <div class="flex items-center gap-2 text-sm text-gray-500">
+                                                <div class="flex items-center gap-2 text-sm text-slate-400">
                                                     <Icon name="check-circle" class="h-4 w-4 text-green-500 shrink-0" />
                                                     {benefit}
                                                 </div>
@@ -401,7 +401,7 @@ const breadcrumbs = [
                             <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
                                 <span class="gradient-text">Link Building & Authority</span> Services
                             </h2>
-                            <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                            <p class="text-xl text-slate-400 max-w-3xl mx-auto">
                                 Raising your domain\u2019s standing with Google through safe, effective link strategies
                             </p>
                         </div>
@@ -418,12 +418,12 @@ const breadcrumbs = [
                                         </div>
                                     </CardHeader>
                                     <CardContent>
-                                        <p class="text-gray-600 mb-4 leading-relaxed">
+                                        <p class="text-slate-400 mb-4 leading-relaxed">
                                             {service.description}
                                         </p>
                                         <div class="space-y-2">
                                             {service.benefits.map((benefit, benefitIndex) => (
-                                                <div class="flex items-center gap-2 text-sm text-gray-500">
+                                                <div class="flex items-center gap-2 text-sm text-slate-400">
                                                     <Icon name="check-circle" class="h-4 w-4 text-green-500 shrink-0" />
                                                     {benefit}
                                                 </div>
@@ -443,7 +443,7 @@ const breadcrumbs = [
                             <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
                                 Strategic <span class="gradient-text">Content Formats</span>
                             </h2>
-                            <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                            <p class="text-xl text-slate-400 max-w-3xl mx-auto">
                                 The right content for every stage of your sales funnel
                             </p>
                         </div>
@@ -458,12 +458,12 @@ const breadcrumbs = [
                                             </div>
                                             <CardTitle class="text-xl font-semibold">{type.title}</CardTitle>
                                         </div>
-                                        <p class="text-gray-600 mb-4">{type.description}</p>
+                                        <p class="text-slate-400 mb-4">{type.description}</p>
                                     </CardHeader>
                                     <CardContent>
                                         <div class="space-y-1">
                                             {type.features.map((feature, featureIndex) => (
-                                                <div class="flex items-center gap-2 text-sm text-gray-500">
+                                                <div class="flex items-center gap-2 text-sm text-slate-400">
                                                     <Icon name="check-circle" class="h-4 w-4 text-green-500 shrink-0" />
                                                     {feature}
                                                 </div>
@@ -486,7 +486,7 @@ const breadcrumbs = [
                             <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-3">
                                 Page authority factor checklist
                             </h2>
-                            <p class="text-gray-600">
+                            <p class="text-slate-400">
                                 Everything we score in a page-authority audit
                             </p>
                         </div>
@@ -512,7 +512,7 @@ const breadcrumbs = [
                             <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
                                 AsreSEO\u2019s <span class="gradient-text">Page Authority Growth</span> Process
                             </h2>
-                            <p class="text-lg text-gray-600 leading-relaxed max-w-3xl mx-auto">
+                            <p class="text-lg text-slate-400 leading-relaxed max-w-3xl mx-auto">
                                 Growing page authority isn\u2019t a one-off task \u2014 it\u2019s a monthly program that first pins down target pages, then runs three layers of work (content, internal links, backlinks) on those same pages, and reviews everything with you at month\u2019s end. Five steps:
                             </p>
                         </div>
@@ -527,7 +527,7 @@ const breadcrumbs = [
                                         <h3 class="text-lg font-semibold text-gray-900 mb-1">
                                             {item.step}
                                         </h3>
-                                        <p class="text-gray-600 leading-relaxed text-sm md:text-base">
+                                        <p class="text-slate-400 leading-relaxed text-sm md:text-base">
                                             {item.desc}
                                         </p>
                                     </div>
@@ -543,7 +543,7 @@ const breadcrumbs = [
                             <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
                                 <span class="gradient-text">Page Authority Project</span> Deliverables
                             </h2>
-                            <p class="text-lg text-gray-600 leading-relaxed max-w-3xl mx-auto">
+                            <p class="text-lg text-slate-400 leading-relaxed max-w-3xl mx-auto">
                                 At the end of every stage and every month you receive something concrete \u2014 a document, list or report you can open and inspect, not just an \u201cin progress\u201d status.
                             </p>
                         </div>
@@ -560,7 +560,7 @@ const breadcrumbs = [
                                                 <h3 class="text-lg font-semibold text-gray-900 mb-2">
                                                     {item.title}
                                                 </h3>
-                                                <p class="text-gray-600 leading-relaxed text-sm md:text-base">
+                                                <p class="text-slate-400 leading-relaxed text-sm md:text-base">
                                                     {item.description}
                                                 </p>
                                             </div>
@@ -578,7 +578,7 @@ const breadcrumbs = [
                             <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
                                 How do we report <span class="gradient-text">page authority</span> progress?
                             </h2>
-                            <p class="text-lg text-gray-600 leading-relaxed max-w-3xl mx-auto">
+                            <p class="text-lg text-slate-400 leading-relaxed max-w-3xl mx-auto">
                                 We don\u2019t report progress with percentage claims \u2014 every report is built on data you can verify yourself in the same tools. Five groups of information land on the table each month:
                             </p>
                         </div>
@@ -594,7 +594,7 @@ const breadcrumbs = [
                             ))}
                         </div>
 
-                        <p class="max-w-3xl mx-auto mt-7 text-center text-gray-600 leading-relaxed">
+                        <p class="max-w-3xl mx-auto mt-7 text-center text-slate-400 leading-relaxed">
                             The monthly report is reviewed in a short session where next month\u2019s priorities are set together \u2014 and every number in the report cites its source so you can verify it yourself.
                         </p>
                     </div>

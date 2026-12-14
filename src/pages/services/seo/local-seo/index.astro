@@ -155,7 +155,7 @@ const breadcrumbs = [
             <Header lang="en" />
             <BreadcrumbStructuredData items={breadcrumbs} />
 
-            <main>
+            <main id="main-content">
                 <ServiceHero lang="en"
                     badge="Own Your Neighborhood"
                     title="Local SEO That Wins Nearby Customers"
@@ -177,7 +177,7 @@ const breadcrumbs = [
                             <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
                                 Our <span class="gradient-text">Local SEO</span> Services
                             </h2>
-                            <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                            <p class="text-xl text-slate-400 max-w-3xl mx-auto">
                                 Complete solutions to become your neighbors\u2019 first choice
                             </p>
                         </div>
@@ -194,12 +194,12 @@ const breadcrumbs = [
                                         </div>
                                     </CardHeader>
                                     <CardContent>
-                                        <p class="text-gray-600 mb-4 leading-relaxed">
+                                        <p class="text-slate-400 mb-4 leading-relaxed">
                                             {service.description}
                                         </p>
                                         <div class="space-y-2">
                                             {service.benefits.map((benefit, benefitIndex) => (
-                                                <div class="flex items-center gap-2 text-sm text-gray-500">
+                                                <div class="flex items-center gap-2 text-sm text-slate-400">
                                                     <Icon name="check-circle" class="h-4 w-4 text-green-500 shrink-0" />
                                                     {benefit}
                                                 </div>
@@ -219,7 +219,7 @@ const breadcrumbs = [
                             <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
                                 Why Is <span class="gradient-text">Local SEO</span> Essential?
                             </h2>
-                            <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                            <p class="text-xl text-slate-400 max-w-3xl mx-auto">
                                 User behavior has changed \u2014 people want the nearest, best option
                             </p>
                         </div>
@@ -236,7 +236,7 @@ const breadcrumbs = [
                                         </div>
                                     </CardHeader>
                                     <CardContent>
-                                        <p class="text-gray-600 leading-relaxed">
+                                        <p class="text-slate-400 leading-relaxed">
                                             {feature.description}
                                         </p>
                                     </CardContent>

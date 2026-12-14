@@ -81,7 +81,7 @@ const pageSchema = {
   <div class="min-h-screen bg-[#000000] text-slate-100 wireframe-grid">
     <Header lang="en" />
 
-    <main class="pt-28 pb-20">
+    <main id="main-content" class="pt-28 pb-20">
       <!-- Top Dossier Header -->
       <section class="py-12 md:py-16 border-b-2 border-white/10 relative">
         <div class="w-full max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 relative z-10">
@@ -104,7 +104,7 @@ const pageSchema = {
             <span class="px-3 py-1 bg-[#0a0e17] border border-white/20 text-slate-300 font-bold uppercase tracking-wider">
               {project.badge}
             </span>
-            <span class="text-slate-500 hidden sm:inline">//</span>
+            <span class="text-slate-400 hidden sm:inline">//</span>
             <span class="text-slate-400 font-mono uppercase">{project.category}</span>
           </div>
 
@@ -184,7 +184,7 @@ const pageSchema = {
             {project.metrics.map((m, idx) => (
               <div class="p-5 sm:p-6 bg-[#0a0e17] border-2 border-white/15 brutalist-card font-mono text-xs min-w-0 overflow-hidden flex flex-col justify-between">
                 <div>
-                  <div class="text-slate-500 text-[10px] uppercase tracking-widest mb-2 flex items-center justify-between">
+                  <div class="text-slate-400 text-xs uppercase tracking-widest mb-2 flex items-center justify-between">
                     <span>TELEMETRY_0{idx + 1}</span>
                     <span class="text-[#CCFF00]">VERIFIED</span>
                   </div>
@@ -204,9 +204,9 @@ const pageSchema = {
         <div class="w-full max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
           <!-- Architectural Schematic Blueprint Hero -->
           <div class="mb-16 border-2 border-white/20 bg-black brutalist-card brutalist-shadow-white overflow-hidden relative group">
-            <div class="p-3 bg-[#0a0e17] border-b border-white/10 font-mono text-[11px] flex items-center justify-between text-slate-400">
+            <div class="p-3 bg-[#0a0e17] border-b border-white/10 font-mono text-xs flex items-center justify-between text-slate-400">
               <span class="text-[#CCFF00] font-bold">ARCHITECTURAL_SCHEMATIC // {project.tag}</span>
-              <span class="text-slate-500">VERIFIED_PRODUCTION // CLOUDFLARE_EDGE</span>
+              <span class="text-slate-400">VERIFIED_PRODUCTION // CLOUDFLARE_EDGE</span>
             </div>
             <div class="p-4 sm:p-6 lg:p-8 flex items-center justify-center bg-[#000000]">
               <Picture
@@ -285,7 +285,7 @@ const pageSchema = {
                     {project.keyFeatures.map((f, idx) => (
                       <div class="p-6 bg-[#090d16] border border-white/20 brutalist-card flex flex-col justify-between">
                         <div>
-                          <div class="font-mono text-[10px] text-slate-500 uppercase tracking-widest mb-2">
+                          <div class="font-mono text-xs text-slate-400 uppercase tracking-widest mb-2">
                             CAPABILITY_0{idx + 1}
                           </div>
                           <h3 class="text-lg font-bold uppercase text-white mb-3 tracking-tight font-sans">
@@ -327,13 +327,13 @@ const pageSchema = {
               <div class="p-6 bg-[#0a0e17] border-2 border-white/20 brutalist-card font-mono text-xs">
                 <div class="text-[#CCFF00] font-bold uppercase tracking-widest mb-4 pb-2 border-b border-white/10 flex items-center justify-between">
                   <span>[TELEMETRY_LOG]</span>
-                  <span class="text-slate-500">SYS_AUDIT</span>
+                  <span class="text-slate-400">SYS_AUDIT</span>
                 </div>
 
                 <div class="space-y-4">
                   {Object.entries(project.telemetry).map(([key, val]) => (
                     <div class="flex flex-col pb-3 border-b border-white/10 last:border-0 last:pb-0">
-                      <span class="text-slate-500 text-[10px] uppercase tracking-wider">
+                      <span class="text-slate-400 text-xs uppercase tracking-wider">
                         {key.replace(/([A-Z])/g, '_$1')}
                       </span>
                       <span class="text-white font-bold text-sm mt-0.5">{val}</span>
@@ -358,17 +358,17 @@ const pageSchema = {
 
               <!-- Project Metadata -->
               <div class="p-6 bg-[#090d16] border border-white/20 font-mono text-xs space-y-3">
-                <div class="text-slate-500 uppercase tracking-widest mb-2">[PROJECT_ORIGIN]</div>
+                <div class="text-slate-400 uppercase tracking-widest mb-2">[PROJECT_ORIGIN]</div>
                 <div>
-                  <div class="text-slate-500 text-[10px] uppercase">Client / Environment:</div>
+                  <div class="text-slate-400 text-xs uppercase">Client / Environment:</div>
                   <div class="text-white font-bold">{project.client}</div>
                 </div>
                 <div>
-                  <div class="text-slate-500 text-[10px] uppercase">Engineering Sector:</div>
+                  <div class="text-slate-400 text-xs uppercase">Engineering Sector:</div>
                   <div class="text-[#CCFF00] font-bold">{project.category}</div>
                 </div>
                 <div>
-                  <div class="text-slate-500 text-[10px] uppercase">Compliance Status:</div>
+                  <div class="text-slate-400 text-xs uppercase">Compliance Status:</div>
                   <div class="text-emerald-400 font-bold">100% Deterministic White-Hat</div>
                 </div>
               </div>
@@ -402,7 +402,7 @@ const pageSchema = {
               href={`/portfolio/${prevProject.slug}/`}
               class="p-6 bg-black border-2 border-white/15 hover:border-[#CCFF00] transition-colors flex flex-col justify-between group"
             >
-              <span class="text-slate-500 uppercase">← Previous Dossier</span>
+              <span class="text-slate-400 uppercase">← Previous Dossier</span>
               <span class="text-white font-bold text-base mt-2 group-hover:text-[#CCFF00] transition-colors">
                 {prevProject.title}
               </span>
@@ -412,7 +412,7 @@ const pageSchema = {
               href={`/portfolio/${nextProject.slug}/`}
               class="p-6 bg-black border-2 border-white/15 hover:border-[#CCFF00] transition-colors flex flex-col justify-between text-right group"
             >
-              <span class="text-slate-500 uppercase">Next Dossier →</span>
+              <span class="text-slate-400 uppercase">Next Dossier →</span>
               <span class="text-white font-bold text-base mt-2 group-hover:text-[#CCFF00] transition-colors">
                 {nextProject.title}
               </span>

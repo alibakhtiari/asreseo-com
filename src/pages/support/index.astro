@@ -140,7 +140,7 @@ const workflowSteps = [
   <div class="min-h-screen bg-[#000000] text-slate-100">
     <Header lang="en" />
 
-    <main class="pt-28 pb-20" dir="ltr">
+    <main id="main-content" class="pt-28 pb-20" dir="ltr">
       <!-- Hero Section -->
       <section class="py-14 bg-[#000000] border-b border-white/5">
         <div class="container-custom max-w-5xl text-center">
@@ -174,7 +174,7 @@ const workflowSteps = [
                 </div>
                 <div class="flex items-center justify-between gap-2 mb-2 font-sans">
                   <h3 class="text-lg font-bold text-white">WhatsApp Chat</h3>
-                  <span class="text-[10px] bg-[#25D366]/20 text-[#25D366] px-2.5 py-0.5 font-bold uppercase border border-[#25D366]/30">Instant</span>
+                  <span class="text-xs bg-[#25D366]/20 text-[#25D366] px-2.5 py-0.5 font-bold uppercase border border-[#25D366]/30">Instant</span>
                 </div>
                 <p class="text-xs text-slate-400 leading-relaxed mb-4 font-sans">
                   Direct instant messaging for day-to-day coordination, screenshots, telemetry alerts, and rapid support.
@@ -202,7 +202,7 @@ const workflowSteps = [
                 </div>
                 <div class="flex items-center justify-between gap-2 mb-2 font-sans">
                   <h3 class="text-lg font-bold text-white">Voice Line</h3>
-                  <span class="text-[10px] bg-[#CCFF00]/20 text-[#CCFF00] px-2.5 py-0.5 font-bold uppercase border border-[#CCFF00]/30">Direct</span>
+                  <span class="text-xs bg-[#CCFF00]/20 text-[#CCFF00] px-2.5 py-0.5 font-bold uppercase border border-[#CCFF00]/30">Direct</span>
                 </div>
                 <p class="text-xs text-slate-400 leading-relaxed mb-4 font-sans">
                   Direct phone access for urgent incident escalation, executive check-ins, and consultation sessions.
@@ -228,7 +228,7 @@ const workflowSteps = [
                 </div>
                 <div class="flex items-center justify-between gap-2 mb-2 font-sans">
                   <h3 class="text-lg font-bold text-white">Email & Tickets</h3>
-                  <span class="text-[10px] bg-white/10 text-slate-300 px-2.5 py-0.5 font-bold uppercase border border-white/20">Official</span>
+                  <span class="text-xs bg-white/10 text-slate-300 px-2.5 py-0.5 font-bold uppercase border border-white/20">Official</span>
                 </div>
                 <p class="text-xs text-slate-400 leading-relaxed mb-4 font-sans">
                   Documented ticketing for audit trails, NDA filings, large data files, and contract correspondence.
@@ -256,7 +256,7 @@ const workflowSteps = [
               Quality & scheduling commitments
             </div>
             <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-3">Service-level agreement (SLA) & response times</h2>
-            <p class="text-gray-600 text-sm md:text-base leading-relaxed">
+            <p class="text-slate-400 text-sm md:text-base leading-relaxed">
               At AsreSEO we stand by transparency and speed. For clients' peace of mind, response times for technical and SEO requests are guaranteed by priority as follows:
             </p>
           </div>
@@ -283,7 +283,7 @@ const workflowSteps = [
         <section>
           <div class="text-center mb-10">
             <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-3">How tickets & requests are handled</h2>
-            <p class="text-gray-600 text-sm md:text-base">How is your request tracked from initial submission to final sign-off?</p>
+            <p class="text-slate-400 text-sm md:text-base">How is your request tracked from initial submission to final sign-off?</p>
           </div>
 
           <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -294,7 +294,7 @@ const workflowSteps = [
                     {step.step}
                   </div>
                   <h3 class="text-base font-bold text-gray-900 mb-2">{step.title}</h3>
-                  <p class="text-xs md:text-sm text-gray-600 leading-relaxed">{step.desc}</p>
+                  <p class="text-xs md:text-sm text-slate-400 leading-relaxed">{step.desc}</p>
                 </div>
               </div>
             ))}
@@ -352,7 +352,7 @@ const workflowSteps = [
               Common guide
             </div>
             <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-3">Support center FAQ</h2>
-            <p class="text-gray-600 text-sm md:text-base">Transparent answers to clients' most frequent questions about AsreSEO support services</p>
+            <p class="text-slate-400 text-sm md:text-base">Transparent answers to clients' most frequent questions about AsreSEO support services</p>
           </div>
 
           <Accordion type="single" collapsible class="w-full" dir="ltr">
@@ -361,7 +361,7 @@ const workflowSteps = [
                 <AccordionTrigger class="text-left text-base md:text-lg font-bold text-gray-900 hover:text-blue-600 py-3">
                   {faq.q}
                 </AccordionTrigger>
-                <AccordionContent class="text-left text-gray-600 text-sm md:text-base leading-relaxed pt-1 pb-4">
+                <AccordionContent class="text-left text-slate-400 text-sm md:text-base leading-relaxed pt-1 pb-4">
                   {faq.a}
                 </AccordionContent>
               </AccordionItem>

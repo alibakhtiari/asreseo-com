@@ -13,7 +13,7 @@ void lang;
 <li>
   <a
     href={item.href || '#'}
-    class="group flex items-center justify-between p-1.5 rounded-none hover:bg-white/5 transition-colors font-mono text-[11px]"
+    class="group flex items-center justify-between p-1.5 rounded-none hover:bg-white/5 transition-colors font-mono text-xs"
     data-mm-close
   >
     <div class="flex-1 min-w-0 pr-1">
@@ -22,12 +22,12 @@ void lang;
           {item.title}
         </span>
         {item.isPopular && (
-          <span class="bg-black border border-[#CCFF00] text-[#CCFF00] text-[9px] px-1 py-0.2 font-black uppercase shrink-0">
+          <span class="bg-black border border-[#CCFF00] text-[#CCFF00] text-xs px-1 py-0.2 font-black uppercase shrink-0">
             FLAGSHIP
           </span>
         )}
         {item.isNew && !item.isPopular && (
-          <span class="bg-black border border-emerald-500/50 text-emerald-400 text-[9px] px-1 py-0.2 font-bold uppercase shrink-0">
+          <span class="bg-black border border-emerald-500/50 text-emerald-400 text-xs px-1 py-0.2 font-bold uppercase shrink-0">
             NEW
           </span>
         )}

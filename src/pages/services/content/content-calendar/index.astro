@@ -399,7 +399,7 @@ const workflowListSchema = {
 
       <Header lang="en" />
 
-      <main>
+      <main id="main-content">
         <!-- Hero Section -->
         <ServiceHero
           lang="en"
@@ -436,7 +436,7 @@ const workflowListSchema = {
               <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
                 The Four <span class="gradient-text">Core Pillars</span> of a Winning Content Calendar
               </h2>
-              <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+              <p class="text-xl text-slate-400 max-w-3xl mx-auto">
                 A scientific, complete approach to organizing your brand’s content
               </p>
             </div>
@@ -451,12 +451,12 @@ const workflowListSchema = {
                       </div>
                       <CardTitle class="text-xl font-semibold">{pillar.pillar}</CardTitle>
                     </div>
-                    <p class="text-gray-600">{pillar.description}</p>
+                    <p class="text-slate-400">{pillar.description}</p>
                   </CardHeader>
                   <CardContent>
                     <div class="space-y-1">
                       {pillar.benefits.map((benefit, benefitIndex) => (
-                        <div class="flex items-center gap-2 text-sm text-gray-500">
+                        <div class="flex items-center gap-2 text-sm text-slate-400">
                           <Icon name="check-circle2" class="h-4 w-4 text-green-500 shrink-0" />
                           {benefit}
                         </div>
@@ -476,7 +476,7 @@ const workflowListSchema = {
               <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
                 Advanced <span class="gradient-text">Publishing</span> Strategies
               </h2>
-              <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+              <p class="text-xl text-slate-400 max-w-3xl mx-auto">
                 Proven methods for maximum content impact and returns
               </p>
             </div>
@@ -491,13 +491,13 @@ const workflowListSchema = {
                       </div>
                       <CardTitle class="text-xl font-semibold">{strategy.type}</CardTitle>
                     </div>
-                    <p class="text-gray-600 mb-4">{strategy.description}</p>
+                    <p class="text-slate-400 mb-4">{strategy.description}</p>
                     <Badge class="mb-3 bg-green-100 text-green-800">{strategy.impact}</Badge>
                   </CardHeader>
                   <CardContent>
                     <div class="space-y-1">
                       {strategy.examples.map((example, exampleIndex) => (
-                        <div class="flex items-center gap-2 text-sm text-gray-600">
+                        <div class="flex items-center gap-2 text-sm text-slate-400">
                           <Icon name="badge-check" class="h-4 w-4 text-green-500 shrink-0" />
                           {example}
                         </div>
@@ -517,7 +517,7 @@ const workflowListSchema = {
               <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
                 Complete <span class="gradient-text">Content Calendar Management</span> Services
               </h2>
-              <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+              <p class="text-xl text-slate-400 max-w-3xl mx-auto">
                 Full coverage from strategy to execution and measurement
               </p>
             </div>
@@ -534,12 +534,12 @@ const workflowListSchema = {
                     </div>
                   </CardHeader>
                   <CardContent>
-                    <p class="text-gray-600 mb-4 leading-relaxed">
+                    <p class="text-slate-400 mb-4 leading-relaxed">
                       {feature.description}
                     </p>
                     <div class="space-y-2">
                       {feature.benefits.map((benefit, benefitIndex) => (
-                        <div class="flex items-center gap-2 text-sm text-gray-500">
+                        <div class="flex items-center gap-2 text-sm text-slate-400">
                           <Icon name="check-circle2" class="h-4 w-4 text-green-500 shrink-0" />
                           {benefit}
                         </div>
@@ -559,7 +559,7 @@ const workflowListSchema = {
               <h2 class="text-3xl font-bold text-gray-900 mb-6">
                 Integrated With <span class="gradient-text">Professional Tools</span>
               </h2>
-              <p class="text-xl text-gray-600">
+              <p class="text-xl text-slate-400">
                 Seamless connections to top content-management and automation tools
               </p>
             </div>
@@ -576,7 +576,7 @@ const workflowListSchema = {
                         <h3 class="text-xl font-semibold text-gray-900 mb-2">
                           {tool.name}
                         </h3>
-                        <p class="text-gray-600 mb-3">{tool.description}</p>
+                        <p class="text-slate-400 mb-3">{tool.description}</p>
                         <div class="flex flex-wrap gap-2">
                           {tool.features.map((feature, featureIndex) => (
                             <Badge variant="outline" class="text-sm">
@@ -601,7 +601,7 @@ const workflowListSchema = {
               <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
                 What Is <span class="gradient-text">Publishing Automation</span>?
               </h2>
-              <p class="text-lg text-gray-600 leading-relaxed max-w-3xl mx-auto">
+              <p class="text-lg text-slate-400 leading-relaxed max-w-3xl mx-auto">
                 The mechanical side of publishing — timing, destination and status logging — handed to systems so your content team spends its hours on topics and copy, not reminders and moving posts around.
               </p>
             </div>
@@ -618,7 +618,7 @@ const workflowListSchema = {
                         <h3 class="text-lg font-semibold text-gray-900 mb-2">
                           {item.title}
                         </h3>
-                        <p class="text-gray-600 leading-relaxed text-sm md:text-base">
+                        <p class="text-slate-400 leading-relaxed text-sm md:text-base">
                           {item.description}
                         </p>
                       </div>
@@ -628,7 +628,7 @@ const workflowListSchema = {
               ))}
             </div>
 
-            <div class="max-w-3xl mx-auto mt-8 text-center text-gray-600 leading-relaxed">
+            <div class="max-w-3xl mx-auto mt-8 text-center text-slate-400 leading-relaxed">
               <p>
                 In short, automation takes scheduling, execution and result-logging, while topic choice, copy quality and audience interaction stay human. If you don’t have ready-to-publish content yet, AsreSEO <a href="/services/content/" class="text-blue-700 font-semibold underline hover:no-underline">content services</a> cover that link of the chain too.
               </p>
@@ -643,7 +643,7 @@ const workflowListSchema = {
               <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
                 How Does <span class="gradient-text">Content Cycle</span> Automation Work?
               </h2>
-              <p class="text-lg text-gray-600 leading-relaxed max-w-3xl mx-auto">
+              <p class="text-lg text-slate-400 leading-relaxed max-w-3xl mx-auto">
                 The content cycle is a six-stage loop with each item’s status refreshed in its calendar row; the final stage feeds the input of next week’s first.
               </p>
             </div>
@@ -659,14 +659,14 @@ const workflowListSchema = {
                       {step.step}
                     </h3>
                   </div>
-                  <p class="text-gray-600 leading-relaxed text-sm md:text-base">
+                  <p class="text-slate-400 leading-relaxed text-sm md:text-base">
                     {step.desc}
                   </p>
                 </div>
               ))}
             </div>
 
-            <p class="max-w-3xl mx-auto mt-8 text-center text-gray-600 leading-relaxed">
+            <p class="max-w-3xl mx-auto mt-8 text-center text-slate-400 leading-relaxed">
               That closed loop is what separates content-cycle automation from a simple schedule: each piece’s outcome flows back into next week’s plan automatically, and the calendar gets sharper every cycle.
             </p>
           </div>
@@ -679,7 +679,7 @@ const workflowListSchema = {
               <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
                 The Best <span class="gradient-text">Site Content Calendar</span> Tool
               </h2>
-              <p class="text-lg text-gray-600 leading-relaxed max-w-3xl mx-auto">
+              <p class="text-lg text-slate-400 leading-relaxed max-w-3xl mx-auto">
                 The best tool isn’t the priciest one — it’s the one your team actually opens daily. Our three criteria: solid multilingual support, workflow statuses from draft to published, and integration with tools your team already uses.
               </p>
             </div>
@@ -705,7 +705,7 @@ const workflowListSchema = {
               </table>
             </div>
 
-            <p class="max-w-3xl mx-auto mt-6 text-center text-gray-600 leading-relaxed">
+            <p class="max-w-3xl mx-auto mt-6 text-center text-slate-400 leading-relaxed">
               Tool choice is half the job; the other half is its template and rules: fixed table columns, defined statuses per item, and someone owning the weekly update. In AsreSEO projects the calendar is built on your own tooling — or if you have none, we suggest the lightest option that gets the job done.
             </p>
           </div>
@@ -720,7 +720,7 @@ const workflowListSchema = {
               <h2 class="text-3xl font-bold text-gray-900 mb-6">
                 The <span class="gradient-text">Design & Execution</span> Process for Content Calendars
               </h2>
-              <p class="text-xl text-gray-600">
+              <p class="text-xl text-slate-400">
                 A scientific 6-step approach to a fully effective content calendar
               </p>
             </div>
@@ -735,7 +735,7 @@ const workflowListSchema = {
                     <h3 class="text-xl font-semibold text-gray-900 mb-2">
                       {step.step}
                     </h3>
-                    <p class="text-gray-600 leading-relaxed">
+                    <p class="text-slate-400 leading-relaxed">
                       {step.desc}
                     </p>
                   </div>
@@ -753,7 +753,7 @@ const workflowListSchema = {
               <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-3">
                 A Sample Content Calendar Table We Deliver
               </h2>
-              <p class="text-gray-600">
+              <p class="text-slate-400">
                 The standard structure filled per topic cluster: title, goal, keyword, format and publish date
               </p>
             </div>
@@ -778,10 +778,10 @@ const workflowListSchema = {
               <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
                 A Four-Week <span class="gradient-text">Sample Content Calendar</span>
               </h2>
-              <p class="text-lg text-gray-600 max-w-3xl mx-auto">
+              <p class="text-lg text-slate-400 max-w-3xl mx-auto">
                 A real channel-and-format mix for a growing business: swap topics for your niche, but keep the channel order and each row’s goal.
               </p>
-              <p class="text-sm text-gray-500 max-w-3xl mx-auto mt-3 leading-relaxed">
+              <p class="text-sm text-slate-400 max-w-3xl mx-auto mt-3 leading-relaxed">
                 The fuller structure and blank template live in our <a href="/blog/content-calendar-guide/" class="text-blue-700 font-semibold underline hover:no-underline">comprehensive content calendar guide</a>; here we fill that structure with a four-week example.
               </p>
             </div>
@@ -811,7 +811,7 @@ const workflowListSchema = {
               </table>
             </div>
 
-            <p class="max-w-3xl mx-auto mt-6 text-center text-gray-600 leading-relaxed">
+            <p class="max-w-3xl mx-auto mt-6 text-center text-slate-400 leading-relaxed">
               This sample deliberately mixes three content kinds: evergreen search articles, interactive social content and emails that bring readers back. Seasonal events and campaigns slot into their week, and if a campaign lands, one promo row joins that week — the rest stays untouched.
             </p>
           </div>

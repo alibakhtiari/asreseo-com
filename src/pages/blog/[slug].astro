@@ -115,10 +115,10 @@ const articleSchema = {
     <Header lang="en" />
     <script type="application/ld+json" is:inline set:html={JSON.stringify(articleSchema)} />
     <BreadcrumbStructuredData items={breadcrumbs} />
-    <main class="pt-32 pb-24">
+    <main id="main-content" class="pt-32 pb-24">
       <div class="w-full max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
         <nav class="mb-10 max-w-4xl mx-auto font-mono text-xs uppercase tracking-wider" aria-label="Breadcrumb">
-          <ol class="flex items-center gap-2 text-slate-500">
+          <ol class="flex items-center gap-2 text-slate-400">
             <li>
               <a href="/" class="hover:text-[#CCFF00] transition-colors">Home</a>
             </li>

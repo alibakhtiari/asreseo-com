@@ -227,7 +227,7 @@ const structuredData = {
         ]}
       />
 
-      <main>
+      <main id="main-content">
         <!-- Hero Section -->
         <ServiceHero
           lang="en"
@@ -252,7 +252,7 @@ const structuredData = {
               <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
                 Coverage of the <span class="gradient-text">World’s Major Languages</span>
               </h2>
-              <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+              <p class="text-xl text-slate-400 max-w-3xl mx-auto">
                 Specialist translators in every major language for your global markets
               </p>
             </div>
@@ -267,12 +267,12 @@ const structuredData = {
                       </div>
                       <CardTitle class="text-xl font-semibold">{lang.name}</CardTitle>
                     </div>
-                    <p class="text-gray-600 mb-4">{lang.description}</p>
+                    <p class="text-slate-400 mb-4">{lang.description}</p>
                   </CardHeader>
                   <CardContent>
                     <div class="space-y-1">
                       {lang.specialties.map((specialty, specialtyIndex) => (
-                        <div class="flex items-center gap-2 text-sm text-gray-500">
+                        <div class="flex items-center gap-2 text-sm text-slate-400">
                           <Icon name="check-circle" class="h-4 w-4 text-green-500 shrink-0" />
                           {specialty}
                         </div>
@@ -292,7 +292,7 @@ const structuredData = {
               <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
                 AsreSEO’s <span class="gradient-text">Complete Translation</span> Services
               </h2>
-              <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+              <p class="text-xl text-slate-400 max-w-3xl mx-auto">
                 A comprehensive approach to translating and localizing your content worldwide
               </p>
             </div>
@@ -309,12 +309,12 @@ const structuredData = {
                     </div>
                   </CardHeader>
                   <CardContent>
-                    <p class="text-gray-600 mb-4 leading-relaxed">
+                    <p class="text-slate-400 mb-4 leading-relaxed">
                       {service.description}
                     </p>
                     <div class="space-y-2">
                       {service.benefits.map((benefit, benefitIndex) => (
-                        <div class="flex items-center gap-2 text-sm text-gray-500">
+                        <div class="flex items-center gap-2 text-sm text-slate-400">
                           <Icon name="check-circle" class="h-4 w-4 text-green-500 shrink-0" />
                           {benefit}
                         </div>
@@ -334,7 +334,7 @@ const structuredData = {
               <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
                 Types of <span class="gradient-text">Translatable Content</span>
               </h2>
-              <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+              <p class="text-xl text-slate-400 max-w-3xl mx-auto">
                 Full coverage from websites to legal documents
               </p>
             </div>
@@ -349,12 +349,12 @@ const structuredData = {
                       </div>
                       <CardTitle class="text-xl font-semibold">{type.type}</CardTitle>
                     </div>
-                    <p class="text-gray-600 mb-4">{type.description}</p>
+                    <p class="text-slate-400 mb-4">{type.description}</p>
                   </CardHeader>
                   <CardContent>
                     <div class="space-y-1">
                       {type.examples.map((example, exampleIndex) => (
-                        <div class="flex items-center gap-2 text-sm text-gray-500">
+                        <div class="flex items-center gap-2 text-sm text-slate-400">
                           <Icon name="badge-check" class="h-4 w-4 text-green-500 shrink-0" />
                           {example}
                         </div>
@@ -376,7 +376,7 @@ const structuredData = {
               <h2 class="text-3xl font-bold text-gray-900 mb-6">
                 AsreSEO’s Specialist <span class="gradient-text">Translation</span> Process
               </h2>
-              <p class="text-xl text-gray-600">
+              <p class="text-xl text-slate-400">
                 A scientific 4-step approach to precise, quality translation
               </p>
             </div>
@@ -391,7 +391,7 @@ const structuredData = {
                     <h3 class="text-xl font-semibold text-gray-900 mb-2">
                       {step.step}
                     </h3>
-                    <p class="text-gray-600 leading-relaxed">
+                    <p class="text-slate-400 leading-relaxed">
                       {step.desc}
                     </p>
                   </div>
