@@ -1,9 +1,9 @@
 ---
-import * as LucideIcons from 'lucide-astro';
+import * as LucideIcons from '@lucide/astro';
 import { readFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 
-// Build-time inline SVG icon (using lucide-astro; zero client JS).
+// Build-time inline SVG icon (using @lucide/astro; zero client JS).
 // Usage: <Icon name="menu" class="h-6 w-6" />  (kebab-case lucide names)
 export interface Props {
   name: string;

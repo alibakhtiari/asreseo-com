@@ -2,7 +2,7 @@
   "name": "asre-seo-website",
   "private": true,
   "version": "1.0.1",
-  "packageManager": "pnpm@12.15.0",
+  "packageManager": "pnpm@12.29.0",
   "scripts": {
     "dev": "pnpm run copy:images && astro dev",
     "build": "astro build",
@@ -16,22 +16,21 @@
     "verify:deploy": "node scripts/verify-deploy.mjs"
   },
   "dependencies": {
-    "@astrojs/mdx": "^8.0.0",
-    "@astrojs/sitemap": "^3.7.4",
-    "@lucide/astro": "^1.61.0",
-    "astro": "^7.3.1",
+    "@astrojs/mdx": "^8.2.0",
+    "@astrojs/sitemap": "^3.7.8",
+    "@lucide/astro": "^1.91.0",
+    "astro": "^7.5.1",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
-    "lucide-astro": "npm:@lucide/astro",
-    "tailwind-merge": "^3.6.0"
+    "tailwind-merge": "^3.7.3"
   },
   "devDependencies": {
-    "@astrojs/check": "^0.9.10",
-    "@tailwindcss/vite": "^4.3.3",
-    "@types/node": "^26.5.0",
-    "oxlint": "^1.89.0",
-    "sharp": "^0.35.4",
-    "tailwindcss": "^4.3.3",
+    "@astrojs/check": "^0.9.12",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^26.6.12",
+    "oxlint": "^1.98.0",
+    "sharp": "^0.35.6",
+    "tailwindcss": "^4.3.5",
     "typescript": "^5.9.3"
   },
   "type": "module"
