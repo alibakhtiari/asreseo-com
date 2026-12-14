@@ -29,6 +29,7 @@
   Permissions-Policy: camera=(), microphone=(), geolocation=()
   Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
   Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://cloudflareinsights.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+  Content-Signal: search=yes, ai-input=yes, ai-train=yes
   Cache-Control: public, max-age=3600
 
 # Cache static assets aggressively ("! Cache-Control" detaches the /* value
@@ -104,9 +105,14 @@
 
 # Agent discovery Link header on homepage (RFC 8288, RFC 9727 Section 3)
 /
-  Link: </.well-known/api-catalog>; rel="api-catalog"; type="application/linkset+json", </openapi.json>; rel="service-desc"; type="application/json", </llms.txt>; rel="service-doc"; type="text/plain", </llms-full.txt>; rel="service-doc"; type="text/plain", </.well-known/agent-card.json>; rel="service-meta"; type="application/json", </llms.txt>; rel="describedby"; type="text/plain", </sitemap-index.xml>; rel="sitemap"; type="application/xml", </robots.txt>; rel="robots"; type="text/plain"
+  Link: </.well-known/api-catalog>; rel="api-catalog"; type="application/linkset+json", </.well-known/ai-catalog.json>; rel="describedby"; type="application/json", </openapi.json>; rel="service-desc"; type="application/json", </llms.txt>; rel="service-doc"; type="text/plain", </llms.txt>; rel="alternate"; type="text/markdown", </llms-full.txt>; rel="service-doc"; type="text/plain", </.well-known/agent-card.json>; rel="service-meta"; type="application/json", </llms.txt>; rel="describedby"; type="text/plain", </sitemap-index.xml>; rel="sitemap"; type="application/xml", </robots.txt>; rel="robots"; type="text/plain"
 
-# A2A Agent Card, API catalog, and OpenAPI discovery endpoints
+# A2A Agent Card, AI Catalog, API catalog, and OpenAPI discovery endpoints
+/.well-known/ai-catalog.json
+  ! Cache-Control
+  Cache-Control: public, max-age=86400
+  Content-Type: application/json; charset=utf-8
+
 /.well-known/agent-card.json
   ! Cache-Control
   Cache-Control: public, max-age=86400

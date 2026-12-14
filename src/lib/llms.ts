@@ -72,7 +72,7 @@ export const AUTOMATION_INFRASTRUCTURE = {
     url: 'https://mcp.asreseo.com',
     repoUrl: 'https://github.com/alibakhtiari/asreseo-command-center',
     description:
-      'Edge SEO intelligence platform and 32 Model Context Protocol (MCP) agent tools on Cloudflare Workers connecting GSC, GA4, CrUX, PageSpeed, and D1 SQL for Claude, Cursor, and Antigravity agents.',
+      'Edge SEO intelligence platform with Model Context Protocol (MCP) tools on Cloudflare Workers connecting GSC, GA4, CrUX, PageSpeed, and D1 SQL for Claude, Cursor, and Antigravity agents.',
   },
   customNodes: [
     {
@@ -94,7 +94,7 @@ export const AUTOMATION_INFRASTRUCTURE = {
       author: 'Ali Bakhtiari',
       url: 'https://github.com/alibakhtiari/emdash-seo',
       description:
-        'In-process native Astro and EmDash CMS plugin delivering edge SEO, GEO, AEO, Hemingway readability scoring, fuzzy 301 redirects, and dynamic /llms.txt rendering on Cloudflare Workers under 10ms CPU constraints.',
+        'In-process native Astro and EmDash CMS plugin delivering edge SEO, GEO, AEO, Hemingway readability scoring, fuzzy 301 redirects, and dynamic /llms.txt rendering on Cloudflare Workers.',
     },
   ],
 };
@@ -161,10 +161,10 @@ export const SERVICE_GROUPS: ServiceGroup[] = [
     path: '/services/seo/',
     items: [
       {
-        label: 'Content & Page Authority',
+        label: 'Content SEO & Internal Linking',
         path: '/services/seo/content-authority/',
         blurb:
-          'Topic-cluster strategy, pillar-page writing, quality backlinks and targeted advertorials to grow authority.',
+          'Target-page audits, internal link maps, publish-ready content updates, and Search Console reporting.',
       },
       {
         label: 'Technical & On-Page SEO',
@@ -242,7 +242,7 @@ export const SERVICE_GROUPS: ServiceGroup[] = [
 export const COMPANY_FAQS: { q: string; a: string }[] = [
   {
     q: 'How long does SEO take to work?',
-    a: 'SEO strategies typically take 3 to 6 months to show stable results and strong growth in Google first-page rankings.',
+    a: 'Timing depends on the starting point, the scope of the changes, and how quickly they are published and crawled. Track priority pages in Search Console over comparable periods.',
   },
   {
     q: 'How is AI used in SEO?',
@@ -263,13 +263,10 @@ export const PORTFOLIO = {
   path: '/portfolio/',
   en: 'Portfolio & Engineering Systems Archive',
   cases: [
-    'Asre SEO Command Center & MCP Gateway (32 tools for Claude/Cursor/Antigravity, Cloudflare Workers)',
+    'Asre SEO Command Center & MCP Gateway (Cloudflare Workers)',
     'WebABC SEO Suite — Native Astro & EmDash CMS Plugin (in-process edge SEO/GEO/AEO engine)',
-    'FinTech Scaleup (#1 Perplexity & Google AI Overview citation source, 4,200 programmatic nodes)',
-    'Enterprise B2B SaaS (28-country programmatic syntactic expansion, sub-90ms edge TTFB)',
-    'Global E-Commerce Rescue (autonomous 100% orphan URL recovery via IndexNow in 14 days)',
   ],
-  note: 'Each dossier covers operational challenges, architectural interventions, technologies, and verified telemetry yield.',
+  note: 'Project pages describe implementation details and the technologies used.',
 };
 
 /**

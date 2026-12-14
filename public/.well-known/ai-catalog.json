@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "name": "AsreSEO",
+  "base_path": "/",
+  "description": "Enterprise SEO, Generative Engine Optimization (GEO/AEO), content authority engineering, Google Ads, and edge MCP search telemetry.",
+  "updated": "2026-12-14",
+  "content_signal": "search=yes, ai-input=yes, ai-train=yes",
+  "markdown_negotiation": {
+    "supported": true,
+    "accept_header": "text/markdown",
+    "fallback_path": "/llms.txt"
+  },
+  "resources": [
+    {
+      "id": "llms-txt",
+      "type": "documentation",
+      "media_type": "text/plain",
+      "path": "/llms.txt",
+      "description": "Concise machine-readable overview of AsreSEO services, key pages, and contact details."
+    },
+    {
+      "id": "llms-full-txt",
+      "type": "documentation",
+      "media_type": "text/plain",
+      "path": "/llms-full.txt",
+      "description": "Expanded machine-readable documentation covering services, case studies, and engineering stack."
+    },
+    {
+      "id": "agent-card",
+      "type": "a2a-agent-card",
+      "media_type": "application/json",
+      "path": "/.well-known/agent-card.json",
+      "description": "A2A protocol agent discovery card."
+    },
+    {
+      "id": "api-catalog",
+      "type": "api-catalog",
+      "media_type": "application/linkset+json",
+      "path": "/.well-known/api-catalog",
+      "description": "RFC 9727 API catalog linkset."
+    },
+    {
+      "id": "openapi",
+      "type": "openapi",
+      "media_type": "application/json",
+      "path": "/openapi.json",
+      "description": "OpenAPI specification for AsreSEO public endpoints."
+    }
+  ],
+  "priority_pages": [
+    {
+      "title": "Authority SEO & Content Authority Systems",
+      "path": "/services/seo/content-authority/"
+    },
+    {
+      "title": "Enterprise GEO & AI Search Optimization",
+      "path": "/services/ai/"
+    },
+    {
+      "title": "SEO Services",
+      "path": "/services/seo/"
+    },
+    {
+      "title": "All Services",
+      "path": "/services/"
+    }
+  ]
+}

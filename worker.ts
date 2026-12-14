@@ -230,6 +230,31 @@ const API_CATALOG = {
   ],
 };
 
+/** Build AI Catalog manifest dynamically from request origin */
+function buildAiCatalog(origin: string) {
+  return {
+    schema_version: '1.0',
+    name: 'AsreSEO',
+    url: `${origin}/`,
+    description:
+      'Enterprise SEO, Generative Engine Optimization (GEO/AEO), content authority engineering, Google Ads, and edge MCP search telemetry.',
+    updated: '2026-12-14',
+    content_signal: 'search=yes, ai-input=yes, ai-train=yes',
+    markdown_negotiation: {
+      supported: true,
+      accept_header: 'text/markdown',
+      fallback_document: `${origin}/llms.txt`,
+    },
+    resources: [
+      { id: 'llms-txt', type: 'documentation', media_type: 'text/plain', url: `${origin}/llms.txt` },
+      { id: 'llms-full-txt', type: 'documentation', media_type: 'text/plain', url: `${origin}/llms-full.txt` },
+      { id: 'agent-card', type: 'a2a-agent-card', media_type: 'application/json', url: `${origin}/.well-known/agent-card.json` },
+      { id: 'api-catalog', type: 'api-catalog', media_type: 'application/linkset+json', url: `${origin}/.well-known/api-catalog` },
+      { id: 'openapi', type: 'openapi', media_type: 'application/json', url: `${origin}/openapi.json` },
+    ],
+  };
+}
+
 export default {
   async fetch(request: Request, env: Env): Promise<Response> {
     const url = new URL(request.url);
@@ -296,6 +321,54 @@ export default {
       );
     }
 
+    // 1d. AI Catalog endpoint (/.well-known/ai-catalog.json)
+    if (url.pathname === '/.well-known/ai-catalog.json') {
+      if (request.method !== 'GET' && request.method !== 'HEAD') {
+        return new Response(JSON.stringify({ error: 'Method Not Allowed' }), {
+          status: 405,
+          headers: { 'Content-Type': 'application/json; charset=utf-8' },
+        });
+      }
+      const headers = new Headers({
+        'Content-Type': 'application/json; charset=utf-8',
+        'Cache-Control': 'public, max-age=86400',
+        'X-Content-Type-Options': 'nosniff',
+        'Content-Signal': 'search=yes, ai-input=yes, ai-train=yes',
+      });
+      return new Response(
+        request.method === 'HEAD' ? null : JSON.stringify(buildAiCatalog(url.origin), null, 2),
+        {
+          status: 200,
+          headers,
+        },
+      );
+    }
+
+    // 1e. Markdown Content Negotiation (Accept: text/markdown for AI agents)
+    const acceptHeader = request.headers.get('Accept') || '';
+    const wantsMarkdown =
+      (request.method === 'GET' || request.method === 'HEAD') &&
+      acceptHeader.toLowerCase().includes('text/markdown') &&
+      !url.pathname.startsWith('/_astro/') &&
+      !url.pathname.startsWith('/.well-known/') &&
+      !/\.(?:png|jpe?g|gif|webp|avif|svg|ico|woff2?|css|js|json|xml|txt)$/i.test(url.pathname);
+    if (wantsMarkdown) {
+      const llmsUrl = new URL('/llms.txt', request.url);
+      const mdAsset = await env.ASSETS.fetch(new Request(llmsUrl.toString(), { method: request.method }));
+      if (mdAsset.ok) {
+        const mdHeaders = new Headers(mdAsset.headers);
+        mdHeaders.set('Content-Type', 'text/markdown; charset=utf-8');
+        mdHeaders.set('Vary', 'Accept');
+        mdHeaders.set('Content-Signal', 'search=yes, ai-input=yes, ai-train=yes');
+        mdHeaders.set('Cache-Control', 'public, max-age=3600');
+        mdHeaders.set('X-Content-Type-Options', 'nosniff');
+        return new Response(request.method === 'HEAD' ? null : mdAsset.body, {
+          status: 200,
+          headers: mdHeaders,
+        });
+      }
+    }
+
     // 2. Static redirect matching
     if (Object.prototype.hasOwnProperty.call(REDIRECT_MAP, url.pathname)) {
       const destination = REDIRECT_MAP[url.pathname];
@@ -342,6 +415,10 @@ export default {
     headers.set('X-Content-Type-Options', 'nosniff');
     headers.set('Referrer-Policy', 'strict-origin-when-cross-origin');
     headers.set('Permissions-Policy', 'camera=(), microphone=(), geolocation=()');
+    headers.set('Content-Signal', 'search=yes, ai-input=yes, ai-train=yes');
+    if ((headers.get('Content-Type') || '').includes('text/html')) {
+      headers.append('Vary', 'Accept');
+    }
 
     // Keep HSTS/CSP byte-identical with public/_headers: _headers only covers
     // static-asset hits, this block covers Worker-generated responses (404s).
@@ -386,8 +463,10 @@ export default {
       headers.set(
         'Link',
         '</.well-known/api-catalog>; rel="api-catalog"; type="application/linkset+json", ' +
+          '</.well-known/ai-catalog.json>; rel="describedby"; type="application/json", ' +
           '</openapi.json>; rel="service-desc"; type="application/json", ' +
           '</llms.txt>; rel="service-doc"; type="text/plain", ' +
+          '</llms.txt>; rel="alternate"; type="text/markdown", ' +
           '</llms-full.txt>; rel="service-doc"; type="text/plain", ' +
           '</.well-known/agent-card.json>; rel="service-meta"; type="application/json", ' +
           '</llms.txt>; rel="describedby"; type="text/plain", ' +
