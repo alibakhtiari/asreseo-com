@@ -1,4 +1,5 @@
 ---
+import Icon from '../ui/Icon.astro';
 
 interface Props {
   lang?: string;
@@ -7,84 +8,90 @@ interface Props {
 const { lang = 'en' } = Astro.props as Props;
 void lang;
 
-const logs = [
+const proofItems = [
   {
-    role: 'VP of Growth',
-    company: 'Series C FinTech Unicorn',
-    scope: 'LLM Citation Capture & SGE Dominance',
-    impact: '+580% Ingestion in 90 Days',
-    quote: 'ASRESEO replaced our 6-figure agency retainer with deterministic vector topology. We became the #1 cited source on Perplexity within 6 weeks.',
-    hash: '0x4f92...a17b',
-    latency: '14ms',
+    code: 'OPEN_SYSTEM_01',
+    name: 'AsreSEO Command Center & MCP Gateway',
+    category: 'Live Edge Platform',
+    highlight: '32 MCP Tools & 122 Edge Endpoints',
+    summary:
+      'Production Cloudflare Workers platform unifying Google Search Console, GA4, Bing Webmaster Tools, CrUX, and PageSpeed behind stdio and WebMCP JSON-RPC 2.0 endpoints.',
+    href: 'https://mcp.asreseo.com/showcase',
+    cta: 'Inspect Live Sandbox',
+    meta: 'mcp.asreseo.com',
   },
   {
-    role: 'Head of Organic',
-    company: 'Public Enterprise SaaS ($1.2B ARR)',
-    scope: '28-Country Syntactic Edge Expansion',
-    impact: '12,400+ Top-3 SERP Positions Gained',
-    quote: 'Their serverless edge-computed hreflang architecture completely eliminated our crawl budget drag across half a million international URLs.',
-    hash: '0x98b1...e42c',
-    latency: '19ms',
+    code: 'OPEN_SOURCE_02',
+    name: 'WebABC SEO Suite (emdash-seo)',
+    category: 'Public GitHub Repository',
+    highlight: '< 10ms Edge CPU on Workers Free Tier',
+    summary:
+      'Native in-process Astro and EmDash CMS SEO plugin featuring dynamic Schema.org inference, Flesch readability analysis, fuzzy 301 redirects, and live /llms.txt generation.',
+    href: 'https://github.com/alibakhtiari/emdash-seo',
+    cta: 'Review Source on GitHub',
+    meta: 'github.com/alibakhtiari/emdash-seo',
   },
   {
-    role: 'Chief Marketing Technologist',
-    company: 'Global Retail & Catalog Conglomerate',
-    scope: 'Autonomous Re-Indexation Pipeline',
-    impact: '100% Orphan Recovery in 14 Days',
-    quote: 'When our catalog of 42k URLs was dropped post-update, ASRESEO’s headless bot pipeline restored full Google indexation within two weeks.',
-    hash: '0x33e8...60df',
-    latency: '11ms',
+    code: 'OPEN_SOURCE_03',
+    name: 'n8n Automation Extensions (AvvalAI & ImageRouter)',
+    category: 'Public Community Nodes',
+    highlight: '2 Open-Source n8n Workflow Packages',
+    summary:
+      'Maintained community n8n nodes authored by Ali Bakhtiari for multimodal LLM orchestration, automated content pipelines, and conditional image routing at the edge.',
+    href: 'https://github.com/alibakhtiari/n8n-nodes-avvalai',
+    cta: 'View n8n Nodes on GitHub',
+    meta: 'n8n.asreseo.com',
   },
 ];
 ---
-<section class="py-24 bg-[#000000] text-white border-b-2 border-white/10 wireframe-grid relative">
+<section class="py-24 bg-[#000000] text-white border-b-2 border-white/15 relative">
   <div class="w-full max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 relative z-10">
-    <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6 pb-6 border-b border-white/15">
+    <div class="flex flex-col md:flex-row md:items-end justify-between mb-14 gap-6 pb-6 border-b border-white/15">
       <div>
-        <div class="inline-block font-mono text-xs text-[#CCFF00] bg-black px-3 py-1 border border-[#CCFF00]/40 uppercase tracking-widest mb-3">
-          [VERIFIED_TELEMETRY // SIGNED_LOGS]
-        </div>
-        <h2 class="text-3xl sm:text-5xl font-black uppercase tracking-tight text-white font-sans">
-          Executive Verification Logs
+        <h2 class="text-3xl sm:text-5xl font-black uppercase tracking-tight text-white font-sans text-balance">
+          Public Code &amp; Verifiable <span class="text-[#CCFF00]">Engineering Proof</span>
         </h2>
       </div>
-      <p class="text-slate-400 max-w-md text-sm sm:text-base font-normal">
-        Cryptographically signed performance audit feedback from VP and C-level engineering and growth leaders.
+      <p class="text-slate-300 max-w-md text-sm sm:text-base font-normal text-pretty">
+        Instead of anonymous quotes, inspect the live search platforms and open-source tools we build and maintain in public.
       </p>
     </div>
 
     <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
-      {logs.map((item, idx) => (
-        <div class="bg-[#090d16] border-2 border-white/15 p-6 sm:p-8 flex flex-col justify-between brutalist-card font-mono text-xs">
+      {proofItems.map((item) => (
+        <article class="bg-[#0a0e17] border-2 border-white/15 p-6 sm:p-8 flex flex-col justify-between brutalist-card">
           <div>
-            <div class="flex items-center justify-between pb-3 mb-4 border-b border-white/10 text-slate-400">
-              <span class="text-[#CCFF00] font-bold">LOG_ENTRY_0{idx + 1}</span>
-              <span class="flex items-center gap-1.5 text-emerald-400">
-                <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-                <span>STATUS: VERIFIED</span>
-              </span>
+            <div class="flex items-center justify-between pb-3 mb-4 border-b border-white/10 font-mono text-xs text-slate-300">
+              <span class="text-[#CCFF00] font-bold">{item.code}</span>
+              <span class="text-slate-400">{item.category}</span>
             </div>
 
-            <div class="space-y-1 mb-4 text-slate-300">
-              <div class="text-sm font-bold text-white uppercase">{item.role}</div>
-              <div class="text-slate-400">{item.company}</div>
-              <div class="text-[#CCFF00] pt-1">SCOPE: {item.scope}</div>
+            <h3 class="text-xl font-black uppercase text-white mb-3 font-sans leading-snug">
+              {item.name}
+            </h3>
+
+            <div class="p-3 bg-black border border-white/15 text-[#CCFF00] font-mono font-bold text-xs sm:text-sm mb-4">
+              {item.highlight}
             </div>
 
-            <div class="p-3 bg-black border border-white/10 text-[#CCFF00] font-bold text-sm mb-4">
-              IMPACT // {item.impact}
-            </div>
-
-            <blockquote class="text-slate-300 font-sans text-sm leading-relaxed mb-6 not-italic">
-              "{item.quote}"
-            </blockquote>
+            <p class="text-slate-300 font-sans text-sm leading-relaxed mb-6 text-pretty">
+              {item.summary}
+            </p>
           </div>
 
-          <div class="pt-4 border-t border-white/10 flex items-center justify-between text-[11px] text-slate-500">
-            <span>HASH: {item.hash}</span>
-            <span>NODE_LATENCY: {item.latency}</span>
+          <div class="pt-4 border-t border-white/10 flex items-center justify-between gap-3 font-mono text-xs">
+            <span class="text-slate-400 truncate">{item.meta}</span>
+            <a
+              href={item.href}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-1.5 text-[#CCFF00] hover:underline font-bold uppercase shrink-0 min-h-11 py-2"
+            >
+              <span>{item.cta}</span>
+              <Icon name="external-link" class="w-3.5 h-3.5" />
+            </a>
           </div>
-        </div>
+        </article>
       ))}
     </div>
   </div>

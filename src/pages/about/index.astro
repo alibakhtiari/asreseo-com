@@ -4,7 +4,6 @@ import Header from '../../components/Layout/Header.astro';
 import Footer from '../../components/Layout/Footer.astro';
 import BreadcrumbStructuredData from '../../components/BreadcrumbStructuredData.astro';
 import Button from '../../components/ui/button/Button.astro';
-import Icon from '../../components/ui/Icon.astro';
 
 const lang = 'en' as const;
 const localize = (p: string) => p;
@@ -13,7 +12,7 @@ const aboutSchema = {
   '@context': 'https://schema.org',
   '@type': 'AboutPage',
   'name': 'About Us - AsreSEO',
-  'description': 'We dismantle obsolete manual SEO playbooks in favor of autonomous, computational, and entity-driven search infrastructure.',
+  'description': 'AsreSEO combines technical SEO, Generative Engine Optimization (GEO/AEO), and open-source automation tooling built on Astro and Cloudflare Workers.',
   'mainEntity': {
     '@type': 'Organization',
     '@id': 'https://asreseo.com/#organization'
@@ -28,109 +27,103 @@ const breadcrumbs = [
 const principles = [
   {
     num: '01',
-    code: 'ZERO_SYNTHETIC_FLUFF',
-    title: 'Zero Synthetic Fluff',
-    desc: 'We do not produce 1,500-word recycled blog posts. We build deterministic semantic database architectures and structured entity vectors that modern AI engines ingest effortlessly.',
+    code: 'FIRST_PARTY_DATA',
+    title: 'Zero Recycled Content Fluff',
+    desc: 'We skip generic filler posts. Every page is grounded in Google Search Console query demand, clear answer structures, and verified facts.',
   },
   {
     num: '02',
-    code: 'POST_HUMAN_ENGINES',
-    title: 'Post-Human Search Engine Reality',
-    desc: 'Google AI Overviews, Perplexity Pro, and SearchGPT consume entity vector graphs, not keyword stuffing. We speak machine-to-machine, embedding your brand into foundation knowledge bases.',
+    code: 'DUAL_SEARCH_MODEL',
+    title: 'Built for Google & AI Search Together',
+    desc: 'Google AI Overviews, AI Mode, Perplexity, and ChatGPT Search extract clean entities and comparisons. We align visible page copy with structured JSON-LD schema.',
   },
   {
     num: '03',
-    code: 'CONTINUOUS_REINDEX',
-    title: 'Continuous Programmatic Re-Indexation',
-    desc: 'If your site relies on weekly crawls, you are already dead in modern SERPs. Our autonomous crawlers and edge bots ping Google Indexing API and IndexNow the moment content mutates.',
+    code: 'EDGE_PERFORMANCE',
+    title: 'Edge-Native Web Architecture',
+    desc: 'Static HTML generation with Astro and Cloudflare Workers keeps Time-to-First-Byte low and Core Web Vitals clean without heavy client JavaScript.',
   },
   {
     num: '04',
-    code: 'ALGORITHMIC_ARBITRAGE',
-    title: 'Algorithmic Arbitrage',
-    desc: 'Modern search is an efficiency equation. Our automated bots and serverless nodes perform the workload of 25 manual junior agency reps in under 30 milliseconds.',
+    code: 'OPEN_AUTOMATION',
+    title: 'Verifiable Open-Source Automation',
+    desc: 'We publish core workflow extensions and SEO tooling in public repositories so clients can audit how data is collected, transformed, and reported.',
   },
 ];
 
-const team = [
+const disciplines = [
   {
+    code: 'LEADERSHIP',
     name: 'Ali Bakhtiari',
-    role: 'Principal Automation Engineer & Open-Source Node Author',
-    cred: 'n8n Ecosystem Developer & Distributed Workflow Architect',
-    spec: 'Workflow Orchestration, AI Ingestion & Image Routing Nodes',
-    hash: '0xAB-108',
+    role: 'Founder & Principal Automation Engineer',
+    cred: 'Author of AsreSEO Command Center, WebABC SEO Suite (emdash-seo), and community n8n workflow nodes.',
+    spec: 'Technical SEO Architecture, MCP Tooling, Cloudflare Workers & n8n Automation',
+    href: 'https://github.com/alibakhtiari',
+    linkLabel: 'GitHub Profile ↗',
   },
   {
-    name: 'Dr. Julian Vance',
-    role: 'Chief Systems Architect',
-    cred: 'Ex-Search Infrastructure Lead, Distributed Systems PhD',
-    spec: 'Algorithmic Indexation & Crawl Topologies',
-    hash: '0xJV-771',
+    code: 'PRACTICE_01',
+    name: 'Technical SEO & Web Engineering',
+    role: 'Crawlability, CWV & Architecture',
+    cred: 'Astro SSG/SSR, Cloudflare Workers edge caching, canonical governance, and structured data graphs.',
+    spec: 'Core Web Vitals, Indexation Hygiene & Migration Redirects',
+    href: '/services/seo/technical-onpage/',
+    linkLabel: 'Inspect Service ↗',
   },
   {
-    name: 'Elena Rostova',
-    role: 'Head of Neural Knowledge Graphs',
-    cred: 'Ontology Specialist & Wikidata Fellow',
-    spec: 'Entity Injection & AI Overview Citation Extraction',
-    hash: '0xER-209',
+    code: 'PRACTICE_02',
+    name: 'GEO, AEO & Entity Strategy',
+    role: 'AI Overviews, AI Mode & Citations',
+    cred: 'Answer-first page structuring, comparison matrices, /llms.txt discovery, and citation audits.',
+    spec: 'ChatGPT Search, Perplexity, Gemini & Google AI Mode',
+    href: '/services/ai/',
+    linkLabel: 'Inspect Service ↗',
   },
   {
-    name: 'Kaito Tanaka',
-    role: 'VP of Autonomous Crawl Infrastructure',
-    cred: 'Edge Compute & High-Throughput Bots Architect',
-    spec: 'Sub-20ms IndexNow Pushes & Edge Caching',
-    hash: '0xKT-482',
-  },
-  {
-    name: 'Sarah Lin-Chen',
-    role: 'Director of Generative SERP Defense',
-    cred: 'Machine Learning Safety & LLM Consensus Researcher',
-    spec: 'Hallucination Mitigation & Brand Entity Seeding',
-    hash: '0xSL-914',
+    code: 'PRACTICE_03',
+    name: 'Paid Search & Conversion Engineering',
+    role: 'Google Ads & Funnel Analytics',
+    cred: 'High-intent search campaigns, landing page CRO, and clean GA4/GSC attribution.',
+    spec: 'Google Ads, Landing Pages & Revenue Attribution',
+    href: '/services/marketing/google-ads/',
+    linkLabel: 'Inspect Service ↗',
   },
 ];
 
-const clusters = [
-  { region: 'US-East (Virginia)', nodes: '16 Active Nodes', ping: '9ms', status: 'ONLINE' },
-  { region: 'Europe-West (Frankfurt)', nodes: '12 Active Nodes', ping: '12ms', status: 'ONLINE' },
-  { region: 'Asia-East (Tokyo)', nodes: '10 Active Nodes', ping: '16ms', status: 'ONLINE' },
-  { region: 'Asia-South (Singapore)', nodes: '10 Active Nodes', ping: '18ms', status: 'ONLINE' },
+const stackItems = [
+  { name: 'Astro + Tailwind v4', role: 'Static & Edge Frontend', detail: 'Zero-JS default rendering with fast LCP and clean semantic HTML.' },
+  { name: 'Cloudflare Workers & D1', role: 'Edge Compute & Storage', detail: 'Low-latency API gateways, KV caching, and automated Search Console snapshots.' },
+  { name: 'Model Context Protocol', role: '32 Unified SEO Tools', detail: 'Direct GSC, GA4, Bing, CrUX, and PageSpeed tooling at mcp.asreseo.com.' },
+  { name: 'Self-Hosted n8n', role: 'Workflow Orchestration', detail: 'Automated audits, indexing alerts, and custom open-source AI/image nodes.' },
 ];
 ---
 <BaseLayout
   lang="en"
-  title='About Us — Infrastructure Manifesto | AsreSEO'
-  description='We dismantle obsolete manual SEO playbooks. Meet the systems architects and autonomous crawl engineers powering AsreSEO.'
-  keywords='about AsreSEO, autonomous SEO infrastructure, AI search architecture, search engineers, entity SEO'
+  title='About Us | Engineering-First SEO & AI Search | AsreSEO'
+  description='Meet the founder, engineering principles, and open-source automation stack behind AsreSEO.'
+  keywords='about AsreSEO, Ali Bakhtiari, technical SEO engineering, AI search optimization, GEO, n8n automation'
   canonical='/about/'
   ogType='website'
   ogUrl='https://asreseo.com/about/'
-  ogImages={[{ url: '/og/about-hero.jpg', width: 1200, height: 630, alt: 'AsreSEO Infrastructure Manifesto' }]}
+  ogImages={[{ url: '/og/about-hero.jpg', width: 1200, height: 630, alt: 'About AsreSEO Engineering' }]}
   twitterCard='summary_large_image'
 >
   <script type="application/ld+json" is:inline set:html={JSON.stringify(aboutSchema)} />
   <BreadcrumbStructuredData items={breadcrumbs} />
 
-  <div class="min-h-screen bg-[#000000] text-slate-100 wireframe-grid">
+  <div class="min-h-dvh bg-[#000000] text-slate-100 wireframe-grid">
     <Header lang="en" />
-    <main class="pt-28 pb-20">
+    <main id="main-content" class="pt-28 pb-20">
       <!-- 1. Hero Section -->
-      <section class="py-16 md:py-24 border-b-2 border-white/10 relative">
+      <section class="py-16 md:py-24 border-b-2 border-white/15 relative">
         <div class="w-full max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 relative z-10">
           <div class="max-w-4xl">
-            <div class="inline-flex items-center gap-3 px-3.5 py-1.5 bg-[#0a0d14] border border-white/20 mb-8 font-mono text-xs tracking-wider uppercase">
-              <span class="w-2.5 h-2.5 rounded-full bg-[#CCFF00] animate-pulse"></span>
-              <span class="text-[#CCFF00] font-bold">[MANIFESTO // INFRASTRUCTURE_FIRST]</span>
-              <span class="text-slate-500">|</span>
-              <span class="text-slate-300">EST. 2019 // V4.0 DEPLOYED</span>
-            </div>
-
-            <h1 class="text-4xl sm:text-6xl lg:text-7xl font-black uppercase text-white mb-6 tracking-tight leading-[1.05]">
-              We Dismantle <span class="text-[#CCFF00]">Obsolete Manual</span> SEO Playbooks.
+            <h1 class="text-4xl sm:text-6xl lg:text-7xl font-black uppercase text-white mb-6 tracking-tight leading-[1.06] text-balance">
+              Engineering-First <span class="text-[#CCFF00]">SEO &amp; AI Search</span>
             </h1>
 
-            <p class="text-lg sm:text-xl text-slate-300 leading-relaxed max-w-3xl mb-8">
-              Founded by search systems engineers, distributed systems researchers, and algorithmic growth architects who realized the future of organic search is autonomous, computational, and entity-driven.
+            <p class="text-lg sm:text-xl text-slate-300 leading-relaxed max-w-3xl mb-8 text-pretty">
+              Founded in 2019 by Ali Bakhtiari, AsreSEO pairs technical search engineering with open-source workflow automation so growth teams can verify every change in their own analytics.
             </p>
 
             <div class="flex flex-wrap gap-4">
@@ -140,7 +133,7 @@ const clusters = [
                 size="lg"
                 class="text-sm sm:text-base px-8 py-4"
               >
-                Schedule Technical Deep Dive ↗
+                Book a 30-Min Technical Audit ↗
               </Button>
               <Button
                 href={localize('/services/')}
@@ -148,7 +141,7 @@ const clusters = [
                 size="lg"
                 class="text-sm sm:text-base px-8 py-4"
               >
-                Inspect Tactical Suite
+                Explore Services
               </Button>
             </div>
           </div>
@@ -156,57 +149,60 @@ const clusters = [
       </section>
 
       <!-- 2. Core Engineering Principles -->
-      <section class="py-20 border-b-2 border-white/10 bg-[#05070d]">
+      <section class="py-20 border-b-2 border-white/15 bg-[#05070d]">
         <div class="w-full max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
-          <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6 pb-6 border-b border-white/15">
-            <div>
-              <div class="font-mono text-xs text-[#CCFF00] uppercase tracking-widest mb-2">[FOUNDATIONAL_DOCTRINE]</div>
-              <h2 class="text-3xl sm:text-4xl font-black uppercase tracking-tight text-white">Core Engineering Principles</h2>
-            </div>
-            <p class="text-slate-400 text-sm max-w-md">Our deterministic framework for zero-risk, high-throughput search engine dominance.</p>
+          <div class="flex flex-col md:flex-row md:items-end justify-between mb-14 gap-6 pb-6 border-b border-white/15">
+            <h2 class="text-3xl sm:text-4xl font-black uppercase tracking-tight text-white">Core Engineering Principles</h2>
+            <p class="text-slate-300 text-sm max-w-md">Practical frameworks for sustainable organic rankings and accurate AI citations.</p>
           </div>
 
           <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
             {principles.map((p) => (
               <div class="p-8 bg-[#0a0e17] border-2 border-white/15 brutalist-card group hover:border-[#CCFF00]">
                 <div class="flex items-center justify-between pb-4 mb-6 border-b border-white/10 font-mono text-xs">
-                  <span class="text-2xl font-black text-[#CCFF00]">{p.num} //</span>
+                  <span class="text-2xl font-black text-[#CCFF00] tabular-nums">{p.num} //</span>
                   <span class="text-slate-400 uppercase tracking-wider">{p.code}</span>
                 </div>
                 <h3 class="text-xl sm:text-2xl font-black uppercase text-white mb-4 group-hover:text-[#CCFF00] transition-colors">{p.title}</h3>
-                <p class="text-slate-300 leading-relaxed text-sm sm:text-base">{p.desc}</p>
+                <p class="text-slate-300 leading-relaxed text-sm sm:text-base text-pretty">{p.desc}</p>
               </div>
             ))}
           </div>
         </div>
       </section>
 
-      <!-- 3. The Engineering Team & Node Architect Profiles -->
-      <section class="py-20 border-b-2 border-white/10 bg-[#000000]">
+      <!-- 3. Leadership & Core Practices (Balanced 4-Column Grid) -->
+      <section class="py-20 border-b-2 border-white/15 bg-[#000000]">
         <div class="w-full max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
-          <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6 pb-6 border-b border-white/15">
-            <div>
-              <div class="font-mono text-xs text-[#CCFF00] uppercase tracking-widest mb-2">[LEADERSHIP // PRINCIPALS]</div>
-              <h2 class="text-3xl sm:text-4xl font-black uppercase tracking-tight text-white">Systems Architects & Leadership</h2>
-            </div>
-            <p class="text-slate-400 text-sm max-w-md">Decades of combined research in search indexing, ontology models, and distributed crawlers.</p>
+          <div class="flex flex-col md:flex-row md:items-end justify-between mb-14 gap-6 pb-6 border-b border-white/15">
+            <h2 class="text-3xl sm:text-4xl font-black uppercase tracking-tight text-white">Leadership &amp; Engineering Practices</h2>
+            <p class="text-slate-300 text-sm max-w-md">Direct technical ownership across search infrastructure, GEO/AEO, and paid acquisition.</p>
           </div>
 
           <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-            {team.map((m) => (
-              <div class="p-6 bg-[#090d16] border-2 border-white/15 brutalist-card font-mono text-xs flex flex-col justify-between min-w-0 overflow-hidden">
+            {disciplines.map((m) => (
+              <div class="p-6 bg-[#0a0e17] border-2 border-white/15 brutalist-card font-mono text-xs flex flex-col justify-between min-w-0">
                 <div>
                   <div class="flex items-center justify-between pb-3 mb-4 border-b border-white/10">
-                    <span class="text-[#CCFF00] font-bold">{m.hash}</span>
-                    <span class="text-emerald-400">ACTIVE</span>
+                    <span class="text-[#CCFF00] font-bold">{m.code}</span>
                   </div>
                   <h3 class="text-lg font-black uppercase text-white font-sans mb-1">{m.name}</h3>
                   <div class="text-[#CCFF00] font-bold mb-3">{m.role}</div>
-                  <p class="text-slate-400 mb-4">{m.cred}</p>
+                  <p class="text-slate-300 font-sans text-sm leading-relaxed mb-4">{m.cred}</p>
                 </div>
-                <div class="pt-4 border-t border-white/10 text-[11px] text-slate-500">
-                  <div class="text-slate-300 uppercase font-bold mb-1">Focus Domain:</div>
-                  <div>{m.spec}</div>
+                <div class="pt-4 border-t border-white/10 text-xs text-slate-400 space-y-3">
+                  <div>
+                    <div class="text-slate-300 uppercase font-bold mb-1">Focus</div>
+                    <div>{m.spec}</div>
+                  </div>
+                  <a
+                    href={m.href}
+                    target={m.href.startsWith('http') ? '_blank' : undefined}
+                    rel={m.href.startsWith('http') ? 'noopener noreferrer' : undefined}
+                    class="inline-flex items-center text-[#CCFF00] hover:underline font-bold uppercase min-h-11 py-2"
+                  >
+                    {m.linkLabel}
+                  </a>
                 </div>
               </div>
             ))}
@@ -214,47 +210,34 @@ const clusters = [
         </div>
       </section>
 
-      <!-- 4. Infrastructure & Server Topology -->
-      <section class="py-20 border-b-2 border-white/10 bg-[#05070d]">
+      <!-- 4. Production Technology Stack -->
+      <section class="py-20 border-b-2 border-white/15 bg-[#05070d]">
         <div class="w-full max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
-          <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6 pb-6 border-b border-white/15">
-            <div>
-              <div class="font-mono text-xs text-[#CCFF00] uppercase tracking-widest mb-2">[CLUSTER_TOPOLOGY // GLOBAL]</div>
-              <h2 class="text-3xl sm:text-4xl font-black uppercase tracking-tight text-white">Global Edge Crawl Infrastructure</h2>
-            </div>
-            <p class="text-slate-400 text-sm max-w-md">48 automated headless crawl clusters distributed worldwide with sub-20ms edge latency.</p>
+          <div class="flex flex-col md:flex-row md:items-end justify-between mb-14 gap-6 pb-6 border-b border-white/15">
+            <h2 class="text-3xl sm:text-4xl font-black uppercase tracking-tight text-white">Production Technology Stack</h2>
+            <p class="text-slate-300 text-sm max-w-md">The real runtime and open-source infrastructure powering our client engagements.</p>
           </div>
 
-          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-10">
-            {clusters.map((c) => (
-              <div class="p-5 bg-black border border-white/20 font-mono text-xs">
-                <div class="text-white font-bold uppercase mb-2">{c.region}</div>
-                <div class="text-[#CCFF00] text-sm font-black mb-1">{c.nodes}</div>
-                <div class="flex items-center justify-between text-slate-400 pt-2 border-t border-white/10">
-                  <span>Ping: {c.ping}</span>
-                  <span class="text-emerald-400">{c.status}</span>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            {stackItems.map((c) => (
+              <div class="p-5 bg-black border border-white/20 font-mono text-xs flex flex-col justify-between gap-3">
+                <div>
+                  <div class="text-white font-bold uppercase mb-1.5 text-sm font-sans">{c.name}</div>
+                  <div class="text-[#CCFF00] font-bold mb-2">{c.role}</div>
+                  <p class="text-slate-300 font-sans text-xs leading-relaxed">{c.detail}</p>
                 </div>
               </div>
             ))}
-          </div>
-
-          <div class="p-6 bg-black border border-white/15 font-mono text-xs flex flex-wrap items-center justify-between gap-4 text-slate-400">
-            <span class="flex items-center gap-2"><span class="text-[#CCFF00]">✓</span> 99.99% Uptime SLA Guaranteed</span>
-            <span class="flex items-center gap-2"><span class="text-[#CCFF00]">✓</span> SOC2 Type II Certified Read-Only Crawl</span>
-            <span class="flex items-center gap-2"><span class="text-[#CCFF00]">✓</span> Real-Time Continuous SERP Telemetry</span>
           </div>
         </div>
       </section>
 
       <!-- 5. n8n Automation Engine & Open-Source Node Engineering -->
-      <section class="py-20 border-b-2 border-white/10 bg-[#000000] wireframe-grid relative">
+      <section class="py-20 border-b-2 border-white/15 bg-[#000000] wireframe-grid relative">
         <div class="w-full max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
-          <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6 pb-6 border-b border-white/15">
-            <div>
-              <div class="font-mono text-xs text-[#CCFF00] uppercase tracking-widest mb-2">[ORCHESTRATION // N8N_ENGINE]</div>
-              <h2 class="text-3xl sm:text-4xl font-black uppercase tracking-tight text-white">Dedicated n8n Workflow Automation</h2>
-            </div>
-            <p class="text-slate-400 text-sm max-w-md">Our continuous execution cluster and custom open-source n8n extensions power enterprise telemetry.</p>
+          <div class="flex flex-col md:flex-row md:items-end justify-between mb-14 gap-6 pb-6 border-b border-white/15">
+            <h2 class="text-3xl sm:text-4xl font-black uppercase tracking-tight text-white">Dedicated n8n Workflow Automation</h2>
+            <p class="text-slate-300 text-sm max-w-md">Self-hosted n8n workflows and open-source community nodes maintained by Ali Bakhtiari.</p>
           </div>
 
           <div class="grid md:grid-cols-3 gap-6 mb-8">
@@ -263,18 +246,18 @@ const clusters = [
               <div>
                 <div class="flex items-center justify-between pb-3 mb-4 border-b border-white/10 font-mono text-xs">
                   <span class="text-[#CCFF00] font-bold">N8N_INSTANCE</span>
-                  <span class="text-emerald-400 flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>LIVE</span>
+                  <span class="text-emerald-400 font-bold">SELF-HOSTED</span>
                 </div>
                 <h3 class="text-xl font-black uppercase text-white mb-2">n8n.asreseo.com</h3>
                 <p class="text-slate-300 text-xs sm:text-sm leading-relaxed mb-4">
-                  Self-hosted, high-throughput n8n workflow cluster running autonomous SEO audit triggers, Google Indexing pings, and AI payload dispatching.
+                  Self-hosted n8n workflow cluster running automated SEO audit triggers, Search Console telemetry webhooks, and lead dispatch pipelines.
                 </p>
               </div>
               <a
                 href="https://n8n.asreseo.com"
                 target="_blank"
                 rel="noopener noreferrer"
-                class="inline-flex items-center gap-2 font-mono text-xs font-bold text-black bg-[#CCFF00] px-4 py-2.5 uppercase hover:bg-white transition-colors"
+                class="inline-flex items-center justify-center gap-2 font-mono text-xs font-bold text-black bg-[#CCFF00] px-4 py-3 min-h-11 uppercase hover:bg-white transition-colors"
               >
                 Access Automation Portal ↗
               </a>
@@ -289,14 +272,14 @@ const clusters = [
                 </div>
                 <h3 class="text-xl font-black uppercase text-white mb-2">n8n-nodes-avvalai</h3>
                 <p class="text-slate-300 text-xs sm:text-sm leading-relaxed mb-4">
-                  Custom community node developed by Ali Bakhtiari enabling seamless integration between n8n workflows and AvvalAI intelligence services.
+                  Community n8n node developed by Ali Bakhtiari connecting n8n workflows directly with AvvalAI chat, embeddings, and vision APIs.
                 </p>
               </div>
               <a
                 href="https://github.com/alibakhtiari/n8n-nodes-avvalai"
                 target="_blank"
                 rel="noopener noreferrer"
-                class="inline-flex items-center gap-2 font-mono text-xs font-bold text-white bg-black border border-white/20 px-4 py-2.5 uppercase hover:border-[#CCFF00] hover:text-[#CCFF00] transition-colors"
+                class="inline-flex items-center justify-center gap-2 font-mono text-xs font-bold text-white bg-black border border-white/20 px-4 py-3 min-h-11 uppercase hover:border-[#CCFF00] hover:text-[#CCFF00] transition-colors"
               >
                 Inspect on GitHub ↗
               </a>
@@ -311,14 +294,14 @@ const clusters = [
                 </div>
                 <h3 class="text-xl font-black uppercase text-white mb-2">n8n-nodes-imagerouter</h3>
                 <p class="text-slate-300 text-xs sm:text-sm leading-relaxed mb-4">
-                  Custom image routing node developed by Ali Bakhtiari designed for high-performance conditional image handling, transformation, and AI vision pipelines.
+                  Community image routing node developed by Ali Bakhtiari for conditional image handling, format optimization, and AI vision workflows.
                 </p>
               </div>
               <a
                 href="https://github.com/alibakhtiari/n8n-nodes-imagerouter"
                 target="_blank"
                 rel="noopener noreferrer"
-                class="inline-flex items-center gap-2 font-mono text-xs font-bold text-white bg-black border border-white/20 px-4 py-2.5 uppercase hover:border-[#CCFF00] hover:text-[#CCFF00] transition-colors"
+                class="inline-flex items-center justify-center gap-2 font-mono text-xs font-bold text-white bg-black border border-white/20 px-4 py-3 min-h-11 uppercase hover:border-[#CCFF00] hover:text-[#CCFF00] transition-colors"
               >
                 Inspect on GitHub ↗
               </a>
@@ -330,21 +313,20 @@ const clusters = [
       <!-- 6. CTA Terminal -->
       <section class="py-20 bg-[#000000]">
         <div class="w-full max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
-          <div class="p-8 sm:p-12 bg-[#090d16] border-2 border-[#CCFF00] brutalist-shadow-white flex flex-col md:flex-row items-center justify-between gap-8">
+          <div class="p-8 sm:p-12 bg-[#0a0e17] border-2 border-[#CCFF00] brutalist-shadow-white flex flex-col md:flex-row items-center justify-between gap-8">
             <div class="space-y-2 text-center md:text-left">
-              <div class="font-mono text-xs text-[#CCFF00] uppercase font-bold tracking-wider">[COMMISSION_RECON]</div>
-              <h2 class="text-2xl sm:text-4xl font-black text-white uppercase">Meet With Our Principal Systems Architects</h2>
+              <h2 class="text-2xl sm:text-4xl font-black text-white uppercase">Book a 30-Minute Technical Audit</h2>
               <p class="text-slate-300 text-sm sm:text-base max-w-xl">
-                Discuss your domain architecture, crawl budget constraints, and AI search presence directly with our lead engineers.
+                Review your crawlability, Core Web Vitals, and AI search citation gaps directly with our engineering team.
               </p>
             </div>
             <Button
               href={localize('/contact/')}
               variant="acid"
               size="lg"
-              class="px-8 py-5 shrink-0"
+              class="px-8 py-4 shrink-0"
             >
-              Schedule Technical Deep Dive ↗
+              Schedule Technical Audit ↗
             </Button>
           </div>
         </div>
