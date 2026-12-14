@@ -84,7 +84,7 @@ const articleSchema = {
   datePublished: post.date || undefined,
   dateModified: post.updated || post.date || undefined,
   author: post.author
-    ? { '@type': 'Person', name: post.author }
+    ? { '@type': post.author.endsWith(' Team') ? 'Organization' : 'Person', name: post.author }
     : { '@type': 'Organization', name: 'AsreSEO' },
   publisher: {
     '@type': 'Organization',
