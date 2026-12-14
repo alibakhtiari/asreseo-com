@@ -43,12 +43,12 @@ const {
 const resolvedTitle = title ?? DEFAULT_TITLE_EN;
 const resolvedDescription =
   description ??
-  'AsreSEO — digital marketing, SEO, AI, Google Ads and web design services. Free consultation before any contract and transparent reporting at every step.';
+  'AsreSEO - digital marketing, SEO, AI, Google Ads and web design services. Free consultation before any contract and transparent reporting at every step.';
 
 const dir = 'ltr';
 
 // `noindex` and `nofollow` are independent directives. An HTML sitemap is
-// `noindex, follow` — it must stay out of the index while still passing link
+// `noindex, follow` - it must stay out of the index while still passing link
 // equity to every internal page it lists; `noindex, nofollow` there would
 // cut equity flow to the whole site. The 404 page sets both.
 const robots = [noindex ? 'noindex' : 'index', nofollow ? 'nofollow' : 'follow'].join(', ');
@@ -73,14 +73,14 @@ const ogTitle = Astro.props.ogTitle ?? resolvedTitle;
 const ogDescription = Astro.props.ogDescription ?? resolvedDescription;
 
 // Default social-share image. 1200×630 matches X/Twitter/LinkedIn/Telegram's
-// `summary_large_image` spec — the prior 512×512 logo was either cropped
+// `summary_large_image` spec - the prior 512×512 logo was either cropped
 // (square feed layouts) or declared with wrong dimensions on /faq/ and /services/.
 // Regenerate from /tmp/ogcard/index.html if branding changes.
 const DEFAULT_OG_IMAGE: OgImage = {
   url: '/og-default.png',
   width: 1200,
   height: 630,
-  alt: 'AsreSEO — SEO, AI & digital marketing agency',
+  alt: 'AsreSEO - SEO, AI & digital marketing agency',
 };
 
 const validOgImages: OgImage[] = (() => {

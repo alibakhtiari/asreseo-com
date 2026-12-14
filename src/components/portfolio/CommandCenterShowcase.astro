@@ -190,7 +190,7 @@ const showcaseModules = [
     <div class="flex flex-wrap items-center justify-between gap-4 pb-6 mb-8 border-b border-white/15 font-mono text-xs">
       <div class="flex items-center gap-2 sm:gap-3 flex-wrap">
         <span class="inline-flex items-center gap-2 px-3 py-1 bg-black border border-[#CCFF00]/60 text-[#CCFF00] font-bold uppercase tracking-wider">
-          <span class="w-2 h-2 rounded-full bg-[#10b981] animate-ping"></span>
+          <span class="w-2 h-2 rounded-full bg-[#10b981]"></span>
           <span>Cloudflare Edge · Live Gateway</span>
         </span>
         <span class="px-2.5 py-1 bg-[#0a0e17] border border-white/20 text-slate-300 font-bold uppercase">
@@ -236,7 +236,7 @@ const showcaseModules = [
         href="https://mcp.asreseo.com/showcase"
         target="_blank"
         rel="noopener noreferrer"
-        class="inline-flex items-center gap-2 bg-[#CCFF00] text-black border-2 border-black px-6 py-3.5 font-mono text-xs font-black uppercase shadow-[3px_3px_0px_#FFFFFF] hover:bg-white hover:shadow-[3px_3px_0px_#CCFF00] transition-all cursor-pointer"
+        class="inline-flex items-center gap-2 bg-[#CCFF00] text-black border-2 border-black px-6 py-3.5 font-mono text-xs font-black uppercase shadow-[3px_3px_0px_#FFFFFF] hover:bg-white hover:shadow-[3px_3px_0px_#CCFF00] transition-[color,background-color,border-color,transform] cursor-pointer"
       >
         <Icon name="external-link" class="w-4 h-4 text-black" />
         <span>Launch Fullscreen Showcase (mcp.asreseo.com/showcase) ↗</span>
@@ -245,7 +245,7 @@ const showcaseModules = [
       <button
         type="button"
         id="btn-toggle-sandbox-frame"
-        class="inline-flex items-center gap-2 bg-black text-white border-2 border-white/20 px-6 py-3.5 font-mono text-xs font-bold uppercase hover:border-[#CCFF00] hover:text-[#CCFF00] transition-all cursor-pointer"
+        class="inline-flex items-center gap-2 bg-black text-white border-2 border-white/20 px-6 py-3.5 font-mono text-xs font-bold uppercase hover:border-[#CCFF00] hover:text-[#CCFF00] transition-[color,background-color,border-color,transform] cursor-pointer"
       >
         <Icon name="terminal" class="w-4 h-4 text-[#CCFF00]" />
         <span id="btn-toggle-sandbox-text">Preview Live Edge Sandbox Inline</span>
@@ -255,7 +255,7 @@ const showcaseModules = [
         href="https://github.com/alibakhtiari/asreseo-command-center"
         target="_blank"
         rel="noopener noreferrer"
-        class="inline-flex items-center gap-2 bg-[#0a0e17] text-slate-300 border border-white/20 px-4 py-3.5 font-mono text-xs font-bold uppercase hover:text-white hover:border-white transition-all"
+        class="inline-flex items-center gap-2 bg-[#0a0e17] text-slate-300 border border-white/20 px-4 py-3.5 font-mono text-xs font-bold uppercase hover:text-white hover:border-white transition-[color,background-color,border-color,transform]"
       >
         <Icon name="github" class="w-4 h-4 text-current" />
         <span>View Command Center Repo ↗</span>
@@ -309,7 +309,7 @@ const showcaseModules = [
           <button
             type="button"
             data-module-tab={mod.id}
-            class={`px-4 py-2.5 font-mono text-xs font-bold uppercase whitespace-nowrap border transition-all cursor-pointer ${
+            class={`px-4 py-2.5 font-mono text-xs font-bold uppercase whitespace-nowrap border transition-[color,background-color,border-color,transform] cursor-pointer ${
               idx === 0
                 ? 'bg-[#CCFF00] text-black border-black shadow-[2px_2px_0px_#FFFFFF]'
                 : 'bg-black text-slate-400 border-white/20 hover:text-white hover:border-[#CCFF00]'
@@ -483,11 +483,11 @@ const showcaseModules = [
 
         // Reset all buttons
         tabButtons.forEach((b) => {
-          b.className = 'px-4 py-2.5 font-mono text-xs font-bold uppercase whitespace-nowrap border transition-all cursor-pointer bg-black text-slate-400 border-white/20 hover:text-white hover:border-[#CCFF00]';
+          b.className = 'px-4 py-2.5 font-mono text-xs font-bold uppercase whitespace-nowrap border transition-[color,background-color,border-color,transform] cursor-pointer bg-black text-slate-400 border-white/20 hover:text-white hover:border-[#CCFF00]';
         });
 
         // Highlight active button
-        btn.className = 'px-4 py-2.5 font-mono text-xs font-bold uppercase whitespace-nowrap border transition-all cursor-pointer bg-[#CCFF00] text-black border-black shadow-[2px_2px_0px_#FFFFFF]';
+        btn.className = 'px-4 py-2.5 font-mono text-xs font-bold uppercase whitespace-nowrap border transition-[color,background-color,border-color,transform] cursor-pointer bg-[#CCFF00] text-black border-black shadow-[2px_2px_0px_#FFFFFF]';
 
         // Hide all panels, show active panel
         const panels = document.querySelectorAll('[id^="panel-"]');

@@ -45,7 +45,7 @@ const isFresh = (p: any) => p.updated && p.updated !== p.date;
 
   {featured && (
     <article data-category={featured.category}>
-      <Card class="bg-[#0a0e17] border-2 border-white/20 hover:border-[#CCFF00] brutalist-card brutalist-shadow-white rounded-none overflow-hidden transition-all duration-300">
+      <Card class="bg-[#0a0e17] border-2 border-white/20 hover:border-[#CCFF00] brutalist-card brutalist-shadow-white rounded-none overflow-hidden transition-[color,background-color,border-color,transform] duration-300">
         <div class="md:flex">
           <div class="md:w-1/2 border-b md:border-b-0 md:border-r border-white/15 relative bg-black">
             <a href={localize(`/blog/${featured.slug}/`)} tabindex="-1" aria-hidden="true">
@@ -107,7 +107,7 @@ const isFresh = (p: any) => p.updated && p.updated !== p.date;
   <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3" data-posts-grid>
     {rest.map((post: any) => (
       <article data-category={post.category} class="h-full">
-        <Card class="bg-[#0a0e17] border-2 border-white/15 brutalist-card hover:border-[#CCFF00] rounded-none overflow-hidden transition-all duration-300 h-full flex flex-col justify-between">
+        <Card class="bg-[#0a0e17] border-2 border-white/15 brutalist-card hover:border-[#CCFF00] rounded-none overflow-hidden transition-[color,background-color,border-color,transform] duration-300 h-full flex flex-col justify-between">
           <div>
             <div class="relative bg-black border-b border-white/10">
               <a href={localize(`/blog/${post.slug}/`)} tabindex="-1" aria-hidden="true">

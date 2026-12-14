@@ -150,7 +150,7 @@ const structuredData = {
         }
     ];
 
-    // Qualitative process facts, not performance percentages — no invented
+    // Qualitative process facts, not performance percentages - no invented
     // traffic/CVR figures (see src/lib/site-claims.ts authenticity policy).
     const stats = [
         { metric: '5 steps', label: 'Documented delivery process', color: 'text-amber-600', icon: "list-todo" },
@@ -161,7 +161,7 @@ const structuredData = {
 
     // Commercial half of the /services/seo/content-authority ↔ /blog/page-authority-guide
     // split: this page answers how the engagement runs, what is delivered and how
-    // progress is reported. Deliberately qualitative — no invented percentages,
+    // progress is reported. Deliberately qualitative - no invented percentages,
     // DA/PA figures or client numbers (see src/lib/site-claims.ts).
     const processSteps = [
         {
@@ -275,7 +275,7 @@ const breadcrumbs = [
   ogImages={[{ url: "/og/content-authority-hero.jpg", width: 1200, height: 630, alt: "Authority SEO and content authority systems by AsreSEO" }]}
   twitterCard='summary_large_image'
 >
-<div class="min-h-screen bg-[#000000] text-slate-100 wireframe-grid">
+<div class="min-h-dvh bg-[#000000] text-slate-100 wireframe-grid">
             <script id="structured-data" type="application/ld+json" is:inline set:html={JSON.stringify(withServiceMeta(structuredData, { url: 'https://asreseo.com/services/seo/content-authority/', image: '/og/content-authority-hero.jpg' })).replace(/</g, '\\u003c')} />
             <BreadcrumbStructuredData items={breadcrumbs} />
 
@@ -334,7 +334,7 @@ const breadcrumbs = [
                                     <tr>
                                         <td class="p-3.5 font-bold text-white">Topical Content Depth</td>
                                         <td class="p-3.5">Query-intent completeness &amp; AI citability</td>
-                                        <td class="p-3.5">Pages earn impressions on positions 11–50 without matching full search intent.</td>
+                                        <td class="p-3.5">Pages earn impressions on positions 11-50 without matching full search intent.</td>
                                         <td class="p-3.5">Requires subject-matter editing and ongoing freshness updates as SERPs evolve.</td>
                                     </tr>
                                     <tr>
@@ -366,7 +366,7 @@ const breadcrumbs = [
 
                         <div class="grid md:grid-cols-2 gap-8">
                             {contentServices.map((service, index) => (
-                                <Card class="hover:shadow-xl transition-all duration-300 group animate-fade-in border-0 shadow-lg">
+                                <Card class="hover:shadow-xl transition-[color,background-color,border-color,transform] duration-300 group animate-fade-in border-0 shadow-lg">
                                     <CardHeader class="pb-4">
                                         <div class="flex items-center gap-3 mb-3">
                                             <div class="w-12 h-12 bg-amber-100 rounded-lg flex items-center justify-center group-hover:bg-amber-200 transition-colors">
@@ -408,7 +408,7 @@ const breadcrumbs = [
 
                         <div class="grid md:grid-cols-2 gap-8">
                             {authorityServices.map((service, index) => (
-                                <Card class="hover:shadow-xl transition-all duration-300 group animate-fade-in border-0 shadow-lg bg-white">
+                                <Card class="hover:shadow-xl transition-[color,background-color,border-color,transform] duration-300 group animate-fade-in border-0 shadow-lg bg-white">
                                     <CardHeader class="pb-4">
                                         <div class="flex items-center gap-3 mb-3">
                                             <div class="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center group-hover:bg-purple-200 transition-colors">
@@ -450,7 +450,7 @@ const breadcrumbs = [
 
                         <div class="grid md:grid-cols-2 gap-8">
                             {contentTypes.map((type, index) => (
-                                <Card class="hover:shadow-xl transition-all duration-300 group border-0 shadow-lg bg-white">
+                                <Card class="hover:shadow-xl transition-[color,background-color,border-color,transform] duration-300 group border-0 shadow-lg bg-white">
                                     <CardHeader class="pb-4">
                                         <div class="flex items-center gap-3 mb-3">
                                             <div class="w-12 h-12 bg-indigo-100 rounded-lg flex items-center justify-center group-hover:bg-indigo-200 transition-colors">

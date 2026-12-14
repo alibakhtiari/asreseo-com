@@ -79,7 +79,7 @@ const plans = [
 
     <div class="grid md:grid-cols-3 gap-8 items-stretch">
       {plans.map((plan) => (
-        <Card class={`relative rounded-none p-6 sm:p-8 flex flex-col justify-between transition-all ${
+        <Card class={`relative rounded-none p-6 sm:p-8 flex flex-col justify-between transition-[color,background-color,border-color,transform] ${
           plan.isPopular 
             ? 'bg-[#0a0e17] border-2 border-[#CCFF00] brutalist-shadow-yellow z-10' 
             : 'bg-[#090d16] border-2 border-white/15 brutalist-card hover:border-[#CCFF00]'

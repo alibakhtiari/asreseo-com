@@ -71,7 +71,7 @@ const featuredProjects = PORTFOLIO_PROJECTS.slice(0, 3);
                 widths={[320, 480, 640, 800]}
                 sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 380px"
                 loading="lazy"
-                class="w-full h-44 sm:h-48 object-cover grayscale contrast-125 group-hover:grayscale-0 group-hover:scale-105 transition-all duration-300"
+                class="w-full h-44 sm:h-48 object-cover grayscale contrast-125 group-hover:grayscale-0 group-hover:scale-105 transition-[color,background-color,border-color,transform] duration-300"
               />
             </a>
 
@@ -113,7 +113,7 @@ const featuredProjects = PORTFOLIO_PROJECTS.slice(0, 3);
               <a
                 href={`/portfolio/${p.slug}/`}
                 aria-label={`Examine technical dossier for ${p.title}`}
-                class="inline-flex items-center justify-between w-full py-3 px-4 bg-white/5 border border-white/20 text-xs font-mono font-bold uppercase text-white hover:bg-[#CCFF00] hover:text-black hover:border-[#CCFF00] transition-all"
+                class="inline-flex items-center justify-between w-full py-3 px-4 bg-white/5 border border-white/20 text-xs font-mono font-bold uppercase text-white hover:bg-[#CCFF00] hover:text-black hover:border-[#CCFF00] transition-[color,background-color,border-color,transform]"
               >
                 <span>Examine Technical Dossier</span>
                 <span>↗</span>

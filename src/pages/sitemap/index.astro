@@ -101,7 +101,7 @@ const breadcrumbs = [
 <!-- noindex only: this HTML sitemap must keep `follow` so link equity still flows
      to every internal page it lists. Excluded from the XML sitemap in astro.config.mjs. -->
 <BaseLayout lang="en" title='Full Sitemap & Page Directory | AsreSEO' description='The complete AsreSEO sitemap: fast, categorized access to main pages, SEO services, AI, digital marketing, web design and educational blog articles.' canonical='/sitemap/' ogUrl='https://asreseo.com/sitemap/' ogType='website' twitterCard='summary_large_image' noindex>
-<div class="min-h-screen bg-[#000000] text-slate-100">
+<div class="min-h-dvh bg-[#000000] text-slate-100">
   <Header lang="en" />
   <script type="application/ld+json" is:inline set:html={JSON.stringify(pageSchema)} />
   <BreadcrumbStructuredData items={breadcrumbs} />
@@ -118,7 +118,7 @@ const breadcrumbs = [
               {sec.links.map((link: { title: string; href: string }) => (
                 <a
                   href={localize(link.href)}
-                  class="p-3.5 rounded-xl bg-white/5 border border-white/10 hover:border-cyan-500/40 hover:text-cyan-400 hover:bg-white/10 transition-all text-sm font-medium text-slate-200"
+                  class="p-3.5 rounded-xl bg-white/5 border border-white/10 hover:border-cyan-500/40 hover:text-cyan-400 hover:bg-white/10 transition-[color,background-color,border-color,transform] text-sm font-medium text-slate-200"
                 >
                   {link.title}
                 </a>

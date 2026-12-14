@@ -74,7 +74,7 @@ const faqCategories = [
       },
       {
         q: 'How does a smart AI chatbot help grow site sales?',
-        a: 'The AsreSEO smart chatbot answers customer questions around the clock, captures buyer contact details (leads), and recommends products matched to each visitor\'s needs — lifting your site\'s conversion rate.'
+        a: 'The AsreSEO smart chatbot answers customer questions around the clock, captures buyer contact details (leads), and recommends products matched to each visitor\'s needs - lifting your site\'s conversion rate.'
       },
       {
         q: 'What role does content-cycle automation play in cutting company costs?',
@@ -82,7 +82,7 @@ const faqCategories = [
       },
       {
         q: 'Does using AI to write SEO articles harm the site?',
-        a: 'No — provided the text is reviewed by an expert editor, enriched with first-hand information and real experience, and never published as raw, low-quality machine output.'
+        a: 'No - provided the text is reviewed by an expert editor, enriched with first-hand information and real experience, and never published as raw, low-quality machine output.'
       },
     ]
   },
@@ -118,7 +118,7 @@ const faqCategories = [
       },
       {
         q: 'How is SEO-focused design different from ordinary web design?',
-        a: 'In SEO-focused design, heading structure, meta tags, schema markup, URL hierarchy, image optimization, and lightweight code are implemented to Google\'s latest standards from the very first line of code — so the site is ready to rank right after launch.'
+        a: 'In SEO-focused design, heading structure, meta tags, schema markup, URL hierarchy, image optimization, and lightweight code are implemented to Google\'s latest standards from the very first line of code - so the site is ready to rank right after launch.'
       },
       {
         q: 'Are the websites you design optimized for mobile?',
@@ -143,7 +143,7 @@ const faqCategories = [
         a: 'New websites usually need 4 to 9 months to build meaningful, stable organic traffic. Older sites with existing authority may see striking results within 2 to 4 months.'
       },
       {
-        q: 'What is guaranteed SEO — is it real?',
+        q: 'What is guaranteed SEO - is it real?',
         a: 'Guaranteeing a specific ranking is an unrealistic, misleading claim, because Google changes its algorithm factors daily. A professional standard guarantee covers traffic growth, compliance with white-hat SEO principles, and completing all technical and content duties per the contract.'
       },
     ]
@@ -185,7 +185,7 @@ const breadcrumbs = [
   <script type="application/ld+json" is:inline set:html={JSON.stringify(faqSchema)} />
   <BreadcrumbStructuredData items={breadcrumbs} />
 
-  <div class="min-h-screen bg-[#000000] text-slate-100 wireframe-grid">
+  <div class="min-h-dvh bg-[#000000] text-slate-100 wireframe-grid">
     <Header lang="en" />
     <main id="main-content" class="pt-28 pb-20">
       <!-- 1. Hero Header Section -->
@@ -194,7 +194,7 @@ const breadcrumbs = [
           <div class="max-w-4xl">
             <!-- Terminal Status Pill -->
             <div class="inline-flex items-center gap-3 px-3.5 py-1.5 bg-[#0a0d14] border border-white/20 mb-8 font-mono text-xs tracking-wider uppercase">
-              <span class="w-2.5 h-2.5 rounded-full bg-[#CCFF00] animate-pulse"></span>
+              <span class="w-2.5 h-2.5 rounded-full bg-[#CCFF00]"></span>
               <span class="text-[#CCFF00] font-bold">[KNOWLEDGE_GRAPH // DECLASSIFIED_PROTOCOLS]</span>
               <span class="text-slate-400">|</span>
               <span class="text-slate-300">TOTAL: 31 ENTRIES</span>
@@ -244,7 +244,7 @@ const breadcrumbs = [
                 <button
                   type="button"
                   data-category="all"
-                  class="faq-cat-btn px-4 py-2 font-mono text-xs uppercase font-bold border-2 transition-all cursor-pointer bg-[#CCFF00] text-black border-[#CCFF00]"
+                  class="faq-cat-btn px-4 py-2 font-mono text-xs uppercase font-bold border-2 transition-[color,background-color,border-color,transform] cursor-pointer bg-[#CCFF00] text-black border-[#CCFF00]"
                 >
                   All Protocols (31)
                 </button>
@@ -252,7 +252,7 @@ const breadcrumbs = [
                   <button
                     type="button"
                     data-category={cat.category}
-                    class="faq-cat-btn px-4 py-2 font-mono text-xs uppercase font-bold border border-white/20 text-slate-300 hover:text-[#CCFF00] hover:border-[#CCFF00] bg-black transition-all cursor-pointer"
+                    class="faq-cat-btn px-4 py-2 font-mono text-xs uppercase font-bold border border-white/20 text-slate-300 hover:text-[#CCFF00] hover:border-[#CCFF00] bg-black transition-[color,background-color,border-color,transform] cursor-pointer"
                   >
                     {cat.category} ({cat.items.length})
                   </button>
@@ -261,7 +261,7 @@ const breadcrumbs = [
 
               <!-- Live Counter Status -->
               <div class="font-mono text-xs text-slate-400 flex items-center gap-2 shrink-0">
-                <span class="inline-block w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                <span class="inline-block w-2 h-2 rounded-full bg-emerald-400"></span>
                 <span>MATCHES:</span>
                 <span id="faq-match-count" class="text-[#CCFF00] font-bold">31</span>
                 <span>/ 31 ACTIVE</span>
@@ -327,7 +327,7 @@ const breadcrumbs = [
                             {faq.q}
                           </span>
                         </div>
-                        <span class="w-8 h-8 bg-black border border-white/20 group-hover:border-[#CCFF00] flex items-center justify-center shrink-0 text-slate-400 group-hover:text-[#CCFF00] transition-all ml-2 mt-0.5">
+                        <span class="w-8 h-8 bg-black border border-white/20 group-hover:border-[#CCFF00] flex items-center justify-center shrink-0 text-slate-400 group-hover:text-[#CCFF00] transition-[color,background-color,border-color,transform] ml-2 mt-0.5">
                           <svg
                             class="faq-chevron w-4 h-4 transition-transform duration-200"
                             fill="none"
@@ -383,7 +383,7 @@ const breadcrumbs = [
             <button
               type="button"
               id="faq-reset-btn"
-              class="inline-flex items-center gap-2 bg-[#CCFF00] text-black border-2 border-black px-6 py-3 font-mono text-xs font-black uppercase hover:bg-white transition-all shadow-[3px_3px_0px_#FFFFFF]"
+              class="inline-flex items-center gap-2 bg-[#CCFF00] text-black border-2 border-black px-6 py-3 font-mono text-xs font-black uppercase hover:bg-white transition-[color,background-color,border-color,transform] shadow-[3px_3px_0px_#FFFFFF]"
             >
               Reset All Filters
             </button>
@@ -400,7 +400,7 @@ const breadcrumbs = [
 
             <div class="relative z-10 max-w-3xl space-y-6">
               <div class="inline-flex items-center gap-2 font-mono text-xs text-[#CCFF00] bg-black border border-[#CCFF00]/40 px-3 py-1 uppercase tracking-wider">
-                <span class="w-2 h-2 rounded-full bg-[#CCFF00] animate-pulse"></span>
+                <span class="w-2 h-2 rounded-full bg-[#CCFF00]"></span>
                 <span>[DIRECT_DISPATCH // ENGINEER_ESCALATION]</span>
               </div>
 
@@ -415,7 +415,7 @@ const breadcrumbs = [
               <div class="flex flex-wrap gap-4 pt-4">
                 <a
                   href="/contact/"
-                  class="inline-flex items-center gap-2 bg-[#CCFF00] text-black border-2 border-black px-6 py-4 font-mono text-xs font-black uppercase shadow-[3px_3px_0px_#FFFFFF] hover:bg-white transition-all"
+                  class="inline-flex items-center gap-2 bg-[#CCFF00] text-black border-2 border-black px-6 py-4 font-mono text-xs font-black uppercase shadow-[3px_3px_0px_#FFFFFF] hover:bg-white transition-[color,background-color,border-color,transform]"
                 >
                   <Icon name="terminal" class="w-4 h-4 text-black" />
                   <span>Schedule Technical Deep Dive ↗</span>
@@ -425,7 +425,7 @@ const breadcrumbs = [
                   href="https://wa.me/13463272878"
                   target="_blank"
                   rel="noopener noreferrer"
-                  class="inline-flex items-center gap-2 bg-black text-white border-2 border-white/20 px-6 py-4 font-mono text-xs font-bold uppercase hover:border-[#25D366] hover:text-[#25D366] transition-all"
+                  class="inline-flex items-center gap-2 bg-black text-white border-2 border-white/20 px-6 py-4 font-mono text-xs font-bold uppercase hover:border-[#25D366] hover:text-[#25D366] transition-[color,background-color,border-color,transform]"
                 >
                   <Icon name="whatsapp" class="w-4 h-4 text-[#25D366]" />
                   <span>WhatsApp Engineering ↗</span>
@@ -433,7 +433,7 @@ const breadcrumbs = [
 
                 <a
                   href="mailto:info@asreseo.com"
-                  class="inline-flex items-center gap-2 bg-black text-slate-300 border-2 border-white/20 px-6 py-4 font-mono text-xs font-bold uppercase hover:border-white hover:text-white transition-all"
+                  class="inline-flex items-center gap-2 bg-black text-slate-300 border-2 border-white/20 px-6 py-4 font-mono text-xs font-bold uppercase hover:border-white hover:text-white transition-[color,background-color,border-color,transform]"
                 >
                   <Icon name="mail" class="w-4 h-4 text-[#CCFF00]" />
                   <span>info@asreseo.com</span>
@@ -550,9 +550,9 @@ const breadcrumbs = [
         catButtons.forEach((btn) => {
           const btnCat = btn.getAttribute('data-category');
           if (btnCat === currentCategory) {
-            btn.className = 'faq-cat-btn px-4 py-2 font-mono text-xs uppercase font-bold border-2 transition-all cursor-pointer bg-[#CCFF00] text-black border-[#CCFF00]';
+            btn.className = 'faq-cat-btn px-4 py-2 font-mono text-xs uppercase font-bold border-2 transition-[color,background-color,border-color,transform] cursor-pointer bg-[#CCFF00] text-black border-[#CCFF00]';
           } else {
-            btn.className = 'faq-cat-btn px-4 py-2 font-mono text-xs uppercase font-bold border border-white/20 text-slate-300 hover:text-[#CCFF00] hover:border-[#CCFF00] bg-black transition-all cursor-pointer';
+            btn.className = 'faq-cat-btn px-4 py-2 font-mono text-xs uppercase font-bold border border-white/20 text-slate-300 hover:text-[#CCFF00] hover:border-[#CCFF00] bg-black transition-[color,background-color,border-color,transform] cursor-pointer';
           }
         });
       }

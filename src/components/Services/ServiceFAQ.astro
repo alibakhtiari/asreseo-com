@@ -1,5 +1,4 @@
 ---
-
 export interface FAQItem {
   question?: string;
   q?: string;
@@ -34,7 +33,7 @@ void lang;
 const title = rawTitle ?? 'Frequently Asked Technical Questions';
 const highlightWord = rawHighlight ?? 'Questions';
 
-const effSubtitle = description || subtitle || 'Deterministic answers on indexing velocity, algorithmic compliance, and edge infrastructure.';
+const effSubtitle = description || subtitle || 'Direct answers on indexing velocity, technical SEO, and AI search reporting.';
 
 const normalizedFaqs = faqs.map((f) => ({
   question: f.question || f.q || '',
@@ -77,11 +76,10 @@ if (highlight) {
   <script type="application/ld+json" is:inline set:html={JSON.stringify(faqSchema)} />
 )}
 
-<section class="py-20 bg-[#000000] relative border-t-2 border-white/10 wireframe-grid">
+<section class="py-20 bg-[#000000] relative border-t-2 border-white/15 wireframe-grid cv-auto">
   <div class="w-full max-w-5xl mx-auto px-6 sm:px-8">
-    <div class="mb-14">
-      <div class="font-mono text-xs text-[#CCFF00] uppercase tracking-widest mb-2">[PROTOCOL_FAQS // TELEMETRY]</div>
-      <h2 class="text-3xl sm:text-4xl md:text-5xl font-black uppercase text-white tracking-tight leading-tight">
+    <div class="mb-12">
+      <h2 class="text-3xl sm:text-4xl md:text-5xl font-black uppercase text-white tracking-tight leading-tight text-balance">
         {hasHighlight ? (
           <>
             {beforeHighlight}<span class="text-[#CCFF00]">{highlight}</span>{afterHighlight}
@@ -91,98 +89,40 @@ if (highlight) {
         )}
       </h2>
       {effSubtitle && (
-        <p class="text-sm sm:text-base text-slate-400 font-mono mt-3 max-w-3xl">
-          // {effSubtitle}
+        <p class="text-sm sm:text-base text-slate-300 mt-3 max-w-3xl text-pretty">
+          {effSubtitle}
         </p>
       )}
     </div>
 
-    <div class="space-y-4" data-service-faq-root>
+    <div class="space-y-4">
       {normalizedFaqs.map((faq, index) => (
-        <div
-          class="service-faq-item bg-[#0a0e17] border-2 border-white/15 brutalist-card hover:border-[#CCFF00] transition-colors"
-          data-faq-item
-          data-open={index === 0 ? "true" : "false"}
+        <details
+          name="service-faq"
+          open={index === 0}
+          class="group bg-[#0a0e17] border-2 border-white/15 open:border-[#CCFF00] hover:border-[#CCFF00]/70 transition-colors"
         >
-          <button
-            type="button"
-            class="service-faq-trigger w-full flex items-center justify-between gap-4 p-5 sm:p-6 cursor-pointer select-none text-left"
-            aria-expanded={index === 0 ? "true" : "false"}
-            aria-controls={`service-faq-ans-${index}`}
-            id={`service-faq-btn-${index}`}
-          >
-            <div class="flex items-center gap-4">
-              <span class="font-mono text-xs font-bold text-[#CCFF00]">
+          <summary class="w-full flex items-center justify-between gap-4 p-5 sm:p-6 min-h-11 cursor-pointer select-none list-none text-left">
+            <span class="flex items-center gap-4">
+              <span class="font-mono text-xs font-bold text-[#CCFF00] tabular-nums shrink-0">
                 {String(index + 1).padStart(2, '0')} //
               </span>
-              <span class="font-bold text-base sm:text-lg text-white group-hover:text-[#CCFF00] transition-colors uppercase">
+              <span class="font-bold text-base sm:text-lg text-white group-hover:text-[#CCFF00] transition-colors">
                 {faq.question}
               </span>
-            </div>
-            <span class="service-faq-icon font-mono text-sm text-[#CCFF00] px-2 py-1 bg-black border border-white/20 shrink-0">
-              {index === 0 ? '[-]' : '[+]'}
             </span>
-          </button>
-          <div
-            id={`service-faq-ans-${index}`}
-            role="region"
-            aria-labelledby={`service-faq-btn-${index}`}
-            class="service-faq-content px-5 sm:px-6 pb-6 pt-3 text-slate-300 leading-relaxed text-sm border-t border-white/10 bg-black/40 font-mono"
-            hidden={index !== 0}
-          >
-            <p class="whitespace-pre-line text-slate-300">{faq.answer}</p>
+            <span
+              class="font-mono text-sm text-[#CCFF00] px-2.5 py-1 bg-black border border-white/20 shrink-0 group-open:rotate-45 transition-transform"
+              aria-hidden="true"
+            >
+              +
+            </span>
+          </summary>
+          <div class="px-5 sm:px-6 pb-6 pt-3 text-slate-300 leading-relaxed text-sm sm:text-base border-t border-white/10 bg-black/40 font-sans">
+            <p class="whitespace-pre-line text-slate-300 text-pretty">{faq.answer}</p>
           </div>
-        </div>
+        </details>
       ))}
     </div>
   </div>
 </section>
-
-<script>
-  function setupServiceFaqs() {
-    document.querySelectorAll('[data-service-faq-root]').forEach((root) => {
-      const items = root.querySelectorAll('[data-faq-item]');
-
-      const updateState = (el: Element, isOpen: boolean) => {
-        el.setAttribute('data-open', isOpen ? 'true' : 'false');
-        const btn = el.querySelector('.service-faq-trigger');
-        const panel = el.querySelector('.service-faq-content');
-        const icon = el.querySelector('.service-faq-icon');
-        btn?.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
-        if (isOpen) {
-          panel?.removeAttribute('hidden');
-          if (icon) icon.textContent = '[-]';
-          el.classList.add('border-[#CCFF00]');
-          el.classList.remove('border-white/15');
-        } else {
-          panel?.setAttribute('hidden', '');
-          if (icon) icon.textContent = '[+]';
-          el.classList.remove('border-[#CCFF00]');
-          el.classList.add('border-white/15');
-        }
-      };
-
-      // Set initial states
-      items.forEach((item) => {
-        updateState(item, item.getAttribute('data-open') === 'true');
-      });
-
-      // Attach click events
-      items.forEach((item) => {
-        const btn = item.querySelector('.service-faq-trigger');
-        btn?.addEventListener('click', () => {
-          const currentlyOpen = item.getAttribute('data-open') === 'true';
-          items.forEach((other) => {
-            if (other !== item) {
-              updateState(other, false);
-            }
-          });
-          updateState(item, !currentlyOpen);
-        });
-      });
-    });
-  }
-
-  setupServiceFaqs();
-  document.addEventListener('astro:page-load', setupServiceFaqs);
-</script>

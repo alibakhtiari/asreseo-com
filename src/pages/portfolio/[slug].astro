@@ -35,7 +35,7 @@ const nextProject = currentIndex < PORTFOLIO_PROJECTS.length - 1 ? PORTFOLIO_PRO
 const pageSchema = {
   '@context': 'https://schema.org',
   '@type': 'TechArticle',
-  headline: `${project.title} — Technical Case Study & Architecture Audit`,
+  headline: `${project.title} - Technical Case Study & Architecture Audit`,
   description: project.subtitle,
   url: `https://asreseo.com/portfolio/${project.slug}/`,
   inLanguage: 'en-US',
@@ -78,7 +78,7 @@ const pageSchema = {
   <BreadcrumbStructuredData items={breadcrumbs} />
   <script is:inline type="application/ld+json" set:html={JSON.stringify(pageSchema)} />
 
-  <div class="min-h-screen bg-[#000000] text-slate-100 wireframe-grid">
+  <div class="min-h-dvh bg-[#000000] text-slate-100 wireframe-grid">
     <Header lang="en" />
 
     <main id="main-content" class="pt-28 pb-20">
@@ -124,7 +124,7 @@ const pageSchema = {
                 href={project.showcaseUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                class="inline-flex items-center gap-2 bg-[#CCFF00] text-black border-2 border-black px-5 py-3 font-mono text-xs font-black uppercase shadow-[3px_3px_0px_#FFFFFF] hover:bg-white transition-all"
+                class="inline-flex items-center gap-2 bg-[#CCFF00] text-black border-2 border-black px-5 py-3 font-mono text-xs font-black uppercase shadow-[3px_3px_0px_#FFFFFF] hover:bg-white transition-[color,background-color,border-color,transform]"
               >
                 <Icon name="external-link" class="w-4 h-4 text-black" />
                 <span>Try Live Showcase ({project.showcaseUrl.replace('https://', '')}) ↗</span>
@@ -134,7 +134,7 @@ const pageSchema = {
                 href={project.liveUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                class="inline-flex items-center gap-2 bg-[#CCFF00] text-black border-2 border-black px-5 py-3 font-mono text-xs font-black uppercase shadow-[3px_3px_0px_#FFFFFF] hover:bg-white transition-all"
+                class="inline-flex items-center gap-2 bg-[#CCFF00] text-black border-2 border-black px-5 py-3 font-mono text-xs font-black uppercase shadow-[3px_3px_0px_#FFFFFF] hover:bg-white transition-[color,background-color,border-color,transform]"
               >
                 <Icon name="external-link" class="w-4 h-4 text-black" />
                 <span>Launch Live System ({project.liveUrl.replace('https://', '')}) ↗</span>
@@ -144,7 +144,7 @@ const pageSchema = {
             {project.slug === 'asreseo-command-center' && (
               <a
                 href="#live-showcase"
-                class="inline-flex items-center gap-2 bg-black text-[#CCFF00] border-2 border-[#CCFF00]/50 px-5 py-3 font-mono text-xs font-bold uppercase hover:bg-[#CCFF00] hover:text-black transition-all"
+                class="inline-flex items-center gap-2 bg-black text-[#CCFF00] border-2 border-[#CCFF00]/50 px-5 py-3 font-mono text-xs font-bold uppercase hover:bg-[#CCFF00] hover:text-black transition-[color,background-color,border-color,transform]"
               >
                 <Icon name="terminal" class="w-4 h-4 text-current" />
                 <span>Explore Live Edge Sandbox ↓</span>
@@ -156,7 +156,7 @@ const pageSchema = {
                 href={project.repoUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                class="inline-flex items-center gap-2 bg-black text-white border-2 border-white/20 px-5 py-3 font-mono text-xs font-bold uppercase hover:border-[#CCFF00] hover:text-[#CCFF00] transition-all"
+                class="inline-flex items-center gap-2 bg-black text-white border-2 border-white/20 px-5 py-3 font-mono text-xs font-bold uppercase hover:border-[#CCFF00] hover:text-[#CCFF00] transition-[color,background-color,border-color,transform]"
               >
                 <Icon name="github" class="w-4 h-4 text-current" />
                 <span>
@@ -245,7 +245,7 @@ const pageSchema = {
               <!-- Solution Box -->
               <div class="p-8 bg-[#0a0e17] border-2 border-[#CCFF00]/40 brutalist-card">
                 <div class="flex items-center gap-2 font-mono text-xs text-[#CCFF00] uppercase tracking-widest mb-4">
-                  <span class="w-2 h-2 bg-[#CCFF00] animate-pulse"></span>
+                  <span class="w-2 h-2 bg-[#CCFF00]"></span>
                   <span>[ENGINEERING_INTERVENTION // THE_SOLUTION]</span>
                 </div>
                 <h2 class="text-2xl font-black uppercase text-white mb-4 tracking-tight">
@@ -425,7 +425,7 @@ const pageSchema = {
       <section class="py-20 bg-black text-center relative">
         <div class="w-full max-w-4xl mx-auto px-6 sm:px-8">
           <div class="inline-flex items-center gap-2 px-3 py-1 bg-[#0a0d14] border border-[#CCFF00]/40 text-[#CCFF00] font-mono text-xs uppercase tracking-widest mb-6">
-            <span class="w-2 h-2 rounded-full bg-[#CCFF00] animate-pulse"></span>
+            <span class="w-2 h-2 rounded-full bg-[#CCFF00]"></span>
             <span>[ENTERPRISE_DISPATCH // INITIATE]</span>
           </div>
 

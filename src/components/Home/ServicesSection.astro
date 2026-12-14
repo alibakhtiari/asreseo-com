@@ -201,7 +201,7 @@ const categories = [
             <!-- Card Top Bar -->
             <div class="flex items-center justify-between pb-4 mb-5 border-b border-white/10 font-mono text-xs">
               <div class="flex items-center gap-2">
-                <span class="w-2 h-2 bg-[#CCFF00] animate-pulse"></span>
+                <span class="w-2 h-2 bg-[#CCFF00]"></span>
                 <span class="text-[#CCFF00] font-bold tracking-wider">{cat.code}</span>
                 <span class="text-slate-400">/</span>
                 <span class="text-slate-300 font-bold uppercase">{cat.items.length} PROTOCOLS</span>
@@ -242,7 +242,7 @@ const categories = [
                   <li>
                     <a
                       href={item.href}
-                      class="p-2.5 bg-black/60 border border-white/10 hover:border-[#CCFF00] hover:bg-black transition-all flex flex-col sm:flex-row sm:items-center justify-between gap-2 group"
+                      class="p-2.5 bg-black/60 border border-white/10 hover:border-[#CCFF00] hover:bg-black transition-[color,background-color,border-color,transform] flex flex-col sm:flex-row sm:items-center justify-between gap-2 group"
                     >
                       <div class="min-w-0">
                         <div class="flex items-center gap-2">

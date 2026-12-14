@@ -31,11 +31,11 @@ const buttonVariants = cva(
     },
   }
 )
-// Renders an <a> when `href` is supplied — real link semantics (right-click,
+// Renders an <a> when `href` is supplied - real link semantics (right-click,
 // middle-click, crawler-followable) instead of invalid <a><button></a> nesting.
 // `type` defaults to "button" so a stray button can never submit a form by
 // accident; form submit buttons must pass type="submit" explicitly.
-// `as="span"` renders the same visuals with no interactive element at all —
+// `as="span"` renders the same visuals with no interactive element at all , 
 // use it when the whole surrounding card is already the link, so you don't
 // ship invalid <a><button></a> nesting (WCAG 4.1.2).
 const { class: className, variant, size, href, type, as, ...rest }: any = Astro.props;

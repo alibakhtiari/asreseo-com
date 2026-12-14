@@ -17,7 +17,7 @@ export async function getStaticPaths() {
 const { entry }: any = Astro.props;
 const { Content, headings } = await render(entry);
 // Key takeaways and FAQs live in frontmatter (see src/content.config.ts), so
-// BlogPost.astro is the only thing that renders them — no duplication.
+// BlogPost.astro is the only thing that renders them - no duplication.
 const keyTakeaways: string[] = entry.data.keyTakeaways ?? [];
 const faqs: { question: string; answer: string }[] = entry.data.faqs ?? [];
 const TOC_SKIP = ['Table of contents', 'Key takeaways'];
@@ -111,7 +111,7 @@ const articleSchema = {
   ogUrl={`https://asreseo.com/blog/${post.slug}/`}
 
 >
-  <div class="min-h-screen bg-[#000000] text-slate-100 wireframe-grid">
+  <div class="min-h-dvh bg-[#000000] text-slate-100 wireframe-grid">
     <Header lang="en" />
     <script type="application/ld+json" is:inline set:html={JSON.stringify(articleSchema)} />
     <BreadcrumbStructuredData items={breadcrumbs} />
