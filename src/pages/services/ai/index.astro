@@ -15,91 +15,59 @@ import ServiceFAQ from '../../../components/Services/ServiceFAQ.astro';
 
 const aiServices = [
   {
-    code: 'NEURAL_01',
     title: 'Generative Engine Optimization (GEO & AEO)',
-    description: 'Direct ingestion protocols for Google AI Overviews, Perplexity Pro, and SearchGPT. We structure your knowledge graph to force algorithmic citations.',
-    icon: "sparkles",
-    features: ['Entity vector graph injection', 'AI citation claim verification', 'Conversational query answer mining', 'Deterministic source attribution'],
+    description: 'Audit how important pages appear in search and AI answers. Improve crawlability, source attribution, and the clarity of answers on those pages.',
+    icon: 'sparkles',
+    features: ['Citation and mention baseline', 'Priority pages and question clusters', 'Content, internal links, and structured data review'],
     href: '/services/ai/content-creation/'
   },
   {
-    code: 'NEURAL_02',
-    title: 'Autonomous Agents & Conversion Logic',
-    description: 'High-throughput conversational AI agents and intelligent webhook workflows tailored to your custom database and product inventory.',
-    icon: "bot",
-    features: ['24/7 autonomous lead qualification', 'Multi-channel CRM & ERP synchronization', 'Deterministic semantic routing', 'Zero-hallucination factual guardrails'],
+    title: 'AI Chatbots & Marketing Automation',
+    description: 'Build chatbots around approved knowledge sources and connect lead handoffs to your CRM and marketing workflows.',
+    icon: 'bot',
+    features: ['Knowledge-base integration', 'Lead capture and routing', 'CRM and webhook integration'],
     href: '/services/ai/marketing-engagement/'
   },
   {
-    code: 'NEURAL_03',
-    title: 'Algorithmic SERP Predictive Intelligence',
-    description: 'Real-time telemetry on Google core algorithm updates, competitor semantic mutations, and predictive conversion rate optimization.',
-    icon: "brain",
-    features: ['Continuous crawl log anomaly detection', 'Predictive SERP volatility indexing', 'Automated technical health scoring', 'Algorithmic traffic drop defense'],
+    title: 'AI-Assisted Search Analysis',
+    description: 'Use search, competitor, and site data to prioritize changes and check how pages perform after publishing.',
+    icon: 'brain',
+    features: ['Search Console analysis', 'Competitor review', 'Technical SEO and conversion priorities'],
     href: '/services/ai/analysis-strategy/'
   }
 ];
 
-const stats = [
-  { metric: '94.2%', label: 'AI Citation Win Rate' },
-  { metric: 'Sub-20ms', label: 'Semantic Agent Response' },
-  { metric: '24/7', label: 'Autonomous Crawl Monitoring' },
-  { metric: '100%', label: 'Factual Grounding SLA' }
-];
-
 const workflowSteps = [
-  {
-    step: '01',
-    code: 'KNOWLEDGE_DISCOVERY',
-    title: 'Ontology Reconnaissance',
-    desc: 'Auditing your institutional database and identifying proprietary entity vectors for AI model consumption.'
-  },
-  {
-    step: '02',
-    code: 'VECTOR_EMBEDDING',
-    title: 'Semantic Graph Engineering',
-    desc: 'Structuring nested JSON-LD RDF graphs that match foundational LLM training ontologies and Wikidata taxonomies.'
-  },
-  {
-    step: '03',
-    code: 'AGENT_DEPLOYMENT',
-    title: 'Edge Ingestion & Index Pushes',
-    desc: 'Connecting automated agent webhooks to your CMS, Search Console, and edge reverse proxies.'
-  },
-  {
-    step: '04',
-    code: 'HALLUCINATION_DEFENSE',
-    title: 'Real-Time Verification Telemetry',
-    desc: 'Continuous probing of major generative search engines to ensure your brand citations remain untainted and accurate.'
-  }
+  { step: '01', title: 'Set a baseline', desc: 'Choose the questions customers ask and record current search visibility, AI mentions, and cited URLs.' },
+  { step: '02', title: 'Audit priority pages', desc: 'Check crawl access, indexing, internal links, visible answers, and whether claims have sources.' },
+  { step: '03', title: 'Make page improvements', desc: 'Update priority pages with direct answers, useful examples, and structured data that matches the visible content.' },
+  { step: '04', title: 'Repeat the measurements', desc: 'Rerun the same questions and record mentions, citations, and changes in the URLs cited. Review Search Console trends separately.' }
 ];
 
 const faqs = [
   {
-    q: 'How does Generative Engine Optimization (GEO) differ from classic SEO?',
-    a: 'Classic SEO ranks web pages based on links and keywords for human web browsers. GEO optimizes knowledge graphs and structured entity vectors so large language models (SearchGPT, Google Gemini, Perplexity) select and cite your brand as the canonical ground truth in synthesized answers.'
+    q: 'What is generative engine optimization (GEO)?',
+    a: 'GEO is the practice of improving how accurately a business and its public content can be found, understood, and cited in AI-generated answers. It builds on technical SEO and clear, well-sourced content.'
   },
   {
-    q: 'How do you prevent generative AI hallucinations regarding company services?',
-    a: 'We implement deterministic Retrieval-Augmented Generation (RAG) frameworks with strict system guardrails and cryptographically validated factual schema embeddings, preventing AI engines from fabricating false specifications or pricing.'
+    q: 'What does a GEO audit deliver?',
+    a: 'A GEO audit establishes a baseline for selected questions, documents current brand mentions and source URLs, and prioritizes content and technical improvements for specific pages.'
   },
   {
-    q: 'Can AI agents be securely connected to internal company databases?',
-    a: 'Yes. All autonomous bots and indexing pipelines communicate via zero-trust TLS API endpoints with SOC2 Type II compliant read-only access layers.'
+    q: 'How much does a GEO project cost?',
+    a: 'Scope depends on the number of markets, languages, priority pages, and AI search surfaces to review. We define the audit and implementation scope during the consultation.'
   }
 ];
 
 const serviceSchema = {
   '@context': 'https://schema.org',
   '@type': 'Service',
-  'name': 'Enterprise AI & Generative Search Optimization (GEO) Services',
-  'description': 'Advanced AI services: Generative Engine Optimization, conversational AI agents, and predictive SERP analytics by AsreSEO.',
+  'name': 'Enterprise GEO, AEO & LLM Search Optimization Services',
+  'description': 'Enterprise Generative Engine Optimization (GEO), Answer Engine Optimization (AEO), AI citation audits, and MCP/API search telemetry pipelines by AsreSEO.',
+  'dateModified': '2026-12-14',
   'inLanguage': 'en-US',
   'provider': {
-    '@type': 'Organization',
-    'name': 'AsreSEO',
-    'url': 'https://asreseo.com',
-    'logo': 'https://asreseo.com/Logo.svg'
+    '@id': 'https://asreseo.com/#organization'
   },
   'hasOfferCatalog': {
     '@type': 'OfferCatalog',
@@ -124,16 +92,16 @@ const breadcrumbs = [
 
 <BaseLayout
   lang="en"
-  title="Enterprise AI & Generative Search Optimization (GEO) | AsreSEO"
-  description="Dominate AI Overviews, Perplexity Pro, and SearchGPT with AsreSEO Generative Engine Optimization (GEO) and autonomous agent infrastructure."
-  keywords="AI services, GEO, Generative Engine Optimization, AI SEO, smart chatbot, LLM citations, Perplexity SEO"
+  title="Enterprise GEO, AEO & LLM Search Optimization | AsreSEO"
+  description="Enterprise Generative Engine Optimization (GEO) & LLM search optimization services. Audit AI citations, compare GEO scope and pricing drivers, and integrate API/MCP search telemetry."
+  keywords="enterprise llm search optimization, GEO, Generative Engine Optimization, generative engine optimization pricing, AI-powered GEO and SEO, AEO, LLM citations, Perplexity SEO"
   canonical="/services/ai/"
   ogType="website"
   ogUrl="https://asreseo.com/services/ai/"
-  ogImages={[{ url: '/og/ai-service-hero.jpg', width: 1200, height: 630, alt: 'AsreSEO enterprise AI and SEO services' }]}
+  ogImages={[{ url: '/og/ai-service-hero.jpg', width: 1200, height: 630, alt: 'AsreSEO enterprise GEO and LLM search optimization services' }]}
   twitterCard="summary_large_image"
 >
-  <script type="application/ld+json" is:inline set:html={JSON.stringify(withServiceMeta(serviceSchema, { url: 'https://asreseo.com/services/ai/', image: '/og/ai-service-hero.jpg' }))} />
+  <script type="application/ld+json" is:inline set:html={JSON.stringify(withServiceMeta(serviceSchema, { url: 'https://asreseo.com/services/ai/', image: '/og/ai-service-hero.jpg' })).replace(/</g, '\\u003c')} />
   <BreadcrumbStructuredData items={breadcrumbs} />
 
   <div class="min-h-screen bg-[#000000] text-slate-100 wireframe-grid">
@@ -146,17 +114,15 @@ const breadcrumbs = [
             <div class="lg:col-span-7 text-left order-2 lg:order-1">
               <div class="inline-flex items-center gap-3 px-3.5 py-1.5 bg-[#0a0d14] border border-white/20 mb-8 font-mono text-xs tracking-wider uppercase">
                 <span class="w-2.5 h-2.5 rounded-full bg-[#CCFF00] animate-pulse"></span>
-                <span class="text-[#CCFF00] font-bold">[PROTOCOL_02 // GENERATIVE_ENGINE_OPTIMIZATION]</span>
-                <span class="text-slate-500">|</span>
-                <span class="text-slate-300">LLM_CITATION_ENGINE</span>
+                <span class="text-[#CCFF00] font-bold">Generative Engine Optimization</span>
               </div>
 
               <h1 class="text-4xl sm:text-6xl lg:text-7xl font-black uppercase text-white mb-6 tracking-tight leading-[1.05]">
-                Enterprise <span class="text-[#CCFF00]">Neural AI</span> & GEO Suite
+                <span class="text-[#CCFF00]">GEO</span> & AI Search Optimization
               </h1>
 
               <p class="text-lg sm:text-xl text-slate-300 leading-relaxed max-w-2xl mb-8">
-                Embed your brand into Google AI Overviews, Perplexity Pro, and foundation language models through deterministic ontology vectors and autonomous edge agents.
+                Find out how AI search tools describe your business, which pages they cite, and what to improve. AsreSEO checks discoverability and updates priority pages with clear answers and verifiable sources.
               </p>
 
               <div class="flex flex-wrap gap-4 font-mono text-xs">
@@ -166,23 +132,22 @@ const breadcrumbs = [
                   class="px-8 py-4"
                   href="/consultation/"
                 >
-                  Commission GEO Audit ↗
+                  Discuss a GEO Audit
                 </Button>
                 <Button
                   variant="brutalist"
                   size="lg"
                   class="px-8 py-4"
-                  href="/services/ai/content-creation/"
+                  href="/blog/geo-ai-citations/"
                 >
-                  Explore Neural Protocols
+                  Read the GEO Guide
                 </Button>
               </div>
             </div>
 
             <div class="lg:col-span-5 order-1 lg:order-2 border-2 border-white/20 bg-[#090d16] brutalist-card brutalist-shadow-white group overflow-hidden">
               <div class="p-3 bg-black border-b border-white/10 font-mono text-[11px] flex items-center justify-between text-slate-400">
-                <span class="text-[#CCFF00] font-bold">NEURAL_GRAPH // INGESTED</span>
-                <span>MODEL: GPT-4o / GEMINI-PRO</span>
+                <span class="text-[#CCFF00] font-bold">AI search visibility</span>
               </div>
               <div class="relative h-72 sm:h-80 md:h-96 w-full overflow-hidden">
                 <Picture
@@ -198,22 +163,64 @@ const breadcrumbs = [
         </div>
       </section>
 
-      <!-- Stats Telemetry Strip -->
-      <section class="py-12 bg-[#05070d] border-b-2 border-white/10">
+      <!-- Answer-First Enterprise GEO Overview & AI Mode Comparison -->
+      <section class="py-16 border-b-2 border-white/10 bg-[#05070d]">
         <div class="w-full max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
-          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
-            {stats.map((stat, idx) => (
-              <div class="p-5 sm:p-6 bg-[#090d16] border-2 border-white/15 brutalist-card hover:border-[#CCFF00] transition-colors min-w-0 overflow-hidden flex flex-col justify-between">
-                <div>
-                  <div class="flex items-center justify-between pb-3 mb-3 border-b border-white/10 font-mono text-[10px] text-slate-500">
-                    <span>METRIC_0{idx + 1}</span>
-                    <span class="text-emerald-400">VERIFIED</span>
-                  </div>
-                  <div class="text-2xl sm:text-3xl lg:text-4xl font-black font-mono text-[#CCFF00] tracking-tight mb-1 wrap-break-word">{stat.metric}</div>
-                </div>
-                <div class="font-mono text-xs uppercase tracking-wider text-slate-400 mt-2 line-clamp-2">{stat.label}</div>
-              </div>
-            ))}
+          <div class="flex flex-wrap items-center justify-between gap-4 pb-5 mb-8 border-b border-white/15 font-mono text-xs text-slate-400">
+            <span class="text-[#CCFF00] uppercase tracking-wider">[ENTERPRISE_GEO // CITABILITY_AND_SCOPE]</span>
+            <time datetime="2026-12-14">Last updated: December 14, 2026</time>
+          </div>
+
+          <div class="grid lg:grid-cols-12 gap-8 mb-10">
+            <div class="lg:col-span-5 p-6 bg-[#0a0e17] border-2 border-[#CCFF00]/60" data-geo-answer>
+              <h2 class="text-lg font-black uppercase text-white mb-3">How Enterprise LLM Search Optimization Works</h2>
+              <p class="text-sm sm:text-base text-slate-100 leading-relaxed">
+                AsreSEO optimizes enterprise domains for Google AI Overviews, Google AI Mode, ChatGPT Search, Perplexity, and Claude. We baseline brand mentions and cited URLs, remove crawler and schema blockers, rewrite priority pages into self-contained citable blocks, and connect ongoing monitoring via edge MCP and API integrations.
+              </p>
+            </div>
+            <div class="lg:col-span-7 p-6 bg-[#0a0e17] border-2 border-white/15">
+              <h3 class="text-lg font-black uppercase text-white mb-3">Scope, Pricing Drivers &amp; API Integration Options</h3>
+              <p class="text-sm sm:text-base text-slate-300 leading-relaxed">
+                Enterprise GEO and AEO engagements are scoped around three transparent cost drivers rather than opaque retainer tiers: the number of commercial topic clusters and target URLs to audit, how many languages or regional search surfaces are tracked, and whether your engineering team needs automated API or Model Context Protocol (MCP) pipelines connected to Google Search Console, GA4, and Bing Webmaster Tools. Teams starting from scratch typically begin with a fixed-scope GEO Citation Audit to map crawlability, entity schema alignment, and snippet eligibility. Organizations with active publishing teams move into monthly optimization cycles covering structured comparison matrices, llms.txt and agentic discovery endpoints, and repeatable citation checks across live AI engines.
+              </p>
+            </div>
+          </div>
+
+          <div class="overflow-x-auto border-2 border-white/15 bg-[#0a0e17]" data-geo-comparison>
+            <div class="px-6 py-4 border-b border-white/15 flex items-center justify-between">
+              <h3 class="text-base sm:text-lg font-black uppercase text-white">Comparing GEO Engagement Models &amp; Trade-Offs</h3>
+              <span class="font-mono text-[11px] text-[#CCFF00] uppercase">Engagement Matrix</span>
+            </div>
+            <table class="w-full text-left border-collapse text-sm">
+              <thead>
+                <tr class="border-b border-white/15 bg-black/60 font-mono text-xs uppercase text-[#CCFF00]">
+                  <th class="p-4">Engagement Model</th>
+                  <th class="p-4">Best For</th>
+                  <th class="p-4">Primary Scope Drivers</th>
+                  <th class="p-4">Key Trade-Off</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-white/10 text-slate-300">
+                <tr>
+                  <td class="p-4 font-bold text-white">GEO Citation &amp; Readiness Audit</td>
+                  <td class="p-4">Teams needing a fast baseline across AI Overviews, AI Mode, and LLMs.</td>
+                  <td class="p-4">Target URL count, query set size, and technical crawler/schema complexity.</td>
+                  <td class="p-4">Produces a prioritized blueprint; requires internal or follow-on execution to capture gains.</td>
+                </tr>
+                <tr>
+                  <td class="p-4 font-bold text-white">Ongoing GEO &amp; Content Authority</td>
+                  <td class="p-4">Growth teams shipping weekly content, schema, and internal-link upgrades.</td>
+                  <td class="p-4">Monthly page volume, competitive keyword depth, and multi-market reporting.</td>
+                  <td class="p-4">Requires editorial review cadence to keep claims verifiable and current.</td>
+                </tr>
+                <tr>
+                  <td class="p-4 font-bold text-white">Enterprise API &amp; MCP Telemetry</td>
+                  <td class="p-4">In-house SEO/engineering teams automating GSC, Bing, and GEO audits.</td>
+                  <td class="p-4">Connected data sources, custom webhook/CRM handoffs, and edge deployment.</td>
+                  <td class="p-4">Higher initial engineering setup; delivers continuous automated monitoring at low marginal cost.</td>
+                </tr>
+              </tbody>
+            </table>
           </div>
         </div>
       </section>
@@ -224,9 +231,9 @@ const breadcrumbs = [
           <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6 pb-6 border-b border-white/15">
             <div>
               <div class="font-mono text-xs text-[#CCFF00] uppercase tracking-widest mb-2">[TACTICAL_DISPATCH]</div>
-              <h2 class="text-3xl sm:text-4xl font-black uppercase tracking-tight text-white">AI Engine Capabilities</h2>
+              <h2 class="text-3xl sm:text-4xl font-black uppercase tracking-tight text-white">AI and Search Services</h2>
             </div>
-            <p class="text-slate-400 font-mono text-xs max-w-md">// Full-scale algorithmic citation capture and autonomous intelligence pipelines.</p>
+            <p class="text-slate-400 font-mono text-xs max-w-md">Choose a search visibility, automation, or analysis project.</p>
           </div>
 
           <div class="grid md:grid-cols-3 gap-6">
@@ -234,7 +241,6 @@ const breadcrumbs = [
               <Card class="bg-[#0a0e17] border-2 border-white/15 brutalist-card group hover:border-[#CCFF00] transition-colors p-6 sm:p-8 flex flex-col justify-between rounded-none">
                 <div>
                   <div class="flex items-center justify-between pb-4 mb-6 border-b border-white/10 font-mono text-xs">
-                    <span class="text-[#CCFF00] font-bold">{service.code} //</span>
                     <div class="w-8 h-8 bg-black border border-white/20 flex items-center justify-center text-[#CCFF00]">
                       <Icon name={service.icon} class="h-4 w-4" />
                     </div>
@@ -260,7 +266,7 @@ const breadcrumbs = [
                 </div>
                 <div class="pt-4 border-t border-white/10 font-mono text-xs">
                   <a href={service.href} class="inline-flex items-center text-[#CCFF00] font-bold hover:underline">
-                    Inspect Protocol Specs ↗
+                    View service ↗
                   </a>
                 </div>
               </Card>
@@ -275,9 +281,9 @@ const breadcrumbs = [
           <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6 pb-6 border-b border-white/15">
             <div>
               <div class="font-mono text-xs text-[#CCFF00] uppercase tracking-widest mb-2">[DEPLOYMENT_MATRIX]</div>
-              <h2 class="text-3xl sm:text-4xl font-black uppercase tracking-tight text-white">4-Stage AI Deployment Cycle</h2>
+              <h2 class="text-3xl sm:text-4xl font-black uppercase tracking-tight text-white">How a GEO Project Works</h2>
             </div>
-            <p class="text-slate-400 font-mono text-xs max-w-md">// Zero-downtime integration with existing CMS, CRM, and server architectures.</p>
+            <p class="text-slate-400 font-mono text-xs max-w-md">Start with a baseline, then check what changed after publishing.</p>
           </div>
 
           <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -286,13 +292,9 @@ const breadcrumbs = [
                 <div>
                   <div class="flex items-center justify-between pb-3 mb-6 border-b border-white/10 font-mono text-xs">
                     <span class="text-2xl font-black text-[#CCFF00]">{s.step} //</span>
-                    <span class="text-slate-500 uppercase tracking-wider text-[10px]">{s.code}</span>
                   </div>
                   <h3 class="text-lg font-black uppercase text-white mb-3">{s.title}</h3>
                   <p class="text-slate-300 text-xs sm:text-sm leading-relaxed">{s.desc}</p>
-                </div>
-                <div class="mt-6 pt-4 border-t border-white/10 font-mono text-[10px] text-emerald-400">
-                  STATUS: VERIFIED
                 </div>
               </div>
             ))}
@@ -300,55 +302,8 @@ const breadcrumbs = [
         </div>
       </section>
 
-      <!-- Comparison Matrix: Legacy vs AI Protocol -->
-      <section class="py-20 border-b-2 border-white/10 bg-[#000000]">
-        <div class="w-full max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
-          <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6 pb-6 border-b border-white/15">
-            <div>
-              <div class="font-mono text-xs text-[#CCFF00] uppercase tracking-widest mb-2">[BENCHMARK_MATRIX]</div>
-              <h2 class="text-3xl sm:text-4xl font-black uppercase tracking-tight text-white">Classic SEO vs. Neural GEO Architecture</h2>
-            </div>
-            <p class="text-slate-400 font-mono text-xs max-w-md">// How generative search engine reality reshapes organic customer discovery.</p>
-          </div>
-
-          <div class="overflow-x-auto border-2 border-white/20 bg-[#0a0e17] brutalist-card">
-            <table class="w-full text-left font-mono text-xs sm:text-sm">
-              <thead>
-                <tr class="bg-black border-b-2 border-white/20 text-white uppercase">
-                  <th class="p-5 font-black">Dimension</th>
-                  <th class="p-5 font-black text-slate-400">Classic Manual SEO</th>
-                  <th class="p-5 font-black text-[#CCFF00]">AsreSEO Neural GEO Engine</th>
-                </tr>
-              </thead>
-              <tbody class="divide-y divide-white/10">
-                <tr class="hover:bg-white/5 transition-colors">
-                  <td class="p-5 font-bold text-white uppercase">Core Indexing Target</td>
-                  <td class="p-5 text-slate-400">Blue hyperlink SERP rankings</td>
-                  <td class="p-5 text-[#CCFF00] font-bold">AI Overview Citations & Perplexity Grounding</td>
-                </tr>
-                <tr class="hover:bg-white/5 transition-colors">
-                  <td class="p-5 font-bold text-white uppercase">Keyword Strategy</td>
-                  <td class="p-5 text-slate-400">Static search volume lists</td>
-                  <td class="p-5 text-[#CCFF00] font-bold">High-Dimensional Semantic Vector Clustering</td>
-                </tr>
-                <tr class="hover:bg-white/5 transition-colors">
-                  <td class="p-5 font-bold text-white uppercase">Crawl Cycle Velocity</td>
-                  <td class="p-5 text-slate-400">Weekly/monthly passive bot crawl</td>
-                  <td class="p-5 text-[#CCFF00] font-bold">Sub-20ms Real-Time IndexNow Webhook Pushes</td>
-                </tr>
-                <tr class="hover:bg-white/5 transition-colors">
-                  <td class="p-5 font-bold text-white uppercase">Content Architecture</td>
-                  <td class="p-5 text-slate-400">Recycled human copy</td>
-                  <td class="p-5 text-[#CCFF00] font-bold">Structured Database Ontologies & Entity RDF Graphs</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
-      </section>
-
       <!-- FAQ Section -->
-      <ServiceFAQ lang="en" title="Neural AI Protocol FAQs" subtitle="Deterministic answers regarding model citation grounding, hallucination defense, and data privacy" faqs={faqs} />
+      <ServiceFAQ lang="en" title="GEO Services FAQs" subtitle="Scope, deliverables, and pricing" faqs={faqs} />
 
       <!-- CTA Terminal -->
       <section class="py-20 bg-[#000000]">

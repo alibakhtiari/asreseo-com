@@ -23,13 +23,12 @@ import Picture from '../../../../components/ui/Picture.astro';
 const structuredData = {
     '@context': 'https://schema.org',
     '@type': 'Service',
-    'name': 'Page & Domain Authority Growth with Content SEO',
-    'description': 'Specialized services for growing Page Authority and domain authority with topical authority strategy and principled link building.',
-    'serviceType': 'SEO Content & Page Authority Optimization',
+    'name': 'Authority SEO & Content Authority Systems',
+    'description': 'AsreSEO audits priority authority pages, builds internal link architecture, refreshes topic clusters, and reports verifiable Search Console performance.',
+    'serviceType': 'Authority SEO, Content Authority and Internal Linking',
+    'dateModified': '2026-12-14',
     'provider': {
-        '@type': 'Organization',
-        'name': 'AsreSEO',
-        'url': 'https://asreseo.com'
+        '@id': 'https://asreseo.com/#organization'
     },
     'inLanguage': 'en-US',
     'hasOfferCatalog': {
@@ -40,7 +39,7 @@ const structuredData = {
                 '@type': 'Offer',
                 'itemOffered': {
                     '@type': 'Service',
-                    'name': 'Page Authority Growth',
+                    'name': 'Target-Page Optimization',
                     'description': 'A strategy for lifting page authority with valuable content and structured link building'
                 }
             },
@@ -103,14 +102,14 @@ const structuredData = {
         {
             icon: "file-text",
             title: 'Targeted Sponsored Content',
-            description: 'Publishing your news and articles in major outlets for branding and SEO.',
+            description: 'Publishing your news and articles in relevant outlets to reach new readers.',
             benefits: ['Strong branding', 'Permanent links', 'Audience trust']
         },
         {
             icon: "shield",
             title: 'Link Profile Management',
-            description: 'Continuous backlink monitoring and disavowing spammy links to prevent penalties.',
-            benefits: ['Site security', 'Penalty prevention', 'Healthy domain']
+            description: 'Reviewing new and lost backlinks and identifying link patterns that warrant investigation.',
+            benefits: ['Backlink monitoring', 'Link quality review', 'Documented findings']
         },
         {
             icon: "target",
@@ -235,11 +234,11 @@ const structuredData = {
         },
         {
             question: 'Is buying backlinks a good idea?',
-            answer: 'Buying bulk, low-quality links is dangerous. We focus on \u201cearning\u201d links through PR, great content and quality sponsored placements \u2014 which is completely safe.'
+            answer: 'Earn editorial links by publishing resources people can cite and pitching relevant publishers. Paid placements can reach new audiences, and their links should use rel="sponsored".'
         },
         {
             question: 'How long does topical authority take?',
-            answer: 'Depending on your niche\u2019s competition, publishing 20\u201350 related articles with proper internal linking typically builds topical authority within 3\u20136 months.'
+            answer: 'Timing depends on the starting point, competition and how quickly changes are published and crawled. We track the chosen pages and queries each month to see where further work is needed.'
         },
         {
             question: 'Is your content original?',
@@ -247,7 +246,7 @@ const structuredData = {
         },
         {
             question: 'How effective is sponsored content?',
-            answer: 'Published in the right outlet with the right copy, sponsored content is one of the strongest SEO signals: it lifts domain authority and brings direct traffic.'
+            answer: 'Sponsored content can reach readers in a relevant publication. Measure referral traffic and inquiries from those placements.'
         },
         {
             question: 'Where does a page-authority project start?',
@@ -262,22 +261,22 @@ const structuredData = {
 const breadcrumbs = [
     { position: 1, name: 'Home', item: 'https://asreseo.com/' },
     { position: 2, name: 'SEO Services', item: 'https://asreseo.com/services/seo/' },
-    { position: 3, name: 'Page Authority & Content SEO', item: 'https://asreseo.com/services/seo/content-authority/' }
+    { position: 3, name: 'Content SEO & Internal Linking', item: 'https://asreseo.com/services/seo/content-authority/' }
 ];
 ---
 <BaseLayout
   lang="en"
-  title='Page Authority, Domain & Content Authority Growth | AsreSEO'
-  description='Page Authority growth services with target-page audits, internal link architecture and reputable link building; AsreSEO\u2019s delivery process and monthly progress reporting.'
-  keywords='page authority, grow page authority, Page Authority, content SEO, topical authority, link building, sponsored content'
+  title='Authority SEO & Content Authority Systems | AsreSEO'
+  description='Build lasting page and content authority. AsreSEO delivers target-page SEO audits, internal link architecture, publish-ready content upgrades, and Search Console reporting.'
+  keywords='authority seo, content authority, authority page, authority seo system, page authority, topical authority, internal linking, link building'
   canonical='/services/seo/content-authority/'
   ogType='website'
   ogUrl='https://asreseo.com/services/seo/content-authority/'
-  ogImages={[{ url: "/og/content-authority-hero.jpg", width: 1200, height: 630, alt: "Page authority growth & content SEO services by AsreSEO" }]}
+  ogImages={[{ url: "/og/content-authority-hero.jpg", width: 1200, height: 630, alt: "Authority SEO and content authority systems by AsreSEO" }]}
   twitterCard='summary_large_image'
 >
 <div class="min-h-screen bg-[#000000] text-slate-100 wireframe-grid">
-            <script id="structured-data" type="application/ld+json" is:inline set:html={JSON.stringify(withServiceMeta(structuredData, { url: 'https://asreseo.com/services/seo/content-authority/', image: '/og/content-authority-hero.jpg' }))} />
+            <script id="structured-data" type="application/ld+json" is:inline set:html={JSON.stringify(withServiceMeta(structuredData, { url: 'https://asreseo.com/services/seo/content-authority/', image: '/og/content-authority-hero.jpg' })).replace(/</g, '\\u003c')} />
             <BreadcrumbStructuredData items={breadcrumbs} />
 
             <Header lang="en" />
@@ -285,10 +284,10 @@ const breadcrumbs = [
             <main>
                 <!-- Hero Section -->
                 <ServiceHero lang="en"
-                    badge="Content Power + Link Authority"
-                    title="Page Authority Growth & Content SEO"
-                    titleGradient="Content SEO"
-                    description="A winning formula for conquering search results. Valuable content users love, plus powerful links Google trusts."
+                    badge="Content SEO Services"
+                    title="Content SEO & Internal Linking"
+                    titleGradient="Internal Linking"
+                    description="We audit your priority pages, map internal links, update content around real search queries, and track the results in Google Search Console."
                     primaryCta={{ text: "Start My Content Strategy", href: "/consultation/" }}
                     secondaryCta={{ text: "Link Building Consultation", href: "/consultation/" }}
                     imageSrc="/images/content-authority-hero.webp"
@@ -296,32 +295,57 @@ const breadcrumbs = [
                     theme="amber"
                 />
 
-                <!-- Answer-first block for «page authority». Self-contained
-                     and quotable, sitting directly under the H1; the intent split
-                     with /blog/page-authority-guide/ is stated right below it. -->
-                <section class="py-8 md:py-10 bg-white border-b border-amber-100">
-                    <div class="container-custom max-w-4xl text-left">
-                        <span class="inline-block bg-amber-100 text-amber-800 text-xs md:text-sm font-medium px-3 py-1 rounded-full mb-4">
-                            What is page authority and how do you grow it?
-                        </span>
-                        <p class="text-base md:text-lg text-gray-700 leading-loose bg-amber-50/50 p-6 rounded-2xl border border-amber-100">
-                            <strong>Page Authority</strong> is a specific page\u2019s ability to rank in search results \u2014 how trustworthy and credible that single URL looks to search engines. It is shaped by the depth and quality of that page\u2019s content, the internal links pointing to it, reputable inbound backlinks and the on-page experience, and unlike domain authority it says nothing about the domain as a whole. Growing page authority takes three layers of work: strengthening the target page\u2019s content, an internal link architecture that passes value from stronger pages, and earning relevant backlinks from reputable publishers. At AsreSEO these three layers run as a monthly program with progress reports \u2014 because authority can\u2019t be built overnight, and its steady, gradual growth must stay visible to you.
-                        </p>
-                        <div class="mt-5 border-l-4 border-amber-300 pl-4 text-sm md:text-base text-gray-600 leading-relaxed">
-                            This page explains how the engagement runs: the steps, the deliverables and how progress is reported. For the definition of page authority, what influences it and the full audit checklist, read our guide: <a href="/blog/page-authority-guide/" class="text-amber-700 font-semibold underline hover:no-underline">What is page authority and how do you grow it? \u2014 AsreSEO\u2019s complete guide</a>. The two pieces complement each other: one covers definition and factors, the other covers delivery and reporting.
+                <section class="py-14 border-b border-white/10 bg-[#05070d]">
+                    <div class="container-custom max-w-5xl text-left">
+                        <div class="flex flex-wrap items-center justify-between gap-3 mb-6 pb-4 border-b border-white/10 font-mono text-xs text-slate-400">
+                            <span class="text-[#CCFF00] uppercase tracking-wider">[AUTHORITY_SEO_SYSTEM // OVERVIEW]</span>
+                            <time datetime="2026-12-14">Last updated: December 14, 2026</time>
                         </div>
-                    </div>
-                </section>
 
-                <!-- AEO Direct Answer Section -->
-                <section class="py-10 bg-amber-50/60 border-y border-amber-100">
-                    <div class="container-custom max-w-4xl text-left">
-                        <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-3">
-                            What is Page Authority (PA) and how is it different from Domain Authority?
-                        </h2>
-                        <p class="text-base md:text-lg text-gray-700 leading-relaxed bg-white p-6 rounded-2xl shadow-xs border border-amber-100">
-                            <strong>Page Authority (PA)</strong> is a numeric score estimating a specific page\u2019s ability to rank in search results. While Domain Authority measures the strength of the whole website, Page Authority focuses on that page\u2019s content quality, the internal links directed at it and the reputable external backlinks pointing to that same URL. At AsreSEO, topical authority architecture and targeted link building lift the authority of your key landing pages and articles, improving their positions in search results.
+                        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4">What does an Authority SEO &amp; Content Authority engagement include?</h2>
+                        <p class="text-base md:text-lg text-slate-100 leading-relaxed mb-6 p-5 bg-[#0a0e17] border-l-4 border-[#CCFF00]" data-geo-answer>
+                            An AsreSEO content authority engagement begins with a prioritized list of target pages and their live Google Search Console baseline. Your team receives a complete internal link architecture map, publish-ready content upgrades aligned to real query intent, targeted editorial outreach, and monthly reporting on impressions, clicks, and ranking movement.
                         </p>
+                        <p class="text-sm md:text-base text-slate-300 leading-relaxed mb-8">
+                            Most websites stall on pages two through five not because they lack domain-level brand recognition, but because individual commercial and informational URLs lack focused authority signals. An authority SEO system addresses this across three coordinated layers: first, consolidating internal link equity from your highest-performing pages using descriptive anchor text; second, expanding topic-cluster depth so every sub-question a buyer or AI answer engine asks is resolved cleanly on the page; and third, earning relevant editorial backlinks from niche publications rather than low-quality link directories. Because every change is tied to a specific target URL and tracked in Google Search Console and Bing Webmaster Tools, teams can isolate which structural edits and content refreshes actually move rankings. For the Moz metric definition and a worked audit example, see <a href="/blog/page-authority-guide/" class="text-[#CCFF00] underline">what Page Authority means in SEO</a>.
+                        </p>
+
+                        <div class="overflow-x-auto border-2 border-white/15 bg-[#0a0e17]" data-geo-comparison>
+                            <div class="px-5 py-3 border-b border-white/15 flex items-center justify-between">
+                                <h3 class="text-sm sm:text-base font-black uppercase text-white">Comparing the Three Layers of Content &amp; Page Authority</h3>
+                                <span class="font-mono text-[11px] text-[#CCFF00] uppercase">Trade-Off Matrix</span>
+                            </div>
+                            <table class="w-full text-left border-collapse text-sm">
+                                <thead>
+                                    <tr class="border-b border-white/15 bg-black/60 font-mono text-xs uppercase text-[#CCFF00]">
+                                        <th class="p-3.5">Authority Layer</th>
+                                        <th class="p-3.5">Primary Signal</th>
+                                        <th class="p-3.5">Best Used When</th>
+                                        <th class="p-3.5">Main Trade-Off</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="divide-y divide-white/10 text-slate-300">
+                                    <tr>
+                                        <td class="p-3.5 font-bold text-white">Internal Link Architecture</td>
+                                        <td class="p-3.5">PageRank flow &amp; topical anchor context</td>
+                                        <td class="p-3.5">Important service pages sit buried 3+ clicks deep or lack contextual links.</td>
+                                        <td class="p-3.5">Fastest to ship, but redistributes existing equity rather than adding external authority.</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="p-3.5 font-bold text-white">Topical Content Depth</td>
+                                        <td class="p-3.5">Query-intent completeness &amp; AI citability</td>
+                                        <td class="p-3.5">Pages earn impressions on positions 11–50 without matching full search intent.</td>
+                                        <td class="p-3.5">Requires subject-matter editing and ongoing freshness updates as SERPs evolve.</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="p-3.5 font-bold text-white">Editorial Backlinks &amp; PR</td>
+                                        <td class="p-3.5">External domain trust &amp; citation graph</td>
+                                        <td class="p-3.5">Competing on high-difficulty commercial terms against entrenched incumbents.</td>
+                                        <td class="p-3.5">Longest lead time and highest outreach effort; requires strict white-hat vetting.</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
                     </div>
                 </section>
 
@@ -588,7 +612,7 @@ const breadcrumbs = [
                 <!-- CTA Section -->
                 <ServiceCTA lang="en"
                     title="Make your brand\u2019s voice heard everywhere!"
-                    description="Cement your spot at the top of Google with powerful content and high domain authority. We handle strategy, production and distribution for you."
+                    description="Discuss which pages to update, where to add internal links, and how to track results."
                     primaryCta={{ text: "Start My Content Campaign", href: "/consultation/" }}
                     secondaryCta={{ text: "Free Consultation", href: "/consultation/" }}
                     theme="amber"

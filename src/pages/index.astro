@@ -7,15 +7,43 @@ import ServicesSection from '../components/Home/ServicesSection.astro';
 import PortfolioPreview from '../components/Home/PortfolioPreview.astro';
 import WhyChooseUsSection from '../components/Home/WhyChooseUsSection.astro';
 import TestimonialsSection from '../components/Home/TestimonialsSection.astro';
+import ServiceFAQ from '../components/Services/ServiceFAQ.astro';
 import CTASection from '../components/Home/CTASection.astro';
 import HomepageStructuredData from '../components/HomepageStructuredData.astro';
-import OrganizationStructuredData from '../components/OrganizationStructuredData.astro';
+
+const homeFaqs = [
+  {
+    question: 'What is the difference between traditional SEO and Generative Engine Optimization (GEO)?',
+    answer:
+      'Traditional SEO optimizes crawlability, site architecture, and topical authority to rank web pages in Google and Bing organic search results. Generative Engine Optimization (GEO) builds on that technical foundation by structuring direct answers, verifiable citations, entity schemas, and machine-readable discovery endpoints so Google AI Overviews, Google AI Mode, ChatGPT, Perplexity, and Claude accurately cite your brand.',
+  },
+  {
+    question: 'How does AsreSEO optimize for both Google AI Overviews and Google AI Mode?',
+    answer:
+      'Google AI Overviews favor concise, front-loaded answers backed by clean structured data and strong page authority. Google AI Mode decomposes complex queries into multi-angle fan-out sub-questions, so we structure priority pages with explicit option comparisons, trade-off tables, implementation scopes, and self-contained passages that remain clear when extracted independently.',
+  },
+  {
+    question: 'How is SEO and GEO progress measured and reported?',
+    answer:
+      'Every engagement starts with a documented baseline in Google Search Console, Bing Webmaster Tools, and live AI citation checks. Monthly reports track target-page impressions, clicks, query coverage, indexation health, and which URLs are cited across AI search surfaces so your team can verify every metric directly in your own accounts.',
+  },
+  {
+    question: 'Which pages should a business optimize first for SEO and AI citations?',
+    answer:
+      'Start with high-intent commercial service pages and existing articles that already earn Search Console impressions on pages two through five. Strengthening those pages with clearer answer blocks, internal link paths, and aligned JSON-LD structured data typically produces faster, more measurable gains than publishing unlinked new posts.',
+  },
+  {
+    question: 'Does AsreSEO work with existing engineering and marketing teams?',
+    answer:
+      'Yes. We deliver prioritized technical audits, publish-ready page revisions, internal link maps, and structured data patches that your developers and writers can review and ship, or we can implement changes directly in your repository and CMS.',
+  },
+];
 ---
 <BaseLayout
   lang="en"
   title="Digital Marketing Agency, SEO & AI Services | AsreSEO"
   description="AsreSEO is a specialized agency for professional SEO, AI search optimization (AEO/GEO), Google Ads and data-driven content production to grow traffic and online sales."
-  keywords="SEO, digital marketing, Google Ads, web design, website optimization, AsreSEO, AI, marketing automation, AI content production"
+  keywords="SEO, digital marketing, Google Ads, web design, website optimization, AsreSEO, AI, marketing automation, AI content production, GEO, AEO"
   canonical="/"
   ogTitle="AsreSEO | Digital Marketing & SEO Services"
   ogDescription="Grow your business with professional SEO, web design and AI services"
@@ -23,15 +51,96 @@ import OrganizationStructuredData from '../components/OrganizationStructuredData
   twitterCard="summary_large_image"
 >
 <div class="min-h-screen bg-[#000000] text-slate-100 wireframe-grid">
-      <OrganizationStructuredData lang="en" />
       <HomepageStructuredData lang="en" />
       <Header lang="en" />
       <main id="main-content">
         <HeroSection lang="en" />
         <ServicesSection lang="en" />
+
+        <!-- Answer-First GEO Overview & AI Mode Comparison -->
+        <section class="py-20 bg-[#05070d] border-t-2 border-b-2 border-white/10">
+          <div class="w-full max-w-6xl mx-auto px-6 sm:px-8 lg:px-12">
+            <div class="flex flex-wrap items-center justify-between gap-4 pb-6 mb-10 border-b border-white/15">
+              <div>
+                <div class="font-mono text-xs text-[#CCFF00] uppercase tracking-widest mb-2">[SEARCH_ARCHITECTURE // SEO_AEO_GEO]</div>
+                <h2 class="text-2xl sm:text-4xl font-black uppercase text-white tracking-tight">
+                  SEO, AI Search Optimization &amp; Digital Marketing Services
+                </h2>
+              </div>
+              <div class="font-mono text-xs text-slate-400">
+                <span>Reviewed by <strong class="text-white">Alex Morgan</strong>, Chief Strategy Officer &amp; Founder</span>
+                <span class="mx-2 text-white/30">|</span>
+                <time datetime="2026-12-14">Last updated: December 14, 2026</time>
+              </div>
+            </div>
+
+            <div class="grid lg:grid-cols-12 gap-8 mb-12">
+              <div class="lg:col-span-5 p-6 bg-[#0a0e17] border-2 border-[#CCFF00]/60" data-geo-answer>
+                <div class="font-mono text-[11px] text-[#CCFF00] uppercase tracking-wider mb-3">[DIRECT_ANSWER]</div>
+                <p class="text-base text-slate-100 leading-relaxed">
+                  AsreSEO helps growth-stage and enterprise teams earn qualified organic traffic and verifiable AI citations. We combine technical SEO, content authority systems, Generative Engine Optimization (GEO/AEO), Google Ads, and edge-native web engineering, reporting every change against live Google Search Console and Bing Webmaster telemetry.
+                </p>
+              </div>
+
+              <div class="lg:col-span-7 p-6 bg-[#0a0e17] border-2 border-white/15">
+                <div class="font-mono text-[11px] text-slate-400 uppercase tracking-wider mb-3">[METHODOLOGY_OVERVIEW]</div>
+                <p class="text-sm sm:text-base text-slate-300 leading-relaxed">
+                  Modern search discovery spans classic blue-link rankings, Google AI Overviews, Google AI Mode multi-step fan-out queries, and conversational engines such as ChatGPT Search, Perplexity, and Claude. Treating SEO and AI search as separate silos leaves technical gaps that block crawlers or dilute brand attribution. AsreSEO unifies both disciplines in one operating model: we fix crawlability, Core Web Vitals, and canonical entity graphs first, then build topical authority clusters and internal link architectures around real Search Console query demand. Every priority page is structured with front-loaded answers, explicit trade-off comparisons, and schema markup that matches visible page copy verbatim. Teams can inspect every deliverable—from target-page audits and internal link maps to schema patches and monthly citation checks—directly in their own analytics accounts.
+                </p>
+              </div>
+            </div>
+
+            <div class="overflow-x-auto border-2 border-white/15 bg-[#0a0e17]" data-geo-comparison>
+              <div class="px-6 py-4 border-b border-white/15 flex items-center justify-between">
+                <h3 class="text-base sm:text-lg font-black uppercase text-white">
+                  Comparing Traditional SEO, AEO / GEO, and Edge Telemetry Workflows
+                </h3>
+                <span class="font-mono text-[11px] text-[#CCFF00] uppercase">Decision Matrix</span>
+              </div>
+              <table class="w-full text-left border-collapse text-sm">
+                <thead>
+                  <tr class="border-b border-white/15 bg-black/60 font-mono text-xs uppercase text-[#CCFF00]">
+                    <th class="p-4">Approach</th>
+                    <th class="p-4">Primary Objective</th>
+                    <th class="p-4">Best When</th>
+                    <th class="p-4">Key Trade-Off</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-white/10 text-slate-300">
+                  <tr>
+                    <td class="p-4 font-bold text-white">Technical &amp; Content SEO</td>
+                    <td class="p-4">Rank commercial and informational URLs in Google &amp; Bing organic results.</td>
+                    <td class="p-4">Sites have crawl bottlenecks, weak internal linking, or stalled page-2–5 rankings.</td>
+                    <td class="p-4">Requires sustained publishing and link-architecture discipline before compounding.</td>
+                  </tr>
+                  <tr>
+                    <td class="p-4 font-bold text-white">AEO &amp; GEO (AI Citations)</td>
+                    <td class="p-4">Win accurate brand mentions and source citations in AI Overviews, AI Mode, and LLMs.</td>
+                    <td class="p-4">Buyers research complex comparisons in AI search before clicking through to vendors.</td>
+                    <td class="p-4">Cannot compensate for unindexed pages or thin, unverified product claims.</td>
+                  </tr>
+                  <tr>
+                    <td class="p-4 font-bold text-white">Paid Search &amp; Edge Telemetry</td>
+                    <td class="p-4">Capture immediate high-intent demand while monitoring indexing and site health continuously.</td>
+                    <td class="p-4">Teams need pipeline today while organic authority and GEO visibility ramp up.</td>
+                    <td class="p-4">Paid traffic stops when ad spend pauses; must pair with owned organic assets.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
         <PortfolioPreview lang="en" />
         <WhyChooseUsSection lang="en" />
         <TestimonialsSection lang="en" />
+        <ServiceFAQ
+          lang="en"
+          title="SEO & AI Search FAQs"
+          highlightWord="AI Search FAQs"
+          subtitle="Direct answers on SEO, Generative Engine Optimization, and verifiable reporting."
+          faqs={homeFaqs}
+        />
         <CTASection lang="en" />
       </main>
       <Footer lang="en" />
