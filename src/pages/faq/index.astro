@@ -2,16 +2,8 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Header from '../../components/Layout/Header.astro';
 import Footer from '../../components/Layout/Footer.astro';
-import Accordion from '../../components/ui/Accordion.astro';
-import AccordionContent from '../../components/ui/AccordionContent.astro';
-import AccordionItem from '../../components/ui/AccordionItem.astro';
-import AccordionTrigger from '../../components/ui/AccordionTrigger.astro';
-import Button from '../../components/ui/button/Button.astro';
 import Icon from '../../components/ui/Icon.astro';
 import BreadcrumbStructuredData from '../../components/BreadcrumbStructuredData.astro';
-
-const lang = 'en' as const;
-const localize = (p: string) => p;
 
 const faqCategories = [
   {
@@ -454,7 +446,6 @@ const breadcrumbs = [
       const searchClearBtn = document.getElementById('faq-search-clear');
       const matchCountEl = document.getElementById('faq-match-count');
       const catButtons = document.querySelectorAll('.faq-cat-btn');
-      const items = document.querySelectorAll('.faq-item');
       const catBlocks = document.querySelectorAll('.faq-category-block');
       const noResultsCard = document.getElementById('faq-no-results');
       const queryDisplay = document.getElementById('faq-search-query-display');
@@ -476,7 +467,6 @@ const breadcrumbs = [
         }
 
         catBlocks.forEach((block) => {
-          const blockCat = block.getAttribute('data-category-name');
           const blockItems = block.querySelectorAll('.faq-item');
           let blockVisibleCount = 0;
 

@@ -8,7 +8,7 @@ interface Props {
   lang?: string;
 }
 
-const { posts, lang = 'en' } = Astro.props as Props;
+const { posts } = Astro.props as Props;
 const localize = (p: string) => p;
 const dateLocale = 'en-US';
 const categories: string[] = [...new Set<string>((posts ?? []).map((p: any) => p.category).filter(Boolean))];
