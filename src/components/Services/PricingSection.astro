@@ -17,76 +17,86 @@ const localize = (p: string) => p;
 const plans = [
   {
     code: 'TIER_01 // FOUNDATION',
-    name: 'Foundation Protocol',
-    description: 'Designed for high-growth tech ventures needing deterministic baseline SEO & entity verification.',
-    price: 'Custom SLA',
+    name: 'Technical Foundation',
+    stage: 'Best for sites fixing crawlability, CWV, and baseline SEO',
+    priceAnchor: 'Scoped Monthly Retainer',
+    cadence: '1-month minimum, scoped by site size',
     features: [
-      'Core Schema & RDF Entity Construction',
-      'Continuous Edge IndexNow Ping Pipeline',
-      'Technical Crawl Budget Optimization',
-      'Real-Time Telemetry Dashboard Access',
-      'Monthly Algorithmic Audit & Strategy',
+      'Full technical crawl, canonical, and redirect audit',
+      'Core Web Vitals & Astro/frontend speed remediation',
+      'Organization, WebSite, and core Service JSON-LD parity',
+      'Google Search Console & Bing Webmaster baseline reporting',
+      'Monthly prioritized roadmap & review call',
     ],
     isPopular: false,
-    buttonText: 'Commission Baseline Protocol',
+    buttonText: 'Request Foundation Scope',
   },
   {
-    code: 'TIER_02 // ENTERPRISE',
-    name: 'Autonomous Scale',
-    description: 'Our most deployed configuration. Comprehensive AI citation optimization and high-velocity indexing.',
-    price: 'Custom SLA',
+    code: 'TIER_02 // RECOMMENDED',
+    name: 'Growth SEO & GEO',
+    stage: 'Best for teams scaling organic rankings and AI citations',
+    priceAnchor: 'Scoped Monthly Retainer',
+    cadence: 'Quarterly roadmap, billed monthly',
     features: [
-      'Everything in Foundation Protocol',
-      'Perplexity Pro & SearchGPT Citation Seeding',
-      'Programmatic Schema & Dynamic Edge Injection',
-      'Google Indexing API Real-Time Webhooks',
-      'Automated Competitor Entity Monitoring',
-      'Dedicated Principal Systems Engineer',
-      'Weekly Algorithmic Review & Patching',
+      'Everything in Technical Foundation',
+      'Google AI Overviews, AI Mode & LLM citation optimization',
+      'High-intent commercial page & content cluster revisions',
+      'Internal link architecture & striking-distance optimization',
+      'Live Search Console, GA4 & AI citation verification',
+      'Bi-weekly engineering & content review calls',
     ],
     isPopular: true,
-    buttonText: 'Deploy Enterprise Suite',
+    buttonText: 'Book Growth & GEO Audit',
   },
   {
-    code: 'TIER_03 // SOVEREIGN',
-    name: 'Global Sovereign Infrastructure',
-    description: 'Bespoke multi-market entity dominance for multinational brands and high-volume platforms.',
-    price: 'Custom SLA',
+    code: 'TIER_03 // CUSTOM',
+    name: 'Dedicated Engineering',
+    stage: 'Best for multi-market sites, migrations, or custom MCP/n8n tooling',
+    priceAnchor: 'Custom Project or Retainer',
+    cadence: 'Fixed-scope milestone or dedicated monthly capacity',
     features: [
-      'Everything in Autonomous Scale',
-      'Full Multi-Region International Topologies',
-      'Private Dedicated Headless Crawl Cluster',
-      'Sub-20ms Edge Caching & Bot Firewall',
-      'Guaranteed 99.99% SERP Telemetry SLA',
-      'Direct Slack/Matrix Channel with Systems Architects',
-      'Zero-Latency Custom Feature Engineering',
+      'Everything in Growth SEO & GEO',
+      'Large-scale site migrations & fuzzy 301 redirect mapping',
+      'Custom Astro/Cloudflare Workers SEO architecture',
+      'Custom n8n automation workflows & MCP tool integrations',
+      'Direct repository PRs & CI/CD SEO guardrails',
+      'Shared Slack/Matrix channel with lead engineer',
     ],
     isPopular: false,
-    buttonText: 'Commission Sovereign Node',
+    buttonText: 'Request Custom Proposal',
   },
+];
+
+const comparisonRows = [
+  { capability: 'Technical Crawl & CWV Audit', foundation: 'Included', growth: 'Included', custom: 'Included' },
+  { capability: 'GEO / AI Mode Optimization', foundation: 'Baseline', growth: 'Full Program', custom: 'Full + Custom' },
+  { capability: 'Content & Internal Link Updates', foundation: 'Recommendations', growth: 'Hands-On Execution', custom: 'Hands-On + PRs' },
+  { capability: 'n8n / MCP Automation Setup', foundation: 'Optional Add-On', growth: 'Standard Alerts', custom: 'Custom Built' },
+  { capability: 'Reporting Ownership', foundation: 'Your GSC & GA4', growth: 'Your GSC & GA4', custom: 'Your GSC, GA4 & D1' },
 ];
 ---
 
-<section class="py-20 bg-[#000000] border-t-2 border-white/10 wireframe-grid relative">
+<section class="py-20 bg-[#000000] border-t-2 border-white/15 wireframe-grid relative cv-auto">
   <div class="w-full max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
-    <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6 pb-6 border-b border-white/15">
-      <div>
-        <div class="font-mono text-xs text-[#CCFF00] uppercase tracking-widest mb-2">[SLA_TIERS // DEPLOYMENT_MODELS]</div>
-        <h2 class="text-3xl sm:text-4xl md:text-5xl font-black uppercase tracking-tight text-white">Investment & Deployment Plans</h2>
-      </div>
-      <p class="text-slate-400 font-mono text-xs max-w-md">// Deterministic performance-based SLA agreements tailored to your domain footprint.</p>
+    <div class="flex flex-col md:flex-row md:items-end justify-between mb-14 gap-6 pb-6 border-b border-white/15">
+      <h2 class="text-3xl sm:text-4xl md:text-5xl font-black uppercase tracking-tight text-white text-balance">
+        Engagement Models &amp; <span class="text-[#CCFF00]">Scope Tiers</span>
+      </h2>
+      <p class="text-slate-300 text-sm max-w-md">
+        Clear deliverables scoped to your domain footprint, with zero long-term lock-in and full reporting inside your own analytics accounts.
+      </p>
     </div>
 
-    <div class="grid md:grid-cols-3 gap-8 items-stretch">
+    <div class="grid md:grid-cols-3 gap-8 items-stretch mb-14">
       {plans.map((plan) => (
-        <Card class={`relative rounded-none p-6 sm:p-8 flex flex-col justify-between transition-[color,background-color,border-color,transform] ${
-          plan.isPopular 
-            ? 'bg-[#0a0e17] border-2 border-[#CCFF00] brutalist-shadow-yellow z-10' 
-            : 'bg-[#090d16] border-2 border-white/15 brutalist-card hover:border-[#CCFF00]'
+        <Card class={`relative rounded-none p-6 sm:p-8 flex flex-col justify-between transition-colors ${
+          plan.isPopular
+            ? 'bg-[#0a0e17] border-2 border-[#CCFF00] brutalist-shadow-yellow z-10'
+            : 'bg-[#0a0e17] border-2 border-white/15 brutalist-card hover:border-[#CCFF00]'
         }`}>
           {plan.isPopular && (
             <div class="absolute -top-3.5 left-6 bg-[#CCFF00] text-black font-mono text-xs font-black uppercase tracking-wider px-3 py-0.5 border border-black">
-              ★ PRIMARY_CONFIGURATION
+              Recommended
             </div>
           )}
 
@@ -96,24 +106,24 @@ const plans = [
               <CardTitle class="text-2xl font-black uppercase text-white mb-2">
                 {plan.name}
               </CardTitle>
-              <CardDescription class="text-slate-400 text-xs sm:text-sm leading-relaxed mb-6">
-                {plan.description}
+              <CardDescription class="text-slate-300 text-sm leading-relaxed mb-6">
+                {plan.stage}
               </CardDescription>
 
               <div class="p-4 bg-black border border-white/15 font-mono">
-                <span class="text-2xl sm:text-3xl font-black text-[#CCFF00] tracking-tight">{plan.price}</span>
-                <span class="text-slate-400 text-xs block mt-1">// Tailored to domain index footprint</span>
+                <span class="text-xl sm:text-2xl font-black text-[#CCFF00] tracking-tight block">{plan.priceAnchor}</span>
+                <span class="text-slate-300 text-xs block mt-1">{plan.cadence}</span>
               </div>
             </CardHeader>
 
             <CardContent class="p-0 mb-8">
-              <div class="font-mono text-xs uppercase tracking-wider text-slate-400 mb-4 pb-2 border-b border-white/10">
-                Included Protocols:
+              <div class="font-mono text-xs uppercase tracking-wider text-slate-300 mb-4 pb-2 border-b border-white/10">
+                Included Deliverables
               </div>
-              <ul class="space-y-3 font-mono text-xs sm:text-sm">
+              <ul class="space-y-3 font-sans text-sm">
                 {plan.features.map((feature) => (
-                  <li class="flex items-start text-slate-300">
-                    <span class="text-[#CCFF00] font-black me-3 select-none">[✓]</span>
+                  <li class="flex items-start text-slate-200">
+                    <span class="text-[#CCFF00] font-mono font-black me-3 select-none" aria-hidden="true">✓</span>
                     <span>{feature}</span>
                   </li>
                 ))}
@@ -135,12 +145,37 @@ const plans = [
       ))}
     </div>
 
-    <div class="mt-16 p-6 bg-[#090d16] border border-white/15 flex flex-col sm:flex-row items-center justify-between gap-6 font-mono text-xs">
-      <div class="text-slate-400">
-        <span class="text-[#CCFF00] font-bold">[CUSTOM_TOPOLOGY]</span> Require dedicated on-premise crawl infrastructure or custom compliance NDAs?
+    <!-- Machine-Readable Comparison Table (Human & AI Paste Test Ready) -->
+    <div class="overflow-x-auto border-2 border-white/15 bg-[#0a0e17] mb-12">
+      <table class="w-full text-left border-collapse text-sm">
+        <thead>
+          <tr class="border-b border-white/15 bg-black font-mono text-xs uppercase text-[#CCFF00]">
+            <th class="p-4">Capability</th>
+            <th class="p-4">Technical Foundation</th>
+            <th class="p-4">Growth SEO &amp; GEO</th>
+            <th class="p-4">Dedicated Engineering</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-white/10 text-slate-300">
+          {comparisonRows.map((row) => (
+            <tr>
+              <td class="p-4 font-bold text-white">{row.capability}</td>
+              <td class="p-4">{row.foundation}</td>
+              <td class="p-4 text-[#CCFF00] font-semibold">{row.growth}</td>
+              <td class="p-4">{row.custom}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+
+    <div class="p-6 bg-[#0a0e17] border border-white/15 flex flex-col sm:flex-row items-center justify-between gap-6 font-mono text-xs">
+      <div class="text-slate-300 font-sans text-sm">
+        <strong class="text-[#CCFF00] font-mono uppercase me-2">Need a one-time audit?</strong>
+        Start with a free 30-minute technical review before committing to any retainer.
       </div>
       <Button href={localize('/contact/')} variant="brutalist" size="sm" class="px-6 py-2.5 shrink-0">
-        Request Custom Engineering Proposal
+        Book Free 30-Min Audit
       </Button>
     </div>
   </div>
