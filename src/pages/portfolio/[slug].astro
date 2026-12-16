@@ -35,18 +35,29 @@ const currentIndex = PORTFOLIO_PROJECTS.findIndex((p) => p.slug === project.slug
 const prevProject = currentIndex > 0 ? PORTFOLIO_PROJECTS[currentIndex - 1] : PORTFOLIO_PROJECTS[PORTFOLIO_PROJECTS.length - 1];
 const nextProject = currentIndex < PORTFOLIO_PROJECTS.length - 1 ? PORTFOLIO_PROJECTS[currentIndex + 1] : PORTFOLIO_PROJECTS[0];
 
+const ogImagePath = project.image
+  ? project.image.replace('/images/', '/og/').replace(/\.webp$/, '.jpg')
+  : '/og-default.png';
+
 const pageSchema = {
   '@context': 'https://schema.org',
   '@type': 'TechArticle',
   headline: `${project.title} - Technical Case Study & Architecture Audit`,
   description: project.subtitle,
+  image: `https://asreseo.com${ogImagePath}`,
+  datePublished: '2026-10-08T00:00:00Z',
+  dateModified: '2026-12-16T00:00:00Z',
   url: `https://asreseo.com/portfolio/${project.slug}/`,
   inLanguage: 'en-US',
   author: {
+    '@type': 'Organization',
     '@id': 'https://asreseo.com/#organization',
+    name: 'AsreSEO',
   },
   publisher: {
+    '@type': 'Organization',
     '@id': 'https://asreseo.com/#organization',
+    name: 'AsreSEO',
   },
   about: {
     '@type': 'SoftwareApplication',
@@ -66,7 +77,7 @@ const pageSchema = {
   ogUrl={`https://asreseo.com/portfolio/${project.slug}/`}
   ogImages={[
     {
-      url: project.image ? project.image.replace('/images/', '/og/').replace(/\.webp$/, '.jpg') : '/og-default.png',
+      url: ogImagePath,
       width: 1200,
       height: 630,
       alt: project.title,
