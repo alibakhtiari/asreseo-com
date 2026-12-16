@@ -9,10 +9,12 @@ import {
   collectRoutes,
   assertPathsExist,
 } from '../lib/llms';
+import { getMcpPlatformStats } from '../lib/mcp-platform';
 
 // Expanded knowledge base for AI consumers. Generated from the same source as
 // llms.txt plus the blog collection, so it never drifts from the real content.
 export const GET: APIRoute = async () => {
+  const mcpStats = await getMcpPlatformStats();
   const routes = collectRoutes();
   assertPathsExist(routes, [
     ...SERVICE_GROUPS.flatMap((g) => [g.path, ...g.items.map((i) => i.path)]),
@@ -121,7 +123,7 @@ export const GET: APIRoute = async () => {
   L.push(`- **Live Execution Engine**: [${AUTOMATION_INFRASTRUCTURE.n8nInstance.label}](${AUTOMATION_INFRASTRUCTURE.n8nInstance.url})`);
   L.push(`  ${AUTOMATION_INFRASTRUCTURE.n8nInstance.description}`);
   L.push(`- **SEO Intelligence & MCP Gateway**: [${AUTOMATION_INFRASTRUCTURE.mcpGateway.label}](${AUTOMATION_INFRASTRUCTURE.mcpGateway.url}) (Private Repo: ${AUTOMATION_INFRASTRUCTURE.mcpGateway.repoUrl})`);
-  L.push(`  ${AUTOMATION_INFRASTRUCTURE.mcpGateway.description}`);
+  L.push(`  Edge SEO intelligence platform on Cloudflare Workers exposing ${mcpStats.counts.mcpTools} Model Context Protocol (MCP) tools across ${mcpStats.counts.profiles} profiles, ${mcpStats.counts.cdeMetaTools}-tool CDE Code Mode (${mcpStats.mcpEndpoints.cde}), and ${mcpStats.counts.agentSkills} portable agent skills connecting GSC, GA4, Bing, GBP, AI Visibility, CrUX, PageSpeed, and D1 SQL.`);
   L.push('- **Open-Source Node Extensions & Edge Plugins** (Authored by Principal Automation Engineer Ali Bakhtiari):');
   for (const node of AUTOMATION_INFRASTRUCTURE.customNodes) {
     L.push(`  - **[${node.name}](${node.url})** (Author: ${node.author})`);

@@ -7,10 +7,13 @@ import Button from '../../components/ui/button/Button.astro';
 import Icon from '../../components/ui/Icon.astro';
 import CommandCenterShowcase from '../../components/portfolio/CommandCenterShowcase.astro';
 import Picture from '../../components/ui/Picture.astro';
-import { PORTFOLIO_PROJECTS, type PortfolioProject } from '../../lib/portfolio-data';
+import { PORTFOLIO_PROJECTS, withLiveMcpStats, type PortfolioProject } from '../../lib/portfolio-data';
+import { getMcpPlatformStats } from '../../lib/mcp-platform';
 
 export async function getStaticPaths() {
-  return PORTFOLIO_PROJECTS.map((project) => ({
+  const mcpStats = await getMcpPlatformStats();
+  const projects = withLiveMcpStats(PORTFOLIO_PROJECTS, mcpStats);
+  return projects.map((project) => ({
     params: { slug: project.slug },
     props: { project },
   }));

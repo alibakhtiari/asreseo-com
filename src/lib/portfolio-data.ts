@@ -1,3 +1,5 @@
+import { FALLBACK_MCP_PLATFORM, type McpPlatformStats } from './mcp-platform';
+
 export interface PortfolioProject {
   slug: string;
   tag: string;
@@ -33,53 +35,54 @@ export interface PortfolioProject {
   deliverables: string[];
 }
 
-export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
-  {
+export function buildCommandCenterProject(stats: McpPlatformStats): PortfolioProject {
+  const { mcpTools, cdeMetaTools, profiles, agentSkills, routeModules, reportPresets } = stats.counts;
+  return {
     slug: 'asreseo-command-center',
     tag: 'PROJECT_01 // AGENTIC_MCP_GATEWAY',
     badge: 'INTERNAL_PLATFORM',
     title: 'Asre SEO Command Center & MCP Gateway',
-    subtitle: 'Unified SEO Intelligence Platform & 32 Model Context Protocol (MCP) Tools on Cloudflare Workers',
+    subtitle: `Unified SEO Intelligence Platform & ${mcpTools} Model Context Protocol (MCP) Tools + ${cdeMetaTools}-Tool CDE Code Mode on Cloudflare Workers`,
     client: 'AsreSEO Core Engineering Infrastructure',
     category: 'AI Intelligence & MCP Gateway',
     categorySlug: 'ai-mcp',
     featured: true,
     image: '/images/portfolio-asreseo-command-center.webp',
-    imageAlt: 'Asre SEO Command Center edge dashboard and 32 Model Context Protocol (MCP) agent tools architecture on Cloudflare Workers',
+    imageAlt: `Asre SEO Command Center edge dashboard and ${mcpTools} Model Context Protocol (MCP) agent tools architecture on Cloudflare Workers`,
     repoUrl: 'https://github.com/alibakhtiari/asreseo-command-center',
-    liveUrl: 'https://mcp.asreseo.com',
-    showcaseUrl: 'https://mcp.asreseo.com/showcase',
+    liveUrl: `https://${stats.host}`,
+    showcaseUrl: stats.showcaseUrl,
     isPrivateRepo: true,
     challenge:
-      'Traditional enterprise SEO tools isolate search signals (GSC, GA4, Bing Webmaster, CrUX, PageSpeed) in disparate proprietary dashboards with manual clicks, zero AI-agent interoperability, and rate-limited CSV exports.',
+      'Traditional enterprise SEO tools isolate search signals (GSC, GA4, Bing Webmaster, GBP, CrUX, PageSpeed, AI Visibility) in disparate proprietary dashboards with manual clicks, zero AI-agent interoperability, and rate-limited CSV exports.',
     solution:
-      'Architected an edge-native SEO Intelligence Platform and Model Context Protocol (MCP) Gateway on Cloudflare Workers. Connects Google OAuth token caching in KV, automated D1 SQL snapshot warehousing, striking distance classifiers, content decay detectors, and exposes 32 unified MCP tools via stdio and WebMCP JSON-RPC 2.0 to AI agents (Claude, Cursor, Antigravity).',
+      `Architected an edge-native SEO Intelligence Platform and Model Context Protocol (MCP) Gateway on Cloudflare Workers. Connects Google OAuth token caching in KV, automated D1 SQL snapshot warehousing, striking distance classifiers, content decay detectors, and exposes ${mcpTools} unified MCP tools across ${profiles} profiles plus ${cdeMetaTools}-tool CDE Code Mode via stdio and Streamable HTTP to AI agents (Claude, Cursor, Antigravity).`,
     architecture: [
-      'Cloudflare Workers Edge API Gateway (122 proxy endpoints)',
-      'Astro 7 + React 19 + Tailwind v4 + shadcn/ui Dashboard with 9 Feature Tabs',
-      'Unified Stdio & WebMCP JSON-RPC 2.0 Protocol Handlers',
-      'Automated Daily GSC/GA4 Cron Ingestion with D1 Data Warehouse & KV Caching',
-      'Gemini AI Contextual Insights & A4 Executive PDF Export Engine',
+      `Cloudflare Workers Edge API Gateway (${routeModules} modular route suites)`,
+      'Astro 7 + React 19 + Tailwind v4 + shadcn/ui Dashboard',
+      `Unified Stdio, Streamable HTTP MCP v2 & ${cdeMetaTools}-Tool CDE Code Mode (${profiles} profiles)`,
+      'Automated Daily GSC/GA4/Bing/AI Visibility Cron Ingestion with D1 Data Warehouse & KV Caching',
+      `Gemini AI Contextual Insights & ${reportPresets}-Preset Bilingual A4 Executive PDF Export Engine`,
     ],
     results: [
-      '32 Autonomous MCP Tools deployed for Claude, Cursor, and Antigravity agents',
-      '122 Edge API proxy endpoints operating at sub-20ms global latency',
-      '100% elimination of third-party SaaS dashboard recurring licensing costs',
-      'Continuous daily ingestion of 500,000+ organic search queries into Cloudflare D1',
+      `${mcpTools} Canonical MCP Tools + ${cdeMetaTools}-Tool CDE Code Mode deployed for Claude, Cursor, and Antigravity agents`,
+      `${routeModules} Modular Edge API route suites operating with sub-20ms cache-backed latency`,
+      `${agentSkills} Portable agent skills packaged for Claude Code, Cursor, and Codex`,
+      'Continuous automated ingestion of organic search and AI visibility telemetry into Cloudflare D1',
     ],
     metrics: [
-      { label: 'Agent Tools', value: '32 MCP' },
-      { label: 'Edge Endpoints', value: '122 API' },
-      { label: 'Gateway Latency', value: 'sub-20ms' },
-      { label: 'Dash Tabs', value: '9 Suites' },
+      { label: 'Agent Tools', value: `${mcpTools} MCP` },
+      { label: 'CDE Code Mode', value: `${cdeMetaTools} Meta-Tools` },
+      { label: 'Agent Skills', value: `${agentSkills} Skills` },
+      { label: 'A4 Reports', value: `${reportPresets} Presets` },
     ],
     telemetry: {
       crawlVelocity: 'Sub-20ms JSON-RPC',
       indexingWindow: 'Daily Automated Cron',
-      citationIndex: '100% Edge Grounded',
-      riskScore: 'Zero Data Leaks (KV Bound)',
+      citationIndex: 'Edge Grounded',
+      riskScore: 'Fail-Closed Tenant Auth',
       edgeLatency: '< 20ms',
-      toolsCount: '32 Tools',
+      toolsCount: `${mcpTools} Tools`,
     },
     techStack: [
       'Cloudflare Workers',
@@ -91,18 +94,18 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
       'Cloudflare KV',
       'Google Search Console API',
       'Google Analytics Data API (GA4)',
-      'Model Context Protocol (MCP)',
+      'Model Context Protocol (MCP + CDE)',
     ],
     keyFeatures: [
       {
-        title: '32 Unified MCP Tools',
+        title: `${mcpTools} Unified MCP Tools & ${cdeMetaTools}-Tool CDE`,
         description:
-          'Native integration enabling AI agents (Claude, Cursor, Antigravity) to query live rankings, inspect cannibalization, test Schema.org, and audit PageSpeed via standard tools.',
+          `Native integration enabling AI agents (Claude, Cursor, Antigravity) to query live rankings, inspect cannibalization, test Schema.org, and execute edge-filtered CDE pipelines across ${profiles} toolset profiles.`,
       },
       {
-        title: 'WebMCP Gateway (/webmcp)',
+        title: 'Streamable HTTP & CDE Gateway (/mcp/cde)',
         description:
-          'JSON-RPC 2.0 HTTP POST remote MCP execution endpoint with token authorization, bypassing local process execution for browser and serverless agents.',
+          'Stateless Streamable HTTP MCP v2 and Code-Driven Execution endpoints with bearer/OAuth authorization, bypassing large tool-schema context bloat for cloud and IDE agents.',
       },
       {
         title: 'Algorithmic Opportunity Engine',
@@ -110,19 +113,32 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
           'Striking distance keyword identification (ranks 4-20 with high CTR potential), query intent classification, and content decay detection.',
       },
       {
-        title: 'Executive PDF Reporting',
+        title: `Executive A4 Reporting (${reportPresets} Presets)`,
         description:
-          'Automated client-facing A4 summaries with visual delta metrics, CrUX performance distribution, and strategic next steps.',
+          'Automated client-facing bilingual A4 summaries (English & Persian RTL) with visual delta metrics, CrUX performance distribution, and strategic next steps.',
       },
     ],
     deliverables: [
-      'Live edge dashboard deployment at mcp.asreseo.com',
-      'Interactive public showcase & mock data sandbox at mcp.asreseo.com/showcase',
-      'Stdio MCP server package for Claude Desktop & Cursor',
-      'D1 SQL data warehouse schema and cron ingestion scripts',
-      'Enterprise Google OAuth 2.0 flow with automated token refresh',
+      `Live edge dashboard deployment at ${stats.host}`,
+      `Interactive public showcase & sandbox at ${stats.host}/showcase`,
+      'Stdio MCP server + Streamable HTTP /mcp/cde endpoint for Claude, Cursor & Codex',
+      `D1 SQL data warehouse schema, cron ingestion & ${agentSkills} portable agent skills`,
+      'Enterprise Google OAuth 2.0 flow with fail-closed multi-tenant isolation',
     ],
-  },
+  };
+}
+
+export function withLiveMcpStats(
+  projects: PortfolioProject[],
+  stats: McpPlatformStats
+): PortfolioProject[] {
+  return projects.map((project) =>
+    project.slug === 'asreseo-command-center' ? buildCommandCenterProject(stats) : project
+  );
+}
+
+export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
+  buildCommandCenterProject(FALLBACK_MCP_PLATFORM),
   {
     slug: 'emdash-seo',
     tag: 'PROJECT_02 // OPEN_SOURCE_PLUGIN',

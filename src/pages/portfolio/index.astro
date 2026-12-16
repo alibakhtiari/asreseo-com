@@ -6,7 +6,11 @@ import BreadcrumbStructuredData from '../../components/BreadcrumbStructuredData.
 import Button from '../../components/ui/button/Button.astro';
 import Icon from '../../components/ui/Icon.astro';
 import Picture from '../../components/ui/Picture.astro';
-import { PORTFOLIO_PROJECTS } from '../../lib/portfolio-data';
+import { PORTFOLIO_PROJECTS, withLiveMcpStats } from '../../lib/portfolio-data';
+import { getMcpPlatformStats } from '../../lib/mcp-platform';
+
+const mcpStats = await getMcpPlatformStats();
+const projects = withLiveMcpStats(PORTFOLIO_PROJECTS, mcpStats);
 
 const breadcrumbs = [
   { position: 1, name: 'Home', item: 'https://asreseo.com/' },
@@ -14,10 +18,10 @@ const breadcrumbs = [
 ];
 
 const benchmarks = [
-  { metric: '32 Tools', label: 'Unified MCP Gateway', desc: 'Model Context Protocol tools serving Claude, Cursor, and browser agents at mcp.asreseo.com.' },
-  { metric: '122 APIs', label: 'Edge Proxy Endpoints', desc: 'Cloudflare Workers endpoints uniting GSC, GA4, Bing Webmaster, CrUX, and PageSpeed.' },
+  { metric: `${mcpStats.counts.mcpTools} Tools`, label: 'Unified MCP & CDE Gateway', desc: `Model Context Protocol tools + ${mcpStats.counts.cdeMetaTools}-tool CDE Code Mode serving Claude, Cursor, and browser agents at ${mcpStats.host}.` },
+  { metric: `${mcpStats.counts.agentSkills} Skills`, label: 'Portable Agent Skills', desc: `Standardized SEO/GEO workflows across ${mcpStats.counts.routeModules} Cloudflare Workers edge route suites.` },
   { metric: '< 10ms', label: 'EmDash Plugin CPU', desc: 'In-process Astro & EmDash SEO engine engineered to run within Workers Free Tier limits.' },
-  { metric: `${PORTFOLIO_PROJECTS.length} Dossiers`, label: 'Documented Systems', desc: 'Live platforms, open-source repositories, and architectural case studies.' },
+  { metric: `${projects.length} Dossiers`, label: 'Documented Systems', desc: 'Live platforms, open-source repositories, and architectural case studies.' },
 ];
 ---
 <BaseLayout
@@ -70,7 +74,7 @@ const benchmarks = [
           </div>
 
           <div class="space-y-14">
-            {PORTFOLIO_PROJECTS.map((project, idx) => (
+            {projects.map((project, idx) => (
               <article class="p-6 sm:p-8 lg:p-10 bg-[#0a0e17] border-2 border-white/20 brutalist-card hover:border-[#CCFF00] transition-colors relative">
                 <!-- Top Card Bar -->
                 <div class="flex flex-col sm:flex-row sm:items-center justify-between pb-5 mb-7 border-b border-white/15 gap-4 font-mono text-xs">

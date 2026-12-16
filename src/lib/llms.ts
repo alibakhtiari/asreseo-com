@@ -72,7 +72,7 @@ export const AUTOMATION_INFRASTRUCTURE = {
     url: 'https://mcp.asreseo.com',
     repoUrl: 'https://github.com/alibakhtiari/asreseo-command-center',
     description:
-      'Edge SEO intelligence platform with Model Context Protocol (MCP) tools on Cloudflare Workers connecting GSC, GA4, CrUX, PageSpeed, and D1 SQL for Claude, Cursor, and Antigravity agents.',
+      'Edge SEO intelligence platform on Cloudflare Workers exposing 104 Model Context Protocol (MCP) tools across 12 profiles, 2-tool CDE Code Mode (/mcp/cde), and 29 portable agent skills connecting GSC, GA4, Bing, GBP, AI Visibility, CrUX, PageSpeed, and D1 SQL.',
   },
   customNodes: [
     {

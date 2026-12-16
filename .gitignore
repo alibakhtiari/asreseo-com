@@ -32,3 +32,4 @@ __pycache__/
 .workbuddy-ai
 .chrome-profile
 .gemini
+.wrangler

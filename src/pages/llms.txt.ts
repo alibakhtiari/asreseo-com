@@ -9,9 +9,11 @@ import {
   collectRoutes,
   assertPathsExist,
 } from '../lib/llms';
+import { getMcpPlatformStats } from '../lib/mcp-platform';
 
 // llms.txt is generated, not hand-written — see src/lib/llms.ts.
 export const GET: APIRoute = async () => {
+  const mcpStats = await getMcpPlatformStats();
   const routes = collectRoutes();
 
   const mainPaths = MAIN_PAGES.map((p) => p.path);
@@ -65,7 +67,7 @@ export const GET: APIRoute = async () => {
     `- [${AUTOMATION_INFRASTRUCTURE.n8nInstance.label}](${AUTOMATION_INFRASTRUCTURE.n8nInstance.url}): ${AUTOMATION_INFRASTRUCTURE.n8nInstance.description}`,
   );
   L.push(
-    `- [${AUTOMATION_INFRASTRUCTURE.mcpGateway.label}](${AUTOMATION_INFRASTRUCTURE.mcpGateway.url}): ${AUTOMATION_INFRASTRUCTURE.mcpGateway.description}`,
+    `- [${AUTOMATION_INFRASTRUCTURE.mcpGateway.label}](${AUTOMATION_INFRASTRUCTURE.mcpGateway.url}): Edge SEO intelligence platform on Cloudflare Workers exposing ${mcpStats.counts.mcpTools} Model Context Protocol (MCP) tools across ${mcpStats.counts.profiles} profiles, ${mcpStats.counts.cdeMetaTools}-tool CDE Code Mode (${mcpStats.mcpEndpoints.cde}), and ${mcpStats.counts.agentSkills} portable agent skills connecting GSC, GA4, Bing, GBP, AI Visibility, CrUX, PageSpeed, and D1 SQL.`,
   );
   for (const node of AUTOMATION_INFRASTRUCTURE.customNodes) {
     L.push(`- [${node.name}](${node.url}): ${node.description}`);

@@ -1,5 +1,6 @@
 ---
 import Icon from '../ui/Icon.astro';
+import { getMcpPlatformStats } from '../../lib/mcp-platform';
 
 interface Props {
   lang?: string;
@@ -8,17 +9,19 @@ interface Props {
 const { lang = 'en' } = Astro.props as Props;
 void lang;
 
+const mcpStats = await getMcpPlatformStats();
+
 const proofItems = [
   {
     code: 'OPEN_SYSTEM_01',
     name: 'AsreSEO Command Center & MCP Gateway',
     category: 'Live Edge Platform',
-    highlight: '32 MCP Tools & 122 Edge Endpoints',
+    highlight: `${mcpStats.counts.mcpTools} MCP Tools · ${mcpStats.counts.cdeMetaTools}-Tool CDE Mode`,
     summary:
-      'Production Cloudflare Workers platform unifying Google Search Console, GA4, Bing Webmaster Tools, CrUX, and PageSpeed behind stdio and WebMCP JSON-RPC 2.0 endpoints.',
-    href: 'https://mcp.asreseo.com/showcase',
+      `Production Cloudflare Workers platform unifying Google Search Console, GA4, Bing Webmaster Tools, GBP, AI Visibility, CrUX, and PageSpeed across ${mcpStats.counts.profiles} profiles and ${mcpStats.counts.agentSkills} agent skills.`,
+    href: mcpStats.showcaseUrl,
     cta: 'Inspect Live Sandbox',
-    meta: 'mcp.asreseo.com',
+    meta: mcpStats.host,
   },
   {
     code: 'OPEN_SOURCE_02',
